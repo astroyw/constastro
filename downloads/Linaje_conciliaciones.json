@@ -12109,6 +12109,34 @@
       ],
       "applied_at": "2026-11-13T18:16:19+00:00",
       "method": "documented-child-parent-v2"
+    },
+    {
+      "id": "ar-studbook:45993",
+      "counterpart_id": "uy-studbook:8141",
+      "fields": {
+        "dam_id": "uy-studbook:45412"
+      },
+      "source_id": "uy-studbook",
+      "method": "documented-child-parent-v2",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/37630",
+      "observed_at": "2026-11-04T23:08:02+00:00",
+      "identity_basis": "Progenitor identificado por registros de hijos coincidentes en nombre, año y ambos padres entre dos editores; todos los candidatos del otro editor señalan el mismo ID parental. Correspondencia parental recíproca única; no fusiona los IDs de los hijos.",
+      "child_evidence": [
+        {
+          "child_id": "ar-studbook:45992",
+          "other_child_id": "uy-studbook:4631",
+          "role": "dam_id",
+          "child_identity_supported": true,
+          "convergent_child_candidates": [
+            "uy-studbook:4631"
+          ],
+          "first_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "second_url": "https://www.studbook.com.uy/online-volume/horse/37630",
+          "first_observed_at": "2026-12-02T21:00:10+00:00",
+          "second_observed_at": "2026-11-04T23:08:02+00:00"
+        }
+      ],
+      "applied_at": "2026-12-02T21:15:50+00:00"
     }
   ],
   "rejected": [

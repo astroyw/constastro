@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-11-13T18:47:12+00:00",
+  "reviewed_at": "2026-12-04T22:44:27+00:00",
   "method": "Individual reviewed context; not a general fuzzy-name rule. No existing names, dates or parents overwritten.",
   "original_trees_complete_before": 258,
-  "original_trees_complete_after": 260,
+  "original_trees_complete_after": 270,
   "changes": [
     {
       "id": "uy-studbook:15332",
@@ -75,6 +75,1217 @@
         "dam_id": null
       },
       "reviewed_at": "2026-11-13T18:47:12+00:00"
+    },
+    {
+      "id": "uy-studbook:39025",
+      "name": "BOUDOIR (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:44575",
+        "dam_id": "ar-studbook:46032"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "identity_basis": "Flower Bed, por Beau Pere, y Your Hostess (1949), por Alibhai, tienen la misma madre en ambos registros. Figura como Boudoir en Uruguay y Boudoir II en Argentina. Argentina consigna 1946 para Flower Bed. La ficha uruguaya consultada el 2 de diciembre deja su fecha vacía.",
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/40918",
+          "observed_at": "2026-12-02T20:50:00+00:00",
+          "facts": "FLOWER BED (USA), padre uy-studbook:37611, madre uy-studbook:39025."
+        },
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/9255",
+          "observed_at": "2026-12-02T20:50:02+00:00",
+          "facts": "YOUR HOSTESS (USA) (1949), padre uy-studbook:8263, madre uy-studbook:39025."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44892/flower-bed",
+          "observed_at": "2026-12-02T20:50:04+00:00",
+          "facts": "FLOWER BED (1946), por BEAU PERE y BOUDOIR II. BOUDOIR II (1938), por MAHMOUD (FR) y KAMPALA."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/46938/your-hostess-usa",
+          "observed_at": "2026-12-02T20:50:06+00:00",
+          "facts": "YOUR HOSTESS (USA) (1949), por ALIBHAI (GB) y BOUDOIR II. BOUDOIR II (1938), por MAHMOUD (FR) y KAMPALA."
+        }
+      ],
+      "limitations": "La filiación añadida procede del registro argentino.",
+      "reviewed_at": "2026-12-02T20:50:07+00:00"
+    },
+    {
+      "id": "uy-studbook:13364",
+      "name": "CAMERONIAN",
+      "fields": {
+        "birth_year": 1928,
+        "sire_id": "ar-studbook:43739",
+        "dam_id": "ar-studbook:56602"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "identity_basis": "Padre de Snowberry (1937), hija de Myrobella en ambas fuentes. El registro uruguayo consigna el sufijo (6) para Myrobella.",
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/39183",
+          "observed_at": "2026-12-02T20:50:07+00:00",
+          "facts": "SNOWBERRY (GB) (1937), padre uy-studbook:13364, madre uy-studbook:39184."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/46189/snowberry",
+          "observed_at": "2026-12-02T20:50:08+00:00",
+          "facts": "SNOWBERRY (1937), por CAMERONIAN y MYROBELLA. CAMERONIAN (1928), por PHAROS y UNA CAMERON."
+        }
+      ],
+      "limitations": "La filiación añadida procede del registro argentino.",
+      "reviewed_at": "2026-12-02T20:50:09+00:00"
+    },
+    {
+      "id": "uy-studbook:32816",
+      "name": "FOXGLOVE (FR)",
+      "fields": {
+        "birth_year": 1935,
+        "sire_id": "ar-studbook:43777",
+        "dam_id": "ar-studbook:50106"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/17855",
+          "observed_at": "2026-12-04T22:36:41+00:00",
+          "facts": "LA DOGANA (ARG) por ADVOCATE (GB) y VENETA (ARG); VENETA (ARG) por FOXGLOVE (FR) y DOGARESA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43896/la-dogana",
+          "observed_at": "2026-12-04T22:36:41+00:00",
+          "facts": "LA DOGANA por ADVOCATE y VENETA; VENETA por FOXGLOVE y DOGARESA. FOXGLOVE (1935), por FOXHUNTER y STAYLACE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:36:41+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:40500",
+      "name": "DOGARESA (ARG)",
+      "fields": {
+        "birth_year": 1923,
+        "sire_id": "ar-studbook:44026",
+        "dam_id": "ar-studbook:50107"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/17855",
+          "observed_at": "2026-12-04T22:36:41+00:00",
+          "facts": "LA DOGANA (ARG) por ADVOCATE (GB) y VENETA (ARG); VENETA (ARG) por FOXGLOVE (FR) y DOGARESA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43896/la-dogana",
+          "observed_at": "2026-12-04T22:36:41+00:00",
+          "facts": "LA DOGANA por ADVOCATE y VENETA; VENETA por FOXGLOVE y DOGARESA. DOGARESA (1923), por YOUR MAJESTY y CASIOPEA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:36:41+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:14828",
+      "name": "MACON",
+      "fields": {
+        "birth_year": 1922,
+        "sire_id": "ar-studbook:44018",
+        "dam_id": "ar-studbook:44019"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8005",
+          "observed_at": "2026-12-04T22:36:43+00:00",
+          "facts": "SEDUCTOR (ARG) por FULL SAIL (GB) y SUMA (ARG); SUMA (ARG) por MACON y SWEET PEGGY (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/532/seductor",
+          "observed_at": "2026-12-04T22:36:43+00:00",
+          "facts": "SEDUCTOR por FULL SAIL y SUMA; SUMA por MACON y SWEET PEGGY. MACON (1922), por SANDAL y BOURGOGNE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:36:43+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:43407",
+      "name": "SWEET PEGGY (GB)",
+      "fields": {
+        "birth_year": 1920,
+        "sire_id": "ar-studbook:382633",
+        "dam_id": "ar-studbook:388074"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8005",
+          "observed_at": "2026-12-04T22:36:43+00:00",
+          "facts": "SEDUCTOR (ARG) por FULL SAIL (GB) y SUMA (ARG); SUMA (ARG) por MACON y SWEET PEGGY (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/532/seductor",
+          "observed_at": "2026-12-04T22:36:43+00:00",
+          "facts": "SEDUCTOR por FULL SAIL y SUMA; SUMA por MACON y SWEET PEGGY. SWEET PEGGY (1920), por POMMERN y GILT BROOK."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:36:43+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:26167",
+      "name": "PARTICIPATION (GB)",
+      "fields": {
+        "birth_year": 1942,
+        "sire_id": "ar-studbook:44808",
+        "dam_id": "ar-studbook:373425"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7626",
+          "observed_at": "2026-12-04T22:38:21+00:00",
+          "facts": "COURT HARWELL (GB) por PRINCE CHEVALIER (FR) y NEUTRON (GB); NEUTRON (GB) por HYPERION (GB) y PARTICIPATION (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/2510/court-harwell-gb",
+          "observed_at": "2026-12-04T22:38:21+00:00",
+          "facts": "COURT HARWELL (GB) por PRINCE CHEVALIER (FR) y NEUTRON; NEUTRON por HYPERION (GB) y PARTICIPATION. PARTICIPATION (1942), por PRECIPITATION y ARABELLA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:21+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:27423",
+      "name": "CHANCERY (GB)",
+      "fields": {
+        "birth_year": 1936,
+        "sire_id": "ar-studbook:45319",
+        "dam_id": "ar-studbook:45320"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7879",
+          "observed_at": "2026-12-04T22:38:31+00:00",
+          "facts": "EL CURACA (ARG) por BIRON (ARG) y HORMIGUERA (ARG); HORMIGUERA (ARG) por CHANCERY (GB) y HORMIGOSA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/2936/el-curaca",
+          "observed_at": "2026-12-04T22:38:31+00:00",
+          "facts": "EL CURACA por BIRON y HORMIGUERA; HORMIGUERA por CHANCERY y HORMIGOSA. CHANCERY (1936), por BOLD ARCHER y LA CHANCE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:31+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:48316",
+      "name": "HORMIGOSA (ARG)",
+      "fields": {
+        "birth_year": 1948,
+        "sire_id": "ar-studbook:43790",
+        "dam_id": "ar-studbook:45321"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7879",
+          "observed_at": "2026-12-04T22:38:31+00:00",
+          "facts": "EL CURACA (ARG) por BIRON (ARG) y HORMIGUERA (ARG); HORMIGUERA (ARG) por CHANCERY (GB) y HORMIGOSA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/2936/el-curaca",
+          "observed_at": "2026-12-04T22:38:31+00:00",
+          "facts": "EL CURACA por BIRON y HORMIGUERA; HORMIGUERA por CHANCERY y HORMIGOSA. HORMIGOSA (1948), por GUSTY y LA HORMIGA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:31+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:14626",
+      "name": "LADY JOSEPHINE (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:369708",
+        "dam_id": "ar-studbook:381242"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/13913",
+          "observed_at": "2026-12-04T22:38:37+00:00",
+          "facts": "FAIR TRIAL (GB) por FAIRWAY (GB) y LADY JUROR (GB); LADY JUROR (GB) por SON-IN-LAW (GB) y LADY JOSEPHINE (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43853/fair-trial-gb",
+          "observed_at": "2026-12-04T22:38:37+00:00",
+          "facts": "FAIR TRIAL (GB) por FAIRWAY y LADY JUROR; LADY JUROR por SON-IN-LAW y LADY JOSEPHINE. LADY JOSEPHINE (1912), por SUNDRIDGE y AMERICUS GIRL."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:39+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:8976",
+      "name": "GUERSANT (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:43987",
+        "dam_id": "ar-studbook:43986"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/4601",
+          "observed_at": "2026-12-04T22:38:40+00:00",
+          "facts": "FELICIO (FR) por SHANTUNG (FR) y FIGHTING EDIE (GB); FIGHTING EDIE (GB) por GUERSANT (FR) y EDIE KELLY (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/53868/felicio-fr",
+          "observed_at": "2026-12-04T22:38:40+00:00",
+          "facts": "FELICIO (FR) por SHANTUNG y FIGHTING EDIE; FIGHTING EDIE por GUERSANT y EDIE KELLY. GUERSANT (1949), por BUBBLES y MONTAGNANA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:40+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49510",
+      "name": "CABALISTA (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:49138",
+        "dam_id": "ar-studbook:56557"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7795",
+          "observed_at": "2026-12-04T22:38:44+00:00",
+          "facts": "GUATAN (ARG) por FLORETISTA (ARG) y GUAYACA (ARG); GUAYACA (ARG) por CABALISTA (ARG) y PARTIDA FALSA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/799/guatan",
+          "observed_at": "2026-12-04T22:38:44+00:00",
+          "facts": "GUATAN por FLORETISTA y GUAYACA; GUAYACA por CABALISTA y PARTIDA FALSA. CABALISTA (1924), por CRAGANOUR y CUBANITA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:44+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49511",
+      "name": "PARTIDA FALSA (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:47299",
+        "dam_id": "ar-studbook:377304"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7795",
+          "observed_at": "2026-12-04T22:38:44+00:00",
+          "facts": "GUATAN (ARG) por FLORETISTA (ARG) y GUAYACA (ARG); GUAYACA (ARG) por CABALISTA (ARG) y PARTIDA FALSA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/799/guatan",
+          "observed_at": "2026-12-04T22:38:44+00:00",
+          "facts": "GUATAN por FLORETISTA y GUAYACA; GUAYACA por CABALISTA y PARTIDA FALSA. PARTIDA FALSA (1927), por LORD BASIL y NONGA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:44+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:36957",
+      "name": "FOXONA (ARG)",
+      "fields": {
+        "birth_year": 1947,
+        "sire_id": "ar-studbook:43777",
+        "dam_id": "ar-studbook:46624"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8763",
+          "observed_at": "2026-12-04T22:38:46+00:00",
+          "facts": "ILIADA (ARG) por PRONTO (ARG) y IBIXONA (ARG); IBIXONA (ARG) por BIRIKIL (FR) y FOXONA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/7054/iliada",
+          "observed_at": "2026-12-04T22:38:46+00:00",
+          "facts": "ILIADA por PRONTO y IBIXONA; IBIXONA por BIRIKIL y FOXONA. FOXONA (1947), por FOXHUNTER y VERONA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:46+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:41127",
+      "name": "VIPSANIA (FR)",
+      "fields": {
+        "birth_year": 1939,
+        "sire_id": "ar-studbook:45987",
+        "dam_id": "ar-studbook:381215"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8545",
+          "observed_at": "2026-12-04T22:38:48+00:00",
+          "facts": "JUNGLE QUEEN (ARG) por CLARO (GB) y AGRIPPINE (ARG); AGRIPPINE (ARG) por FOXHUNTER (GB) y VIPSANIA (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/45464/jungle-queen",
+          "observed_at": "2026-12-04T22:38:48+00:00",
+          "facts": "JUNGLE QUEEN por CLARO (GB) y AGRIPPINE; AGRIPPINE por FOXHUNTER y VIPSANIA. VIPSANIA (1939), por TIBERIUS y FAIR HARPIST."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:48+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:9618",
+      "name": "KIA ORA (FR)",
+      "fields": {
+        "birth_year": 1958,
+        "sire_id": "ar-studbook:51847",
+        "dam_id": "ar-studbook:51848"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/41219",
+          "observed_at": "2026-12-04T22:38:52+00:00",
+          "facts": "LA KAISERINA (ARG) por EL CURACA (ARG) y KOKKOLA (ARG); KOKKOLA (ARG) por GUATAN (ARG) y KIA ORA (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/15960/la-kaiserina",
+          "observed_at": "2026-12-04T22:38:52+00:00",
+          "facts": "LA KAISERINA por EL CURACA y KOKKOLA; KOKKOLA por GUATAN y KIA ORA (FR). KIA ORA (FR) (1958), por SOLEIL LEVANT y TINRHIR."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:38:52+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:13234",
+      "name": "BLUE TOM (USA)",
+      "fields": {
+        "birth_year": 1964,
+        "sire_id": "ar-studbook:369057",
+        "dam_id": "ar-studbook:51217"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/83256",
+          "observed_at": "2026-12-04T22:39:02+00:00",
+          "facts": "MARIE D'ARGONNE (FR) por JEFFERSON (GB) y MOHAIR (FR); MOHAIR (FR) por BLUE TOM (USA) y IMBERLINE (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/390874/marie-d-argonne-fr",
+          "observed_at": "2026-12-04T22:39:02+00:00",
+          "facts": "MARIE D'ARGONNE (FR) por JEFFERSON (GB) y MOHAIR (FR); MOHAIR (FR) por BLUE TOM y IMBERLINE. BLUE TOM (1964), por TOMPION (USA) y PINK SILK."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:03+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:42214",
+      "name": "IMBERLINE (FR)",
+      "fields": {
+        "birth_year": 1957,
+        "sire_id": "ar-studbook:48099",
+        "dam_id": "ar-studbook:45322"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/83256",
+          "observed_at": "2026-12-04T22:39:03+00:00",
+          "facts": "MARIE D'ARGONNE (FR) por JEFFERSON (GB) y MOHAIR (FR); MOHAIR (FR) por BLUE TOM (USA) y IMBERLINE (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/390874/marie-d-argonne-fr",
+          "observed_at": "2026-12-04T22:39:03+00:00",
+          "facts": "MARIE D'ARGONNE (FR) por JEFFERSON (GB) y MOHAIR (FR); MOHAIR (FR) por BLUE TOM y IMBERLINE. IMBERLINE (1957), por OCARINA y BARLEY CORN."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:03+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:37930",
+      "name": "MARTINIQUE (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:45423",
+        "dam_id": "ar-studbook:50833"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/9403",
+          "observed_at": "2026-12-04T22:39:04+00:00",
+          "facts": "MARIMAY (ARG) por LE PETIT PRINCE (FR) y MADIANA (ARG); MADIANA (ARG) por PONT L'EVEQUE (GB) y MARTINIQUE (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43898/marimay",
+          "observed_at": "2026-12-04T22:39:04+00:00",
+          "facts": "MARIMAY por LE PETIT PRINCE y MADIANA; MADIANA por PONT L'EVEQUE y MARTINIQUE. MARTINIQUE (1942), por ALAN BRECK y BASQUIÑA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:04+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:36644",
+      "name": "MI CONDESA (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:45352",
+        "dam_id": "ar-studbook:49813"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/9479",
+          "observed_at": "2026-12-04T22:39:06+00:00",
+          "facts": "MONTMARTRE (ARG) por FULL SAIL (GB) y MIGNON (ARG); MIGNON (ARG) por FOX CUB (FR) y MI CONDESA (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/5233/montmartre",
+          "observed_at": "2026-12-04T22:39:06+00:00",
+          "facts": "MONTMARTRE por FULL SAIL y MIGNON; MIGNON por FOX CUB y MI CONDESA. MI CONDESA (1936), por BARRANQUERO y PETHY."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:06+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49586",
+      "name": "CATNIP (IRE)",
+      "fields": {
+        "sire_id": "ar-studbook:49477",
+        "dam_id": "ar-studbook:57324"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8781",
+          "observed_at": "2026-12-04T22:39:12+00:00",
+          "facts": "NEARCO (ITY) por PHAROS (GB) y NOGARA (ITY); NOGARA (ITY) por HAVRESAC II (FR) y CATNIP (IRE)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43738/nearco-ity",
+          "observed_at": "2026-12-04T22:39:12+00:00",
+          "facts": "NEARCO (ITY) por PHAROS y NOGARA; NOGARA por HAVRESAC II y CATNIP. CATNIP (1910), por SPEARMINT y SIBOLA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:12+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:17754",
+      "name": "ROYAL FOREST (GB)",
+      "fields": {
+        "birth_year": 1946
+      },
+      "before": {
+        "birth_year": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/6514",
+          "observed_at": "2026-12-04T22:39:16+00:00",
+          "facts": "PASTICHE (ARG) por GUATAN (ARG) y PATACHOU (ARG); PATACHOU (ARG) por ROYAL FOREST (GB) y PALM BEACH."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/9750/pastiche",
+          "observed_at": "2026-12-04T22:39:16+00:00",
+          "facts": "PASTICHE por GUATAN y PATACHOU; PATACHOU por ROYAL FOREST y PALM BEACH. ROYAL FOREST (1946), por BOIS ROUSSEL y TUDOR MAID."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:16+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:17755",
+      "name": "PALM BEACH",
+      "fields": {
+        "birth_year": 1946,
+        "sire_id": "ar-studbook:48291",
+        "dam_id": "ar-studbook:373666"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/6514",
+          "observed_at": "2026-12-04T22:39:16+00:00",
+          "facts": "PASTICHE (ARG) por GUATAN (ARG) y PATACHOU (ARG); PATACHOU (ARG) por ROYAL FOREST (GB) y PALM BEACH."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/9750/pastiche",
+          "observed_at": "2026-12-04T22:39:16+00:00",
+          "facts": "PASTICHE por GUATAN y PATACHOU; PATACHOU por ROYAL FOREST y PALM BEACH. PALM BEACH (1946), por FELICITATION y PARCHMENT."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:17+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49085",
+      "name": "DARK LEGEND (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:44020",
+        "dam_id": "ar-studbook:373189"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/17890",
+          "observed_at": "2026-12-04T22:39:20+00:00",
+          "facts": "RUSTOM'S LEGEND (ARG) por RUSTOM PASHA (GB) y EVELYN'S LEGEND (FR); EVELYN'S LEGEND (FR) por DARK LEGEND (FR) y CONGRESSISTE (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44150/rustom-s-legend",
+          "observed_at": "2026-12-04T22:39:20+00:00",
+          "facts": "RUSTOM'S LEGEND por RUSTOM PASHA y EVELYN'S LEGEND; EVELYN'S LEGEND por DARK LEGEND y CONGRESSISTE (FR). DARK LEGEND (1914), por DARK RONALD y GOLDEN LEGEND."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:20+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49086",
+      "name": "CONGRESSISTE (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:390237",
+        "dam_id": "ar-studbook:390238"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/17890",
+          "observed_at": "2026-12-04T22:39:20+00:00",
+          "facts": "RUSTOM'S LEGEND (ARG) por RUSTOM PASHA (GB) y EVELYN'S LEGEND (FR); EVELYN'S LEGEND (FR) por DARK LEGEND (FR) y CONGRESSISTE (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44150/rustom-s-legend",
+          "observed_at": "2026-12-04T22:39:20+00:00",
+          "facts": "RUSTOM'S LEGEND por RUSTOM PASHA y EVELYN'S LEGEND; EVELYN'S LEGEND por DARK LEGEND y CONGRESSISTE (FR). CONGRESSISTE (FR) (1912), por PHOENIX y CYPRIOTE (FR)."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:21+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:60105",
+      "name": "CULMINANT (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:173",
+        "dam_id": "ar-studbook:44601"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/53073",
+          "observed_at": "2026-12-04T22:39:26+00:00",
+          "facts": "SEARCHING (ARG) por SALT MARSH (USA) y SUN CRY (ARG); SUN CRY (ARG) por SOLAZO (USA) y CULMINANT (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/109375/searching",
+          "observed_at": "2026-12-04T22:39:26+00:00",
+          "facts": "SEARCHING por SALT MARSH (USA) y SUN CRY; SUN CRY por SOLAZO y CULMINANT. CULMINANT (1956), por MAKE TRACKS y SECRETA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:26+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:56487",
+      "name": "AFFECTION (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:371275",
+        "dam_id": "ar-studbook:371276"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/9398",
+          "observed_at": "2026-12-04T22:39:36+00:00",
+          "facts": "SUN AGAIN (USA) por SUN TEDDY (USA) y HUG AGAIN (USA); HUG AGAIN (USA) por STIMULUS (USA) y AFFECTION (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/45962/sun-again-usa",
+          "observed_at": "2026-12-04T22:39:36+00:00",
+          "facts": "SUN AGAIN (USA) por SUN TEDDY y HUG AGAIN; HUG AGAIN por STIMULUS y AFFECTION. AFFECTION (1914), por ISIDOR y ONE I LOVE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:36+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:38284",
+      "name": "TALOCHE (ARG)",
+      "fields": {
+        "birth_year": 1941,
+        "sire_id": "ar-studbook:45303",
+        "dam_id": "ar-studbook:47558"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/37931",
+          "observed_at": "2026-12-04T22:39:40+00:00",
+          "facts": "TRACA (ARG) por THE YUVARAJ (GB) y TRIQUE (ARG); TRIQUE (ARG) por EMBRUJO (ARG) y TALOCHE (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/46158/traca",
+          "observed_at": "2026-12-04T22:39:40+00:00",
+          "facts": "TRACA por THE YUVARAJ y TRIQUE; TRIQUE por EMBRUJO y TALOCHE. TALOCHE (1941), por PARLANCHIN y CRAVACHE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:40+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:15837",
+      "name": "SANSOVINO (GB)",
+      "fields": {
+        "birth_year": 1921,
+        "sire_id": "ar-studbook:47009",
+        "dam_id": "ar-studbook:56529"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7942",
+          "observed_at": "2026-12-04T22:39:42+00:00",
+          "facts": "TUDOR MINSTREL (GB) por OWEN TUDOR (GB) y SANSONNET (GB); SANSONNET (GB) por SANSOVINO (GB) y LADY JUROR (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43867/tudor-minstrel-gb",
+          "observed_at": "2026-12-04T22:39:42+00:00",
+          "facts": "TUDOR MINSTREL (GB) por OWEN TUDOR y SANSONNET; SANSONNET por SANSOVINO y LADY JUROR. SANSOVINO (1921), por SWYNFORD y GONDOLETTE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:42+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:14627",
+      "name": "LADY JUROR (GB)",
+      "fields": {
+        "birth_year": 1919
+      },
+      "before": {
+        "birth_year": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7942",
+          "observed_at": "2026-12-04T22:39:42+00:00",
+          "facts": "TUDOR MINSTREL (GB) por OWEN TUDOR (GB) y SANSONNET (GB); SANSONNET (GB) por SANSOVINO (GB) y LADY JUROR (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43867/tudor-minstrel-gb",
+          "observed_at": "2026-12-04T22:39:42+00:00",
+          "facts": "TUDOR MINSTREL (GB) por OWEN TUDOR y SANSONNET; SANSONNET por SANSOVINO y LADY JUROR. LADY JUROR (1919), por SON-IN-LAW y LADY JOSEPHINE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:39:43+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos maternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:13049",
+      "name": "ASTRONOMIE (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:45245",
+        "dam_id": "ar-studbook:373328"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8465",
+          "observed_at": "2026-12-04T22:43:42+00:00",
+          "facts": "ABDOS (FR) por ARBAR (FR) y PRETTY LADY (GB); ARBAR (FR) por DJEBEL (FR) y ASTRONOMIE (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/56833/abdos-fr",
+          "observed_at": "2026-12-04T22:43:42+00:00",
+          "facts": "ABDOS (FR) por ARBAR y PRETTY LADY; ARBAR por DJEBEL (FR) y ASTRONOMIE. ASTRONOMIE (1932), por ASTERUS y LIKKA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:43:42+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:43405",
+      "name": "BRIDGE OF CANNY (GB)",
+      "fields": {
+        "birth_year": 1903,
+        "sire_id": "ar-studbook:374098",
+        "dam_id": "ar-studbook:376148"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/52847",
+          "observed_at": "2026-12-04T22:43:46+00:00",
+          "facts": "AIMEE (ARG) por PICACERO (ARG) y APHRODITE (ARG); PICACERO (ARG) por BRIDGE OF CANNY (GB) y PICARA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/372136/aimee",
+          "observed_at": "2026-12-04T22:43:46+00:00",
+          "facts": "AIMEE por PICACERO y APHRODITE; PICACERO por BRIDGE OF CANNY y PICARA. BRIDGE OF CANNY (1903), por LOVE WISELY y SANTA BRIGIDA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:43:46+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:43406",
+      "name": "PICARA (ARG)",
+      "fields": {
+        "birth_year": 1899,
+        "sire_id": "ar-studbook:381059",
+        "dam_id": "ar-studbook:381052"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/52847",
+          "observed_at": "2026-12-04T22:43:46+00:00",
+          "facts": "AIMEE (ARG) por PICACERO (ARG) y APHRODITE (ARG); PICACERO (ARG) por BRIDGE OF CANNY (GB) y PICARA (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/372136/aimee",
+          "observed_at": "2026-12-04T22:43:46+00:00",
+          "facts": "AIMEE por PICACERO y APHRODITE; PICACERO por BRIDGE OF CANNY y PICARA. PICARA (1899), por NEAPOLIS y PICARDIA."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:43:46+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:40971",
+      "name": "DURBAN (FR)",
+      "fields": {
+        "birth_year": 1918,
+        "sire_id": "ar-studbook:372233",
+        "dam_id": "ar-studbook:372235"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8578",
+          "observed_at": "2026-12-04T22:43:50+00:00",
+          "facts": "AMBIORIX (FR) por TOURBILLON (FR) y LAVENDULA (FR); TOURBILLON (FR) por KSAR (FR) y DURBAN (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43941/ambiorix-fr",
+          "observed_at": "2026-12-04T22:43:50+00:00",
+          "facts": "AMBIORIX (FR) por TOURBILLON (FR) y LAVENDULA; TOURBILLON (FR) por KSAR y DURBAN. DURBAN (1918), por DURBAR y BANSHEE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:43:50+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:17916",
+      "name": "COS (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:44022",
+        "dam_id": "ar-studbook:44023"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/38327",
+          "observed_at": "2026-12-04T22:43:51+00:00",
+          "facts": "APRECIADA (ARG) por RUSTOM PASHA (GB) y AÑAPA (ARG); RUSTOM PASHA (GB) por SON-IN-LAW (GB) y COS (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/45546/apreciada",
+          "observed_at": "2026-12-04T22:43:51+00:00",
+          "facts": "APRECIADA por RUSTOM PASHA y AÑAPA; RUSTOM PASHA por SON-IN-LAW y COS. COS (1920), por FLYING ORB y RENAISSANCE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:43:51+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:37850",
+      "name": "WAFFLES (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:47042",
+        "dam_id": "ar-studbook:47044"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/38414",
+          "observed_at": "2026-12-04T22:44:03+00:00",
+          "facts": "BIEN AIMEE (ARG) por PARWIZ (GB) y AIMEE (ARG); PARWIZ (GB) por PHALARIS (GB) y WAFFLES (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/51730/bien-aimee",
+          "observed_at": "2026-12-04T22:44:03+00:00",
+          "facts": "BIEN AIMEE por PARWIZ y AIMEE; PARWIZ por PHALARIS y WAFFLES. WAFFLES (1917), por BUCKWHEAT y LADY MISCHIEF."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:03+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:40540",
+      "name": "BIRIBI (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:49008",
+        "dam_id": "ar-studbook:381119"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7882",
+          "observed_at": "2026-12-04T22:44:05+00:00",
+          "facts": "BIRON (ARG) por BIRIKIL (FR) y CANCAGUA (ARG); BIRIKIL (FR) por BIRIBI (FR) y KILL LADY (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/6444/biron",
+          "observed_at": "2026-12-04T22:44:05+00:00",
+          "facts": "BIRON por BIRIKIL y CANCAGUA; BIRIKIL por BIRIBI y KILL LADY. BIRIBI (1923), por RABELAIS (GB) y LA BIDOUZE."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:05+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:40541",
+      "name": "KILL LADY (FR)",
+      "fields": {
+        "birth_year": 1927,
+        "sire_id": "ar-studbook:381121",
+        "dam_id": "ar-studbook:381124"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7882",
+          "observed_at": "2026-12-04T22:44:05+00:00",
+          "facts": "BIRON (ARG) por BIRIKIL (FR) y CANCAGUA (ARG); BIRIKIL (FR) por BIRIBI (FR) y KILL LADY (FR)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/6444/biron",
+          "observed_at": "2026-12-04T22:44:05+00:00",
+          "facts": "BIRON por BIRIKIL y CANCAGUA; BIRIKIL por BIRIBI y KILL LADY. KILL LADY (1927), por TRESPASSER y KILKERLEY."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:05+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:14895",
+      "name": "MARGUERITE (USA)",
+      "fields": {
+        "sire_id": "ar-studbook:371324",
+        "dam_id": "ar-studbook:371325"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/38852",
+          "observed_at": "2026-12-04T22:44:13+00:00",
+          "facts": "BOLD IRISH (USA) por FIGHTING FOX (USA) y ERIN (USA); FIGHTING FOX (USA) por SIR GALLAHAD III(FR) y MARGUERITE (USA)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/48684/bold-irish-usa",
+          "observed_at": "2026-12-04T22:44:13+00:00",
+          "facts": "BOLD IRISH (USA) por FIGHTING FOX y ERIN; FIGHTING FOX por SIR GALLAHAD III y MARGUERITE. MARGUERITE (1920), por CELT y FAIRY RAY."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:13+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:13570",
+      "name": "COPYRIGHT (GB)",
+      "fields": {
+        "birth_year": 1918,
+        "sire_id": "ar-studbook:48019",
+        "dam_id": "ar-studbook:48020"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8759",
+          "observed_at": "2026-12-04T22:44:25+00:00",
+          "facts": "CHURRINCHE (ARG) por CONGREVE (ARG) y URRACA (ARG); CONGREVE (ARG) por COPYRIGHT (GB) y PER NOI (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43860/churrinche",
+          "observed_at": "2026-12-04T22:44:25+00:00",
+          "facts": "CHURRINCHE por CONGREVE y URRACA; CONGREVE por COPYRIGHT y PER NOI. COPYRIGHT (1918), por TRACERY y RECTIFY."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:25+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:21602",
+      "name": "PER NOI (ARG)",
+      "fields": {
+        "birth_year": 1916,
+        "sire_id": "ar-studbook:48021",
+        "dam_id": "ar-studbook:48022"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8759",
+          "observed_at": "2026-12-04T22:44:25+00:00",
+          "facts": "CHURRINCHE (ARG) por CONGREVE (ARG) y URRACA (ARG); CONGREVE (ARG) por COPYRIGHT (GB) y PER NOI (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43860/churrinche",
+          "observed_at": "2026-12-04T22:44:25+00:00",
+          "facts": "CHURRINCHE por CONGREVE y URRACA; CONGREVE por COPYRIGHT y PER NOI. PER NOI (1916), por PERRIER y MY QUEEN."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:25+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:14874",
+      "name": "MANNA (IRE)",
+      "fields": {
+        "sire_id": "ar-studbook:43740",
+        "dam_id": "ar-studbook:47033"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8285",
+          "observed_at": "2026-12-04T22:44:27+00:00",
+          "facts": "CLARO (GB) por COLOMBO (GB) y CLOVELLY (GB); COLOMBO (GB) por MANNA (IRE) y LADY NAIRNE (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/261/claro-gb",
+          "observed_at": "2026-12-04T22:44:27+00:00",
+          "facts": "CLARO (GB) por COLOMBO y CLOVELLY; COLOMBO por MANNA y LADY NAIRNE. MANNA (1922), por PHALARIS y WAFFLES."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:27+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:37844",
+      "name": "LADY NAIRNE (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:45215",
+        "dam_id": "ar-studbook:373414"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8285",
+          "observed_at": "2026-12-04T22:44:27+00:00",
+          "facts": "CLARO (GB) por COLOMBO (GB) y CLOVELLY (GB); COLOMBO (GB) por MANNA (IRE) y LADY NAIRNE (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/261/claro-gb",
+          "observed_at": "2026-12-04T22:44:27+00:00",
+          "facts": "CLARO (GB) por COLOMBO y CLOVELLY; COLOMBO por MANNA y LADY NAIRNE. LADY NAIRNE (1919), por CHAUCER y LAMMERMUIR."
+        }
+      ],
+      "reviewed_at": "2026-12-04T22:44:27+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
     }
   ]
 }
