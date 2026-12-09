@@ -1,6 +1,6 @@
 import {exportURL} from './downloads.js';
 export function rankingsPage({intro,icon}) {
-  return `${intro('La trayectoria en cifras','Los grandes, por sus ganancias.','Rankings con fuente, moneda y país de nacimiento. Uruguay tiene su propio lugar.',`<a class="button light" href="${exportURL()}">${icon('download')} Exportar Excel</a>`)}<p class="notice">Estos rankings usan la base real, incluso si estás explorando ejemplos ficticios. Cada lista conserva el alcance de su fuente: los premios de distintos circuitos y monedas no se suman.</p><div id="rankings-root" aria-live="polite"><div class="loading-state">Consultando rankings guardados…</div></div>`;
+  return `${intro('Rankings por ganancias','',`<a class="button light" href="${exportURL()}">${icon('download')} Exportar Excel</a>`)}<p class="notice">Cada lista conserva el circuito, la moneda y el período de su fuente.</p><div id="rankings-root" aria-live="polite"><div class="loading-state">Consultando rankings guardados…</div></div>`;
 }
 
 export async function bindRankings({api,esc,safeURL,icon}) {
