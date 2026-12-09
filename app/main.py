@@ -353,6 +353,11 @@ def stats(demo:bool=False):
     rows=db.horse_rows(demo)
     with db.connection() as con:
         n=con.execute("SELECT COUNT(*) FROM results WHERE is_demo=0").fetchone()[0]
+        recent_starts = [dict(row) for row in con.execute("""
+            SELECT horse_id, horse_name, race_name, track, date, position, finish_status
+            FROM results WHERE is_demo=?
+            ORDER BY date DESC, track, race_name, position IS NULL, position, id LIMIT 4
+        """, (int(demo),))]
         ranked=0 if demo else con.execute('SELECT COUNT(DISTINCT horse_id) FROM ranking_entries').fetchone()[0]
     complete=0
     nodes={h['id']:h for h in rows}
@@ -375,7 +380,7 @@ def stats(demo:bool=False):
     import json
     sync_path = Path(__file__).resolve().parents[1] / 'samples' / 'results_sync.json'
     sync = json.loads(sync_path.read_text()) if sync_path.exists() else {}
-    return {"results_sync":sync,"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
+    return {"recent_starts":recent_starts,"results_sync":sync,"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
 
 
 @app.post("/api/import")

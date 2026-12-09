@@ -1,6 +1,6 @@
 export function uruguayPanel({icon}) {
   return `<div id="uruguay-import">
-    <div class="uy-section-heading"><span class="tag">🇺🇾 CONECTORES DE URUGUAY</span><h2>Del registro a tu base.</h2><p class="section-description">Consultá los servicios públicos oficiales. Los registros conservan su ID, fuente y fecha de incorporación.</p></div>
+    <div class="uy-section-heading"><span class="tag">🇺🇾 CONECTORES DE URUGUAY</span><h2>Registros de Uruguay</h2><p class="section-description">Consultá los servicios públicos oficiales. Los registros conservan su ID, fuente y fecha de incorporación.</p></div>
     <section class="uy-import-section"><h3>Buscar en el Stud Book Uruguayo</h3><p class="subtle-note">Elegí el ejemplar por su año y sus progenitores. Los nombres parecidos pueden corresponder a caballos distintos.</p>
       <form id="uy-search-form" class="uy-search-form"><label class="field"><span>Nombre del caballo</span><input class="input" id="uy-search" placeholder="Ej.: Invasor, Mad Sharp…" minlength="3" maxlength="120" required></label><button class="button primary" type="submit">${icon('search')} Buscar</button></form>
       <div id="uy-search-results" aria-live="polite"></div>

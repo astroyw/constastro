@@ -27,7 +27,8 @@ async def main():
         await page.locator('.stats-grid').wait_for()
         assert str(len(data['horses']['real'])) in (await page.locator('.stat .number').first.inner_text()).replace('.','')
         summary=data['stats']['real']['historical_review']
-        assert f"{summary['complete']} árboles completos" in await page.locator('#historical-review-summary').inner_text()
+        await page.locator('.coverage-details summary').click()
+        assert f"{summary['complete']} tienen todas sus ramas documentadas" in await page.locator('#historical-review-summary').inner_text()
         await page.screenshot(path=str(ROOT/'exports'/'previsualizacion-actual.png'),full_page=True)
         await page.goto(BASE+'/#rankings')
         for ident,count in (('equibase-200',200),('arg-100',100),('uru-100',100)):
@@ -55,7 +56,7 @@ async def main():
         dams=await page.locator('#dam option').evaluate_all('(items)=>items.map(e=>e.value).filter(Boolean)')
         await page.locator('#dam').select_option(dams[0])
         expected=analyze('uy-studbook:49882',dams[0],data['horses']['real'])
-        await page.get_by_role('button',name='Analizar parentesco').click()
+        await page.get_by_role('button',name='Evaluar cruce').click()
         await page.locator('.coefficient').wait_for()
         text=(await page.locator('.coefficient').inner_text()).replace('%','').replace(',','.').strip()
         assert abs(float(text)-expected['coefficient'])<0.0001
@@ -63,11 +64,12 @@ async def main():
         await page.locator('.result-panel').first.wait_for()
         assert await page.locator('.result-panel tbody tr').count()==sum(r['country']=='URU' for r in data['results'])
         await page.locator('#result-date').fill('2026-10-18')
-        await page.wait_for_function("document.querySelectorAll('.result-panel tbody tr').length===6")
-        await page.locator('#result-date').fill('2026-01-01')
+        expected_count=sum(r['country']=='URU' and r['date']=='2026-10-18' for r in data['results'])
+        await page.wait_for_function("n=>document.querySelectorAll('.result-panel tbody tr').length===n",arg=expected_count)
+        await page.locator('#result-date').fill('1900-01-01')
         await page.locator('#results-content .empty-state').wait_for()
         await page.goto(BASE+'/#datos')
-        await page.get_by_role('heading',name='Una base para explorar').wait_for()
+        await page.get_by_role('heading',name='Registros disponibles').wait_for()
         assert await page.locator('form').count()==1  # Global search only; no import forms.
         async with page.expect_download() as download_info:
             await page.get_by_role('link',name='Descargar Excel completo',exact=True).click()
@@ -80,22 +82,11 @@ async def main():
         assert 'Ramas pendientes' in workbook.sheetnames
         assert sum(1 for _ in workbook['Ramas pendientes'].rows)>1
         workbook.close()
-        await page.locator('#mode-button').click()
-        await page.get_by_role('link',name='Descargar Excel de ejemplo',exact=True).wait_for()
-        async with page.expect_download() as demo_info:
-            await page.get_by_role('link',name='Descargar Excel de ejemplo',exact=True).click()
-        assert (await demo_info.value).suggested_filename=='Linaje_DEMOSTRACION.xlsx'
-        await page.goto(BASE+'/#compatibilidad')
-        await page.get_by_role('button',name='Analizar parentesco').click()
-        await page.locator('.coefficient').wait_for()
-        demo_expected=analyze('demo-faro','demo-brisa',data['horses']['demo'])
-        demo_text=(await page.locator('.coefficient').inner_text()).replace('%','').replace(',','.').strip()
-        assert abs(float(demo_text)-demo_expected['coefficient'])<0.0001
-        await page.locator('#mode-button').click()
+        await page.locator('#theme-toggle').click()
+        await page.get_by_role('button',name='Modo claro').wait_for()
         await page.goto(BASE+'/#fuentes')
         await page.locator('.source-card').first.wait_for()
-        assert 'HTTP 403' in await page.locator('.reference-check').inner_text()
-        assert 'No se importaron datos' in await page.locator('.reference-check').inner_text()
+        assert 'PedigreeQuery' in await page.locator('.reference-check').inner_text()
         await page.set_viewport_size({'width':390,'height':844})
         await page.goto(BASE+'/#rankings')
         await page.locator('#ranking-rows').wait_for()
@@ -105,7 +96,7 @@ async def main():
         assert not [url for url in requests if '/api/' in url],requests
         assert len([url for url in requests if '/data/site.json' in url])==(0 if await page.locator('#linaje-data').count() else 1)
         await browser.close()
-        print('PASS: Netlify edition, expanded records, 400 positions, 14 ancestors, Wright parity, results, real/demo Excel, mobile, no backend requests.')
+        print('PASS: Netlify edition, expanded records, 400 positions, 14 ancestors, Wright parity, results, Excel and theme switch, mobile, no backend requests.')
 
 
 if __name__=='__main__':asyncio.run(main())

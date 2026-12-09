@@ -27,6 +27,14 @@ async def main():
         frame=page.frame_locator('#linaje-preview')
         await frame.locator('.stats-grid').wait_for(timeout=60000)
         print('Public preview loaded:',await frame.locator('.stat .number').first.inner_text(),flush=True)
+        await frame.locator('.recent-starts button').first.click()
+        assert await frame.locator('[data-campaign]').evaluate('e=>e===document.activeElement')
+        await frame.locator('[data-jump="pedigree"]').click()
+        await frame.locator('#close-horse').click()
+        await frame.locator('#lookup-name').fill('ACENTO FINAL')
+        await frame.locator('#lookup-name-options [role=option]').first.click()
+        await frame.locator('#horse-cross').click()
+        assert await frame.locator('#sire-search').input_value()=='ACENTO FINAL'
         await frame.locator('a[data-route="caballos"]').click()
         await frame.locator('#horse-search').fill('ACENTO FINAL');await frame.locator('#horse-search').press('Escape')
         await frame.get_by_role('button',name='ACENTO FINAL',exact=True).click()
@@ -36,7 +44,7 @@ async def main():
         await frame.locator('a[data-route="compatibilidad"]').click()
         await frame.locator('#sire').select_option('ar-studbook:428095')
         await frame.locator('#dam').select_option('ar-studbook:422102')
-        await frame.get_by_role('button',name='Analizar parentesco').click()
+        await frame.get_by_role('button',name='Evaluar cruce').click()
         await frame.locator('.affinity-grid').wait_for();assert await frame.locator('.affinity-grid article').count()==5
         await frame.locator('a[data-route="datos"]').click()
         async with page.expect_download(timeout=60000) as pending:

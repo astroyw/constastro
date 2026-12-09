@@ -55,3 +55,104 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
 @media print {
   :root, :root[data-theme] { color-scheme: light; }
 }
+
+/* Consulta y navegación */
+:root { --secondary-ink: light-dark(#526355, #bdccbe); }
+.topbar { height: 68px; }
+.brand { margin-bottom: 36px; }
+.help-link { color: var(--secondary-ink); font-size: 12px; }
+.nav-link { color: var(--secondary-ink); font-size: 14px; }
+#theme-toggle { border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; color: var(--ink); font-size: 12px; }
+#theme-toggle:hover { background: var(--pale); }
+.page-intro { margin-block: 8px 24px; }
+.page-intro h1 { font-size: clamp(32px, 3.4vw, 49px); line-height: 1.1; margin: 0; }
+.page-intro p { margin: 10px 0 0; color: var(--secondary-ink); }
+.lookup { position: relative; z-index: 2; background: #203c30; border-radius: 12px; color: #fafaf2; }
+.lookup-art { position: absolute; inset: 0 0 0 auto; height: 100%; width: 42%; object-fit: contain; pointer-events: none; }
+.lookup-content { position: relative; width: 63%; padding: clamp(25px,3vw,44px); }
+.lookup h1 { font-size: clamp(34px,3.6vw,56px); line-height: 1.05; letter-spacing: -.045em; margin: 0 0 13px; }
+.lookup label { color: #e0eadc; font-size: 15px; line-height: 1.5; }
+.lookup-field { display: flex; align-items: center; gap: 10px; padding: 5px 5px 5px 14px; margin: 17px 0 13px; color: #283f31; background: #fafbf5; border-radius: 7px; }
+.lookup-field input { flex: 1; width: 0; border: 0; background: transparent; color: #233d30; min-height: 36px; font-size: 16px; }
+.lookup-field input::placeholder { color: #586759; }
+.lookup-field .button { height: 38px; }
+.lookup-field .horse-suggestions { width: 100%; max-width: 100%; color: var(--ink); }
+.lookup-link { color: #e1ebcb; font-size: 13px; display: inline-flex; align-items: center; gap: 7px; }
+.lookup-link:hover { text-decoration: underline; }
+.lookup-link .icon { width: 15px; }
+.overview-stats { gap: 0; border: 1px solid var(--line); border-radius: 9px; background: var(--white); margin: 19px 0 25px; }
+.overview-stats .stat { background: none; border: 0; border-radius: 0; margin: 14px 0; padding: 1px clamp(12px,1.4vw,23px); }
+.overview-stats .stat + .stat { border-left: 1px solid var(--line); }
+.overview-stats .number { color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.overview-stats .label { margin: 5px 0 0; color: var(--secondary-ink); font-size: 12px; line-height: 1.4; }
+.overview-stats .stat-icon { position: static; float: right; margin: 0; width: auto; height: auto; background: none; color: var(--secondary-ink); }
+.overview-stats .stat-icon .icon { width: 16px; height: 16px; }
+.dashboard-grid, .dashboard-grid > *, .home-section { min-width: 0; }
+.panel-header h2,.section-top h2 { font-size: 19px; line-height: 1.3; }
+.horse-table th { font-size: 10px; color: var(--secondary-ink); font-weight: 650; }
+.horse-table td,.horse-table small { color: var(--secondary-ink); }
+.horse-table td { font-size: 13px; }
+.horse-table small { font-size: 12px; margin-top: 3px; line-height: 1.45; }
+.horse-name-button { text-align: left; }
+.recent-starts td, .recent-starts th { padding: 12px 16px; }
+.recent-starts td:first-child { min-width: 150px; }
+.recent-starts td:last-child,.recent-starts th:last-child { text-align: right; }
+.recent-starts time { white-space: nowrap; }
+.finish-place { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+.pairing-card { display: flex; align-items: start; flex-direction: column; padding: 24px; border: 1px solid var(--line); border-top: 3px solid var(--green); border-radius: 9px; background: var(--pale); }
+.pairing-card h2 { font: 28px/1.1 var(--serif); letter-spacing: -.035em; }
+.pairing-card p,.coverage-details p,.method-definitions dd { line-height: 1.6; color: var(--secondary-ink); }
+.pairing-card .button { margin-top: auto; }
+.home-section { margin-top: 24px; }
+.coverage-details { padding: 17px 0; border-top: 1px solid var(--line); margin-top: 20px; }
+.coverage-details summary,.affinity-grid summary { color: var(--green); font-weight: 600; cursor: pointer; }
+.horse-sections { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 10px clamp(12px,3vw,30px); background: var(--white); border-bottom: 1px solid var(--line); }
+.horse-sections button { padding: 8px 12px; border: 1px solid var(--line); color: var(--green); background: var(--white); border-radius: 5px; font-weight: 600; }
+.horse-sections button:hover { background: var(--pale); }
+.horse-sections .horse-cross { margin-left: auto; background: var(--pale); }
+.dialog-content [tabindex="-1"] { scroll-margin-top: 12px; }
+.method-definitions { margin: 21px 0; }
+.method-definitions dt { font-weight: 650; margin-top: 18px; }
+.method-definitions dd { margin: 5px 0 0; }
+#cross-form { margin-top: 18px; }
+.affinity-grid article { align-content: start; }
+@media (max-width: 800px) {
+  .lookup-art { width: 34%; }
+  .lookup-content { width: 73%; }
+  .pairing-card .cross-symbol { display: none; }
+}
+@media (max-width: 600px) {
+  .lookup-content { width: 100%; padding: 24px 18px; }
+  .lookup-art { width: 32%; height: 95px; opacity: .22; }
+  .lookup label { max-width: 29ch; display: block; }
+  .overview-stats .stat { margin: 10px 0; }
+  .overview-stats .stat:nth-child(3) { border-left: none; }
+  .overview-stats .label { font-size: 12px; }
+  .overview-stats .stat-icon { display: none; }
+  .panel-header h2,.section-top h2 { font-size: 17px; }
+  .panel-header a,.section-top a { flex-shrink: 0; }
+  .recent-starts td,.recent-starts th { padding: 10px 8px; }
+  .recent-starts td:first-child { min-width: 110px; }
+  .recent-starts td,.recent-starts small { font-size: 11px; }
+  .horse-sections { gap: 6px; }
+  .horse-sections button { padding: 8px; font-size: 12px; }
+  .horse-sections .horse-cross { margin-left: 0; }
+}
+.recent-starts small,.parent-cell small { display: block; }
+.recent-starts .horse-name-button,.horse-name-cell .horse-name-button { font-size: 13px; font-weight: 650; }
+.lookup-link,.lookup-field .button,.pairing-card .button,.panel-header .button { font-size: 13px; }
+.pairing-card .cross-symbol { margin: 0 0 14px; padding: 0; background: none; }
+.brand-mark { letter-spacing: 0; }
+.horse-dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
+.horse-dialog .dialog-content { min-height: 0; overflow-y: auto; }
+.dialog-header,.horse-sections { flex-shrink: 0; }
+@media (max-height: 460px) {
+  .horse-dialog[open] { display: block; overflow-y: auto; }
+  .horse-dialog .dialog-content { overflow: visible; }
+}
+@media (max-width: 680px) {
+  .sidebar:not(.open) { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sidebar { transition: none; }
+}

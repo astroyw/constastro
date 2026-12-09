@@ -46,6 +46,6 @@ const fullCampaigns=fullFamilies.flatMap(h=>Array.from({length:5},(_,i)=>race(h.
 assert.equal(classic(fullFamilies,fullCampaigns).confidence,'Moderada');
 assert.equal(classic(fullFamilies,fullCampaigns.map(r=>({...r,field_size:null}))).confidence,'Baja');
 const html=performancePanel(performance('s','d',horses,[]));
-assert.equal((html.match(/<strong>50 \/ 100<\/strong>/g)||[]).length,5);
-assert.ok(!html.includes('Sin datos suficientes'));assert.ok(html.includes('Base neutral'));assert.ok(html.includes('ni una predicción genética validada'));assert.ok(html.includes('Confianza: Sin evidencia'));
+assert.equal((html.match(/<strong>Sin evidencia<\/strong>/g)||[]).length,5);
+assert.ok(!html.includes('Sin datos suficientes'));assert.ok(html.includes('Base neutral'));assert.equal((html.match(/50 \/ 100 · Base neutral/g)||[]).length,5);assert.ok(html.includes('Confianza: Sin evidencia'));
 console.log('PASS: 0–100 regularized scores, explicit neutral prior, small/one-sided samples, rank-only evidence, conflicts, deduplication, shared ancestors and distance attenuation.');

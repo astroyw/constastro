@@ -18,7 +18,7 @@ El servidor usa el puerto 8000, configurable mediante `PORT`. `GET /api/health` 
 
 ## Funciones disponibles
 
-- Panorama con foco en Uruguay y separación entre datos reales y demostración.
+- Consulta por nombre desde el inicio, últimas actuaciones registradas, cobertura de la base y selector de tema claro u oscuro.
 - Biblioteca de caballos, búsqueda por nombre, país de registro y sexo, con páginas de 50 registros.
 - Fichas con padres, cuatro abuelos y ocho bisabuelos; navegación a cada ancestro y campaña de resultados vinculados por ID, filtros por año e hipódromo y detalles de cada actuación.
 - Análisis de parentesco de un padrillo y una yegua: F esperado de la cría (Wright), cobertura y ancestros compartidos. Usa el árbol disponible completo; cobertura y ancestros compartidos resumen tres generaciones.
