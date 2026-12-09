@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T21:52:52+00:00",
+    "generated_at": "2026-12-09T22:08:59+00:00",
     "target_birth_year": 1935,
     "original_targets": 2452,
-    "records_after_expansion": 11859,
-    "added_records": 9407,
+    "records_after_expansion": 11855,
+    "added_records": 9403,
     "trees_complete": 270,
     "trees_pending": 2182,
     "verification_status": {
@@ -14,7 +14,7 @@
     },
     "all_data_two_sources_verified": 0,
     "scope": "Targets fixed before expansion. New ancestors only support their branches until documented birth <=1935. Distinct publisher records are compared without merging identities. Earnings and campaigns still lack independent corroboration.",
-    "unique_pending_relationships": 2144
+    "unique_pending_relationships": 2142
   },
   "horses": [
     {
@@ -440,7 +440,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/426748/adorado-rim",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 541,
+        "ancestor_count": 540,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 27,
@@ -554,7 +554,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 200,
+        "terminals_1935": 199,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -1112,7 +1112,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/436186/amor-de-contramano",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 718,
+        "ancestor_count": 716,
         "max_generation": 13,
         "oldest_year": 1911,
         "missing_links": 34,
@@ -1254,7 +1254,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 252,
+        "terminals_1935": 251,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -1855,7 +1855,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427259/argomasa",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 408,
+        "ancestor_count": 407,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 10,
@@ -1901,7 +1901,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 162,
+        "terminals_1935": 161,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -4142,7 +4142,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/398220/belleza-de-arteaga",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 528,
+        "ancestor_count": 527,
         "max_generation": 13,
         "oldest_year": 1911,
         "missing_links": 24,
@@ -4244,7 +4244,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 199,
+        "terminals_1935": 198,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -4277,7 +4277,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/433237/bichita-de-luz",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 547,
+        "ancestor_count": 546,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 32,
@@ -4411,7 +4411,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 198,
+        "terminals_1935": 197,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -4444,7 +4444,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/414168/billion",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 621,
+        "ancestor_count": 620,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 20,
@@ -4530,7 +4530,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 237,
+        "terminals_1935": 236,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -5056,7 +5056,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424661/brienne-trigger",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 463,
+        "ancestor_count": 462,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 14,
@@ -5118,7 +5118,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 185,
+        "terminals_1935": 184,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -5490,7 +5490,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/422968/bronx",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 391,
+        "ancestor_count": 390,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -5548,7 +5548,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 150,
+        "terminals_1935": 149,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -6815,7 +6815,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437879/cazador-de-areco",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 589,
+        "ancestor_count": 588,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 23,
@@ -6946,7 +6946,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/433772/ceniza-pampa",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 541,
+        "ancestor_count": 540,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 22,
@@ -7324,7 +7324,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/400480/che-maga",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 374,
+        "ancestor_count": 373,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 15,
@@ -7390,7 +7390,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 143,
+        "terminals_1935": 142,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -7423,7 +7423,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427143/chelato",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 508,
+        "ancestor_count": 507,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 18,
@@ -7501,7 +7501,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 199,
+        "terminals_1935": 198,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -8783,7 +8783,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427053/coni-fizz",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 443,
+        "ancestor_count": 442,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 16,
@@ -9001,7 +9001,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429972/cuan-chef",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 476,
+        "ancestor_count": 474,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 19,
@@ -9083,7 +9083,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 174,
+        "terminals_1935": 173,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -10434,7 +10434,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427450/descamisado",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 561,
+        "ancestor_count": 560,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 16,
@@ -10504,7 +10504,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 221,
+        "terminals_1935": 220,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -10696,7 +10696,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/397843/despacito",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 505,
+        "ancestor_count": 504,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 26,
@@ -10806,7 +10806,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 191,
+        "terminals_1935": 190,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -11947,7 +11947,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/415529/don-champagne",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 513,
+        "ancestor_count": 512,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 28,
@@ -12098,7 +12098,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437739/don-griego",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 449,
+        "ancestor_count": 448,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 15,
@@ -12499,7 +12499,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/435943/don-zahir",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 494,
+        "ancestor_count": 492,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 30,
@@ -12625,7 +12625,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 186,
+        "terminals_1935": 185,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -12658,7 +12658,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/435424/dona-vainilla",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 505,
+        "ancestor_count": 504,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 25,
@@ -13715,7 +13715,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/431303/earth-god",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 641,
+        "ancestor_count": 640,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 24,
@@ -13817,7 +13817,7 @@
             "role": "sire_id"
           }
         ],
-        "terminals_1935": 242,
+        "terminals_1935": 241,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -13850,7 +13850,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424001/edict",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 485,
+        "ancestor_count": 484,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -13936,7 +13936,7 @@
         "ancestor_count": 419,
         "max_generation": 15,
         "oldest_year": 1911,
-        "missing_links": 53,
+        "missing_links": 51,
         "unresolved": [
           {
             "id": "uy-studbook:46730",
@@ -14091,14 +14091,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -14151,7 +14143,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 154,
+        "terminals_1935": 155,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -14554,7 +14546,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423936/el-emporio",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 599,
+        "ancestor_count": 598,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -14645,7 +14637,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423838/el-encinal",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 531,
+        "ancestor_count": 530,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -14736,7 +14728,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423837/el-epecuen",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 623,
+        "ancestor_count": 622,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -14934,7 +14926,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424078/el-exito",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 657,
+        "ancestor_count": 656,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -15025,7 +15017,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/435403/el-fortin",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 669,
+        "ancestor_count": 668,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 15,
@@ -15314,7 +15306,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/416186/el-mejor-recuerdo",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 623,
+        "ancestor_count": 622,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -15397,7 +15389,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/413686/el-musical",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 626,
+        "ancestor_count": 625,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 29,
@@ -15552,7 +15544,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424092/el-que-sabe",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 647,
+        "ancestor_count": 646,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -15766,7 +15758,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429310/electric-mud",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 485,
+        "ancestor_count": 484,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 23,
@@ -16140,7 +16132,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/435530/elenika",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 511,
+        "ancestor_count": 510,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 9,
@@ -16182,7 +16174,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 205,
+        "terminals_1935": 204,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -16510,7 +16502,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429307/end-of-spring",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 563,
+        "ancestor_count": 562,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 26,
@@ -16947,7 +16939,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427699/enjoy-dancing",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 496,
+        "ancestor_count": 495,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 30,
@@ -17073,7 +17065,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 181,
+        "terminals_1935": 180,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -17249,7 +17241,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429744/equal-mostaza",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 563,
+        "ancestor_count": 562,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 27,
@@ -17363,7 +17355,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 208,
+        "terminals_1935": 207,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -17726,7 +17718,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/438849/es-por-amor",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 627,
+        "ancestor_count": 626,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 35,
@@ -17872,7 +17864,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 225,
+        "terminals_1935": 224,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -17905,7 +17897,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429305/escape-room",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 635,
+        "ancestor_count": 634,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 22,
@@ -18032,7 +18024,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424203/escolastic-girl",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 470,
+        "ancestor_count": 469,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 18,
@@ -18110,7 +18102,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 179,
+        "terminals_1935": 178,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -18310,7 +18302,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423168/ever-daddy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 533,
+        "ancestor_count": 531,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 21,
@@ -18400,7 +18392,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 204,
+        "terminals_1935": 203,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -18433,7 +18425,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428805/existing",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 483,
+        "ancestor_count": 482,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 18,
@@ -18511,7 +18503,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 184,
+        "terminals_1935": 183,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -18544,7 +18536,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427571/exultant",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 618,
+        "ancestor_count": 617,
         "max_generation": 12,
         "oldest_year": 1914,
         "missing_links": 29,
@@ -18666,7 +18658,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 224,
+        "terminals_1935": 223,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -19374,7 +19366,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429669/fiesta-portena",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 416,
+        "ancestor_count": 415,
         "max_generation": 11,
         "oldest_year": 1914,
         "missing_links": 7,
@@ -19408,7 +19400,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 164,
+        "terminals_1935": 163,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -24562,7 +24554,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428914/honest-boy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 338,
+        "ancestor_count": 337,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 16,
@@ -24632,7 +24624,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 130,
+        "terminals_1935": 129,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -25460,7 +25452,7 @@
         "ancestor_count": 454,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 33,
+        "missing_links": 31,
         "unresolved": [
           {
             "id": "uy-studbook:15596",
@@ -25535,14 +25527,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -25595,7 +25579,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 183,
+        "terminals_1935": 184,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -27501,7 +27485,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/434336/la-bella-otero",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 507,
+        "ancestor_count": 505,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -27559,7 +27543,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 190,
+        "terminals_1935": 189,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -28368,7 +28352,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/407062/lagarto-boy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 440,
+        "ancestor_count": 439,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -28426,7 +28410,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 179,
+        "terminals_1935": 178,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -28622,7 +28606,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/413367/le-cornette",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 492,
+        "ancestor_count": 491,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 28,
@@ -28740,7 +28724,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 183,
+        "terminals_1935": 182,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -29574,7 +29558,7 @@
         "ancestor_count": 517,
         "max_generation": 16,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -29673,14 +29657,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -29753,7 +29729,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 195,
+        "terminals_1935": 196,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -31668,7 +31644,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428265/maylena",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 438,
+        "ancestor_count": 437,
         "max_generation": 12,
         "oldest_year": 1914,
         "missing_links": 18,
@@ -31746,7 +31722,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 165,
+        "terminals_1935": 164,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -32896,7 +32872,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437150/moon-frank",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 590,
+        "ancestor_count": 589,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 28,
@@ -33014,7 +32990,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 215,
+        "terminals_1935": 214,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -34341,7 +34317,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420718/nanabush",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 489,
+        "ancestor_count": 488,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 15,
@@ -34440,7 +34416,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/414557/nanda-dea",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 382,
+        "ancestor_count": 381,
         "max_generation": 12,
         "oldest_year": 1914,
         "missing_links": 8,
@@ -34478,7 +34454,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 146,
+        "terminals_1935": 145,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -34511,7 +34487,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420545/napa-valley",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 523,
+        "ancestor_count": 521,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 19,
@@ -34593,7 +34569,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 194,
+        "terminals_1935": 193,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -36141,7 +36117,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/416053/nino-guapo",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 480,
+        "ancestor_count": 479,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 20,
@@ -36894,7 +36870,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429971/obra-clasica",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 488,
+        "ancestor_count": 486,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 21,
@@ -36984,7 +36960,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 181,
+        "terminals_1935": 180,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -39152,7 +39128,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/397898/pepe-joy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 463,
+        "ancestor_count": 462,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 18,
@@ -39230,7 +39206,7 @@
             "role": "sire_id"
           }
         ],
-        "terminals_1935": 173,
+        "terminals_1935": 172,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -41484,7 +41460,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427367/que-tarde-gris",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 670,
+        "ancestor_count": 669,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 29,
@@ -42626,7 +42602,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/442578/robate-un-beso",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 634,
+        "ancestor_count": 633,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 37,
@@ -43088,7 +43064,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/442581/roi-du-monde",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 572,
+        "ancestor_count": 571,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 33,
@@ -43226,7 +43202,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 208,
+        "terminals_1935": 207,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -43259,7 +43235,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420247/romana-craf",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 432,
+        "ancestor_count": 431,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 12,
@@ -43313,7 +43289,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 165,
+        "terminals_1935": 164,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -43720,7 +43696,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/424062/rugiente",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 677,
+        "ancestor_count": 676,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -44183,7 +44159,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/432091/sabiyano",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 422,
+        "ancestor_count": 421,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 4,
@@ -44205,7 +44181,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 170,
+        "terminals_1935": 169,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -47797,7 +47773,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/413619/subsanador",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 452,
+        "ancestor_count": 451,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 20,
@@ -47883,7 +47859,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 169,
+        "terminals_1935": 168,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -49975,7 +49951,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428238/talented-hit",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 455,
+        "ancestor_count": 453,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 23,
@@ -50073,7 +50049,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 168,
+        "terminals_1935": 167,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -50228,7 +50204,7 @@
         "ancestor_count": 518,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 87,
+        "missing_links": 85,
         "unresolved": [
           {
             "id": "uy-studbook:67654",
@@ -50499,14 +50475,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -50579,7 +50547,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 175,
+        "terminals_1935": 176,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -50616,7 +50584,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423590/the-gladiator-s-hat",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 469,
+        "ancestor_count": 468,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 20,
@@ -50702,7 +50670,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 181,
+        "terminals_1935": 180,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -54751,7 +54719,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/438567/vendaval-joy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 539,
+        "ancestor_count": 538,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 19,
@@ -54833,7 +54801,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 199,
+        "terminals_1935": 198,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -55315,7 +55283,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/426586/vieja-amiga-mask",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 516,
+        "ancestor_count": 515,
         "max_generation": 13,
         "oldest_year": 1911,
         "missing_links": 40,
@@ -55517,7 +55485,7 @@
         "ancestor_count": 310,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:45122",
@@ -55656,14 +55624,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -55696,7 +55656,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 118,
+        "terminals_1935": 119,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -55824,7 +55784,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/421162/vundu",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 408,
+        "ancestor_count": 407,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 19,
@@ -55906,7 +55866,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 157,
+        "terminals_1935": 156,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -58255,7 +58215,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/426748/adorado-rim",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 300,
+        "ancestor_count": 299,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 3,
@@ -58273,7 +58233,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 131,
+        "terminals_1935": 130,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -61045,7 +61005,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/436186/amor-de-contramano",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 377,
+        "ancestor_count": 376,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 2,
@@ -61059,7 +61019,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 155,
+        "terminals_1935": 154,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -64693,7 +64653,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/442578/robate-un-beso",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 246,
+        "ancestor_count": 245,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 0,
@@ -67599,7 +67559,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/414168/billion",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 347,
+        "ancestor_count": 346,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -67645,7 +67605,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 142,
+        "terminals_1935": 141,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -67741,7 +67701,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/414168/billion",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 243,
+        "ancestor_count": 242,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 8,
@@ -67779,7 +67739,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 105,
+        "terminals_1935": 104,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -71390,7 +71350,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/416053/nino-guapo",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 334,
+        "ancestor_count": 333,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 4,
@@ -74393,7 +74353,7 @@
         "ancestor_count": 211,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 28,
+        "missing_links": 26,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -74468,14 +74428,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -74508,7 +74460,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 85,
+        "terminals_1935": 86,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -74691,7 +74643,7 @@
         "ancestor_count": 305,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -74742,14 +74694,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -74774,7 +74718,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 128,
+        "terminals_1935": 129,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -75094,7 +75038,7 @@
         "ancestor_count": 327,
         "max_generation": 15,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -75153,14 +75097,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -75177,7 +75113,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 133,
+        "terminals_1935": 134,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -75329,7 +75265,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/429744/equal-mostaza",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 422,
+        "ancestor_count": 421,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 14,
@@ -75391,7 +75327,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 160,
+        "terminals_1935": 159,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -79434,7 +79370,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/436186/amor-de-contramano",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 391,
+        "ancestor_count": 390,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -81050,7 +80986,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/433772/ceniza-pampa",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 300,
+        "ancestor_count": 299,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 9,
@@ -81533,7 +81469,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423168/ever-daddy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 312,
+        "ancestor_count": 310,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -81583,7 +81519,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 126,
+        "terminals_1935": 125,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -86894,7 +86830,7 @@
         "ancestor_count": 220,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:38873",
@@ -87041,14 +86977,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -87073,7 +87001,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 82,
+        "terminals_1935": 83,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -87294,7 +87222,7 @@
         "ancestor_count": 407,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 64,
+        "missing_links": 62,
         "unresolved": [
           {
             "id": "uy-studbook:38873",
@@ -87473,14 +87401,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -87553,7 +87473,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 145,
+        "terminals_1935": 146,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -88093,7 +88013,7 @@
         "ancestor_count": 158,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 22,
+        "missing_links": 20,
         "unresolved": [
           {
             "id": "uy-studbook:16386",
@@ -88152,14 +88072,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -88184,7 +88096,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 65,
+        "terminals_1935": 66,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -90709,7 +90621,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/431303/earth-god",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 417,
+        "ancestor_count": 416,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -90755,7 +90667,7 @@
             "role": "sire_id"
           }
         ],
-        "terminals_1935": 167,
+        "terminals_1935": 166,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -93146,7 +93058,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420545/napa-valley",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 302,
+        "ancestor_count": 301,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -93192,7 +93104,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 127,
+        "terminals_1935": 126,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -94208,7 +94120,7 @@
         "ancestor_count": 84,
         "max_generation": 7,
         "oldest_year": 1911,
-        "missing_links": 12,
+        "missing_links": 10,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -94235,14 +94147,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -94259,7 +94163,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 36,
+        "terminals_1935": 37,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -95924,7 +95828,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/431303/earth-god",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 355,
+        "ancestor_count": 354,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -95970,7 +95874,7 @@
             "role": "sire_id"
           }
         ],
-        "terminals_1935": 146,
+        "terminals_1935": 145,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -96507,7 +96411,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428805/existing",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 315,
+        "ancestor_count": 314,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 14,
@@ -96569,7 +96473,7 @@
             "role": "sire_id"
           }
         ],
-        "terminals_1935": 126,
+        "terminals_1935": 125,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -103909,7 +103813,7 @@
         "ancestor_count": 253,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 32,
+        "missing_links": 30,
         "unresolved": [
           {
             "id": "uy-studbook:45445",
@@ -104000,14 +103904,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -104040,7 +103936,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 99,
+        "terminals_1935": 100,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -109593,7 +109489,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/436186/amor-de-contramano",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 496,
+        "ancestor_count": 495,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 32,
@@ -113204,7 +113100,7 @@
         "ancestor_count": 114,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 14,
+        "missing_links": 12,
         "unresolved": [
           {
             "id": "uy-studbook:41123",
@@ -113228,14 +113124,6 @@
           },
           {
             "id": "uy-studbook:20505",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
             "role": "dam_id"
           },
           {
@@ -113263,7 +113151,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 49,
+        "terminals_1935": 50,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -114591,7 +114479,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/442578/robate-un-beso",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 392,
+        "ancestor_count": 391,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 14,
@@ -117461,7 +117349,7 @@
         "ancestor_count": 60,
         "max_generation": 8,
         "oldest_year": 1911,
-        "missing_links": 6,
+        "missing_links": 4,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -117478,17 +117366,9 @@
           {
             "id": "uy-studbook:36689",
             "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
           }
         ],
-        "terminals_1935": 27,
+        "terminals_1935": 28,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -120279,7 +120159,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/413686/el-musical",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 367,
+        "ancestor_count": 366,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 9,
@@ -120595,7 +120475,7 @@
         "ancestor_count": 286,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 23,
+        "missing_links": 21,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -120619,14 +120499,6 @@
           },
           {
             "id": "uy-studbook:40292",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
             "role": "dam_id"
           },
           {
@@ -120690,7 +120562,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 121,
+        "terminals_1935": 122,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -121196,7 +121068,7 @@
         "ancestor_count": 360,
         "max_generation": 11,
         "oldest_year": 1911,
-        "missing_links": 29,
+        "missing_links": 27,
         "unresolved": [
           {
             "id": "uy-studbook:15596",
@@ -121255,14 +121127,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -121315,7 +121179,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 147,
+        "terminals_1935": 148,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -136910,7 +136774,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437739/don-griego",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 332,
+        "ancestor_count": 331,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -138172,7 +138036,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437150/moon-frank",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 269,
+        "ancestor_count": 268,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -138218,7 +138082,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 112,
+        "terminals_1935": 111,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -141158,7 +141022,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/427053/coni-fizz",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 280,
+        "ancestor_count": 279,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -141464,7 +141328,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/397843/despacito",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 170,
+        "ancestor_count": 169,
         "max_generation": 9,
         "oldest_year": 1911,
         "missing_links": 8,
@@ -141502,7 +141366,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 74,
+        "terminals_1935": 73,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -141934,7 +141798,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/426586/vieja-amiga-mask",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 319,
+        "ancestor_count": 318,
         "max_generation": 12,
         "oldest_year": 1911,
         "missing_links": 19,
@@ -146050,7 +145914,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437150/moon-frank",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 364,
+        "ancestor_count": 363,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 10,
@@ -146096,7 +145960,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 150,
+        "terminals_1935": 149,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -152280,7 +152144,7 @@
         "ancestor_count": 144,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 18,
+        "missing_links": 16,
         "unresolved": [
           {
             "id": "uy-studbook:45445",
@@ -152323,14 +152187,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -152355,7 +152211,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 61,
+        "terminals_1935": 62,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -157225,7 +157081,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/221911/petit-poucet-gb",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 177,
+        "ancestor_count": 176,
         "max_generation": 9,
         "oldest_year": 1911,
         "missing_links": 8,
@@ -157263,7 +157119,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 77,
+        "terminals_1935": 76,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -157897,12 +157753,12 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/393220/pim-pam-pun",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 149,
+        "ancestor_count": 148,
         "max_generation": 9,
         "oldest_year": 1914,
         "missing_links": 0,
         "unresolved": [],
-        "terminals_1935": 68,
+        "terminals_1935": 67,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -158423,7 +158279,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/423590/the-gladiator-s-hat",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 227,
+        "ancestor_count": 226,
         "max_generation": 8,
         "oldest_year": 1911,
         "missing_links": 5,
@@ -158449,7 +158305,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 99,
+        "terminals_1935": 98,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -159560,7 +159416,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/397843/despacito",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 284,
+        "ancestor_count": 283,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 22,
@@ -159654,7 +159510,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 114,
+        "terminals_1935": 113,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -162825,7 +162681,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/385358/pulpit-usa",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 158,
+        "ancestor_count": 157,
         "max_generation": 9,
         "oldest_year": 1914,
         "missing_links": 0,
@@ -163633,12 +163489,12 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420545/napa-valley",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 206,
+        "ancestor_count": 205,
         "max_generation": 9,
         "oldest_year": 1914,
         "missing_links": 0,
         "unresolved": [],
-        "terminals_1935": 92,
+        "terminals_1935": 91,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -163865,7 +163721,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428265/maylena",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 277,
+        "ancestor_count": 276,
         "max_generation": 11,
         "oldest_year": 1914,
         "missing_links": 2,
@@ -163879,7 +163735,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 116,
+        "terminals_1935": 115,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -164272,7 +164128,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428265/maylena",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 208,
+        "ancestor_count": 207,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 2,
@@ -164286,7 +164142,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 89,
+        "terminals_1935": 88,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -169235,7 +169091,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/438567/vendaval-joy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 445,
+        "ancestor_count": 444,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -169285,7 +169141,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 175,
+        "terminals_1935": 174,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -169536,7 +169392,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/420247/romana-craf",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 311,
+        "ancestor_count": 310,
         "max_generation": 9,
         "oldest_year": 1911,
         "missing_links": 4,
@@ -169558,7 +169414,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 129,
+        "terminals_1935": 128,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -170697,7 +170553,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/400480/che-maga",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 215,
+        "ancestor_count": 214,
         "max_generation": 9,
         "oldest_year": 1914,
         "missing_links": 2,
@@ -170711,7 +170567,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 89,
+        "terminals_1935": 88,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -183876,12 +183732,12 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/400480/che-maga",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 172,
+        "ancestor_count": 171,
         "max_generation": 9,
         "oldest_year": 1914,
         "missing_links": 0,
         "unresolved": [],
-        "terminals_1935": 76,
+        "terminals_1935": 75,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -185597,7 +185453,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/407062/lagarto-boy",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 294,
+        "ancestor_count": 293,
         "max_generation": 11,
         "oldest_year": 1911,
         "missing_links": 11,
@@ -185647,7 +185503,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 120,
+        "terminals_1935": 119,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -186202,7 +186058,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/428805/existing",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 220,
+        "ancestor_count": 219,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 5,
@@ -186228,7 +186084,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 93,
+        "terminals_1935": 92,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -188927,7 +188783,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/426586/vieja-amiga-mask",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 240,
+        "ancestor_count": 239,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 7,
@@ -193217,7 +193073,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/437739/don-griego",
       "ancestry": {
         "complete": true,
-        "ancestor_count": 216,
+        "ancestor_count": 215,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 0,
@@ -201392,7 +201248,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/400480/che-maga",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 291,
+        "ancestor_count": 290,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 13,
@@ -201450,7 +201306,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 120,
+        "terminals_1935": 119,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -201642,7 +201498,7 @@
         "ancestor_count": 133,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -201685,14 +201541,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -201725,7 +201573,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 54,
+        "terminals_1935": 55,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -204401,7 +204249,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/435530/elenika",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 306,
+        "ancestor_count": 305,
         "max_generation": 10,
         "oldest_year": 1911,
         "missing_links": 4,
@@ -204423,7 +204271,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 128,
+        "terminals_1935": 127,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -204843,7 +204691,7 @@
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/433772/ceniza-pampa",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 190,
+        "ancestor_count": 189,
         "max_generation": 10,
         "oldest_year": 1914,
         "missing_links": 4,
@@ -208784,22 +208632,6 @@
       "birth_year": null,
       "role": "sire_id",
       "source_url": "https://www.studbook.com.uy/online-volume/horse/41010",
-      "affected_targets": 19
-    },
-    {
-      "id": "uy-studbook:9359",
-      "name": "BLANC MANGE (GB)",
-      "birth_year": null,
-      "role": "dam_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/9359",
-      "affected_targets": 19
-    },
-    {
-      "id": "uy-studbook:9359",
-      "name": "BLANC MANGE (GB)",
-      "birth_year": null,
-      "role": "sire_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/9359",
       "affected_targets": 19
     },
     {
