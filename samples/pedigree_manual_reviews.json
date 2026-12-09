@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-09T21:52:35+00:00",
+  "reviewed_at": "2026-12-09T22:08:58+00:00",
   "method": "Individual reviewed context; not a general fuzzy-name rule. No existing names, dates or parents overwritten.",
   "original_trees_complete_before": 258,
   "original_trees_complete_after": 270,
@@ -1475,6 +1475,62 @@
         }
       ],
       "reviewed_at": "2026-12-09T21:52:35+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:40576",
+      "name": "BRUSHUP (USA)",
+      "fields": {
+        "sire_id": "ar-studbook:48343",
+        "dam_id": "ar-studbook:369571"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7843",
+          "observed_at": "2026-12-09T22:08:54+00:00",
+          "facts": "WAVY NAVY (USA) por WAR ADMIRAL (USA) y TRIOMPHE (FR); WAR ADMIRAL (USA) por MAN O'WAR (USA) y BRUSHUP (USA)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44535/wavy-navy-usa",
+          "observed_at": "2026-12-09T22:08:54+00:00",
+          "facts": "WAVY NAVY (USA) por WAR ADMIRAL (USA) y TRIOMPHE; WAR ADMIRAL (USA) por MAN O'WAR y BRUSHUP. BRUSHUP (1929), por SWEEP y ANNETTE K.."
+        }
+      ],
+      "reviewed_at": "2026-12-09T22:08:54+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:9359",
+      "name": "BLANC MANGE (GB)",
+      "fields": {
+        "birth_year": 1922,
+        "sire_id": "ar-studbook:49483",
+        "dam_id": "ar-studbook:47010"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/8576",
+          "observed_at": "2026-12-09T22:08:58+00:00",
+          "facts": "YATASTO (ARG) por SELIM HASSAN (GB) y YUCCA (ARG); SELIM HASSAN (GB) por HYPERION (GB) y BLANC MANGE (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/43803/yatasto",
+          "observed_at": "2026-12-09T22:08:58+00:00",
+          "facts": "YATASTO por SELIM HASSAN (GB) y YUCCA; SELIM HASSAN (GB) por HYPERION (GB) y BLANC MANGE. BLANC MANGE (1922), por HAINAULT y BLANCHE."
+        }
+      ],
+      "reviewed_at": "2026-12-09T22:08:58+00:00",
       "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
       "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
     }

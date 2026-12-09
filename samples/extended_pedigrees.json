@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T22:06:47+00:00",
+    "generated_at": "2026-12-09T22:08:59+00:00",
     "target_birth_year": 1935,
     "original_targets": 2452,
     "records_after_expansion": 11855,
@@ -14,7 +14,7 @@
     },
     "all_data_two_sources_verified": 0,
     "scope": "Targets fixed before expansion. New ancestors only support their branches until documented birth <=1935. Distinct publisher records are compared without merging identities. Earnings and campaigns still lack independent corroboration.",
-    "unique_pending_relationships": 2144
+    "unique_pending_relationships": 2142
   },
   "horses": [
     {
@@ -27153,14 +27153,14 @@
       "id": "uy-studbook:9359",
       "name": "BLANC MANGE (GB)",
       "country": "URU",
-      "birth_year": null,
+      "birth_year": 1922,
       "sex": "H",
       "coat": "",
-      "sire_id": null,
-      "dam_id": null,
+      "sire_id": "ar-studbook:49483",
+      "dam_id": "ar-studbook:47010",
       "source_url": "https://www.studbook.com.uy/online-volume/horse/9359",
       "source_id": "uy-studbook",
-      "fetched_at": "2026-12-02T21:10:07+00:00",
+      "fetched_at": "2026-12-09T22:08:58+00:00",
       "is_demo": 0,
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
@@ -32919,11 +32919,11 @@
       "birth_year": 1929,
       "sex": "H",
       "coat": "",
-      "sire_id": null,
-      "dam_id": null,
+      "sire_id": "ar-studbook:48343",
+      "dam_id": "ar-studbook:369571",
       "source_url": "https://www.studbook.com.uy/online-volume/horse/56185",
       "source_id": "uy-studbook",
-      "fetched_at": "2026-11-04T23:22:11+00:00",
+      "fetched_at": "2026-12-09T22:08:54+00:00",
       "is_demo": 0,
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",

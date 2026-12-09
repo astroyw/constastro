@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T22:06:47+00:00",
+    "generated_at": "2026-12-09T22:08:59+00:00",
     "target_birth_year": 1935,
     "original_targets": 2452,
     "records_after_expansion": 11855,
@@ -14,7 +14,7 @@
     },
     "all_data_two_sources_verified": 0,
     "scope": "Targets fixed before expansion. New ancestors only support their branches until documented birth <=1935. Distinct publisher records are compared without merging identities. Earnings and campaigns still lack independent corroboration.",
-    "unique_pending_relationships": 2144
+    "unique_pending_relationships": 2142
   },
   "horses": [
     {
@@ -13936,7 +13936,7 @@
         "ancestor_count": 419,
         "max_generation": 15,
         "oldest_year": 1911,
-        "missing_links": 53,
+        "missing_links": 51,
         "unresolved": [
           {
             "id": "uy-studbook:46730",
@@ -14091,14 +14091,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -14151,7 +14143,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 154,
+        "terminals_1935": 155,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -25460,7 +25452,7 @@
         "ancestor_count": 454,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 33,
+        "missing_links": 31,
         "unresolved": [
           {
             "id": "uy-studbook:15596",
@@ -25535,14 +25527,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -25595,7 +25579,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 183,
+        "terminals_1935": 184,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -29574,7 +29558,7 @@
         "ancestor_count": 517,
         "max_generation": 16,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -29673,14 +29657,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -29753,7 +29729,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 195,
+        "terminals_1935": 196,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -50228,7 +50204,7 @@
         "ancestor_count": 518,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 87,
+        "missing_links": 85,
         "unresolved": [
           {
             "id": "uy-studbook:67654",
@@ -50499,14 +50475,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -50579,7 +50547,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 175,
+        "terminals_1935": 176,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -55517,7 +55485,7 @@
         "ancestor_count": 310,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:45122",
@@ -55656,14 +55624,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -55696,7 +55656,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 118,
+        "terminals_1935": 119,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -74393,7 +74353,7 @@
         "ancestor_count": 211,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 28,
+        "missing_links": 26,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -74468,14 +74428,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -74508,7 +74460,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 85,
+        "terminals_1935": 86,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -74691,7 +74643,7 @@
         "ancestor_count": 305,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -74742,14 +74694,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -74774,7 +74718,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 128,
+        "terminals_1935": 129,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -75094,7 +75038,7 @@
         "ancestor_count": 327,
         "max_generation": 15,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -75153,14 +75097,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -75177,7 +75113,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 133,
+        "terminals_1935": 134,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -86894,7 +86830,7 @@
         "ancestor_count": 220,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 44,
+        "missing_links": 42,
         "unresolved": [
           {
             "id": "uy-studbook:38873",
@@ -87041,14 +86977,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -87073,7 +87001,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 82,
+        "terminals_1935": 83,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -87294,7 +87222,7 @@
         "ancestor_count": 407,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 64,
+        "missing_links": 62,
         "unresolved": [
           {
             "id": "uy-studbook:38873",
@@ -87473,14 +87401,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -87553,7 +87473,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 145,
+        "terminals_1935": 146,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -88093,7 +88013,7 @@
         "ancestor_count": 158,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 22,
+        "missing_links": 20,
         "unresolved": [
           {
             "id": "uy-studbook:16386",
@@ -88152,14 +88072,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -88184,7 +88096,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 65,
+        "terminals_1935": 66,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -94208,7 +94120,7 @@
         "ancestor_count": 84,
         "max_generation": 7,
         "oldest_year": 1911,
-        "missing_links": 12,
+        "missing_links": 10,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -94235,14 +94147,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -94259,7 +94163,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 36,
+        "terminals_1935": 37,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -103909,7 +103813,7 @@
         "ancestor_count": 253,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 32,
+        "missing_links": 30,
         "unresolved": [
           {
             "id": "uy-studbook:45445",
@@ -104000,14 +103904,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -104040,7 +103936,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 99,
+        "terminals_1935": 100,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -113204,7 +113100,7 @@
         "ancestor_count": 114,
         "max_generation": 12,
         "oldest_year": 1911,
-        "missing_links": 14,
+        "missing_links": 12,
         "unresolved": [
           {
             "id": "uy-studbook:41123",
@@ -113228,14 +113124,6 @@
           },
           {
             "id": "uy-studbook:20505",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
             "role": "dam_id"
           },
           {
@@ -113263,7 +113151,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 49,
+        "terminals_1935": 50,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -117461,7 +117349,7 @@
         "ancestor_count": 60,
         "max_generation": 8,
         "oldest_year": 1911,
-        "missing_links": 6,
+        "missing_links": 4,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -117478,17 +117366,9 @@
           {
             "id": "uy-studbook:36689",
             "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
           }
         ],
-        "terminals_1935": 27,
+        "terminals_1935": 28,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -120595,7 +120475,7 @@
         "ancestor_count": 286,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 23,
+        "missing_links": 21,
         "unresolved": [
           {
             "id": "uy-studbook:40289",
@@ -120619,14 +120499,6 @@
           },
           {
             "id": "uy-studbook:40292",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
             "role": "dam_id"
           },
           {
@@ -120690,7 +120562,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 121,
+        "terminals_1935": 122,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -121196,7 +121068,7 @@
         "ancestor_count": 360,
         "max_generation": 11,
         "oldest_year": 1911,
-        "missing_links": 29,
+        "missing_links": 27,
         "unresolved": [
           {
             "id": "uy-studbook:15596",
@@ -121255,14 +121127,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -121315,7 +121179,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 147,
+        "terminals_1935": 148,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -152280,7 +152144,7 @@
         "ancestor_count": 144,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 18,
+        "missing_links": 16,
         "unresolved": [
           {
             "id": "uy-studbook:45445",
@@ -152323,14 +152187,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:9360",
             "role": "sire_id"
           },
@@ -152355,7 +152211,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 61,
+        "terminals_1935": 62,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -201642,7 +201498,7 @@
         "ancestor_count": 133,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -201685,14 +201541,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:9359",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:9359",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35236",
             "role": "sire_id"
           },
@@ -201725,7 +201573,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 54,
+        "terminals_1935": 55,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -208784,22 +208632,6 @@
       "birth_year": null,
       "role": "sire_id",
       "source_url": "https://www.studbook.com.uy/online-volume/horse/41010",
-      "affected_targets": 19
-    },
-    {
-      "id": "uy-studbook:9359",
-      "name": "BLANC MANGE (GB)",
-      "birth_year": null,
-      "role": "dam_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/9359",
-      "affected_targets": 19
-    },
-    {
-      "id": "uy-studbook:9359",
-      "name": "BLANC MANGE (GB)",
-      "birth_year": null,
-      "role": "sire_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/9359",
       "affected_targets": 19
     },
     {
