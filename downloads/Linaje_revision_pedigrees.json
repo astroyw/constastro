@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T22:44:40+00:00",
+    "generated_at": "2026-12-09T21:52:52+00:00",
     "target_birth_year": 1935,
     "original_targets": 2452,
     "records_after_expansion": 11859,
@@ -14,7 +14,7 @@
     },
     "all_data_two_sources_verified": 0,
     "scope": "Targets fixed before expansion. New ancestors only support their branches until documented birth <=1935. Distinct publisher records are compared without merging identities. Earnings and campaigns still lack independent corroboration.",
-    "unique_pending_relationships": 2148
+    "unique_pending_relationships": 2144
   },
   "horses": [
     {
@@ -5151,10 +5151,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/98470",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 652,
+        "ancestor_count": 654,
         "max_generation": 16,
         "oldest_year": 1911,
-        "missing_links": 76,
+        "missing_links": 74,
         "unresolved": [
           {
             "id": "uy-studbook:76129",
@@ -5234,14 +5234,6 @@
           },
           {
             "id": "ar-studbook:382399",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -5461,7 +5453,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 232,
+        "terminals_1935": 234,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -7944,10 +7936,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/80912",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 456,
+        "ancestor_count": 457,
         "max_generation": 13,
         "oldest_year": 1911,
-        "missing_links": 57,
+        "missing_links": 55,
         "unresolved": [
           {
             "id": "uy-studbook:46048",
@@ -8035,14 +8027,6 @@
           },
           {
             "id": "ar-studbook:370870",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -8178,7 +8162,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 168,
+        "terminals_1935": 169,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -10275,10 +10259,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/87059",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 303,
+        "ancestor_count": 305,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 35,
+        "missing_links": 33,
         "unresolved": [
           {
             "id": "uy-studbook:64791",
@@ -10353,14 +10337,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "dam_id"
-          },
-          {
             "id": "ar-studbook:369512",
             "role": "sire_id"
           },
@@ -10421,7 +10397,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 118,
+        "terminals_1935": 120,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -19103,10 +19079,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/97170",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 390,
+        "ancestor_count": 392,
         "max_generation": 13,
         "oldest_year": 1914,
-        "missing_links": 65,
+        "missing_links": 63,
         "unresolved": [
           {
             "id": "uy-studbook:66800",
@@ -19257,14 +19233,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:46920",
             "role": "sire_id"
           },
@@ -19369,7 +19337,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 141,
+        "terminals_1935": 143,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -25767,10 +25735,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/88084",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 417,
+        "ancestor_count": 418,
         "max_generation": 11,
         "oldest_year": 1911,
-        "missing_links": 46,
+        "missing_links": 44,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -25822,14 +25790,6 @@
           },
           {
             "id": "ar-studbook:369247",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -25957,7 +25917,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 154,
+        "terminals_1935": 155,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -30713,10 +30673,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/100131",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 633,
+        "ancestor_count": 634,
         "max_generation": 16,
         "oldest_year": 1911,
-        "missing_links": 81,
+        "missing_links": 79,
         "unresolved": [
           {
             "id": "uy-studbook:67208",
@@ -31019,14 +30979,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:20298",
             "role": "sire_id"
           },
@@ -31043,7 +30995,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 220,
+        "terminals_1935": 221,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -55562,10 +55514,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/72438",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 309,
+        "ancestor_count": 310,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 46,
+        "missing_links": 44,
         "unresolved": [
           {
             "id": "uy-studbook:45122",
@@ -55696,14 +55648,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35238",
             "role": "sire_id"
           },
@@ -55752,7 +55696,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 117,
+        "terminals_1935": 118,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -70353,10 +70297,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/98470",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 439,
+        "ancestor_count": 441,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 55,
+        "missing_links": 53,
         "unresolved": [
           {
             "id": "uy-studbook:76129",
@@ -70404,14 +70348,6 @@
           },
           {
             "id": "ar-studbook:382399",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -70579,7 +70515,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 163,
+        "terminals_1935": 165,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -74454,10 +74390,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/72438",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 210,
+        "ancestor_count": 211,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 30,
+        "missing_links": 28,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -74524,14 +74460,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35238",
             "role": "sire_id"
           },
@@ -74580,7 +74508,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 84,
+        "terminals_1935": 85,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -97045,10 +96973,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/97170",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 287,
+        "ancestor_count": 289,
         "max_generation": 12,
         "oldest_year": 1914,
-        "missing_links": 61,
+        "missing_links": 59,
         "unresolved": [
           {
             "id": "uy-studbook:66800",
@@ -97191,14 +97119,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:46920",
             "role": "sire_id"
           },
@@ -97295,7 +97215,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 104,
+        "terminals_1935": 106,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -100495,10 +100415,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/97170",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 101,
+        "ancestor_count": 103,
         "max_generation": 10,
         "oldest_year": 1914,
-        "missing_links": 34,
+        "missing_links": 32,
         "unresolved": [
           {
             "id": "uy-studbook:51165",
@@ -100538,14 +100458,6 @@
           },
           {
             "id": "uy-studbook:40936",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -100637,7 +100549,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 34,
+        "terminals_1935": 36,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -104165,10 +104077,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/97170",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 164,
+        "ancestor_count": 166,
         "max_generation": 11,
         "oldest_year": 1914,
-        "missing_links": 41,
+        "missing_links": 39,
         "unresolved": [
           {
             "id": "uy-studbook:13770",
@@ -104236,14 +104148,6 @@
           },
           {
             "id": "uy-studbook:40936",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -104335,7 +104239,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 58,
+        "terminals_1935": 60,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -115449,10 +115353,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/80912",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 213,
+        "ancestor_count": 214,
         "max_generation": 9,
         "oldest_year": 1914,
-        "missing_links": 28,
+        "missing_links": 26,
         "unresolved": [
           {
             "id": "uy-studbook:46048",
@@ -115519,14 +115423,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35238",
             "role": "sire_id"
           },
@@ -115567,7 +115463,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 86,
+        "terminals_1935": 87,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -132143,10 +132039,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/100131",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 342,
+        "ancestor_count": 344,
         "max_generation": 14,
         "oldest_year": 1911,
-        "missing_links": 42,
+        "missing_links": 40,
         "unresolved": [
           {
             "id": "uy-studbook:41123",
@@ -132293,14 +132189,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:20298",
             "role": "sire_id"
           },
@@ -132317,7 +132205,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 136,
+        "terminals_1935": 138,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -147760,10 +147648,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/100131",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 427,
+        "ancestor_count": 429,
         "max_generation": 15,
         "oldest_year": 1911,
-        "missing_links": 53,
+        "missing_links": 51,
         "unresolved": [
           {
             "id": "uy-studbook:50072",
@@ -147954,14 +147842,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:20298",
             "role": "sire_id"
           },
@@ -147978,7 +147858,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 163,
+        "terminals_1935": 165,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -154226,10 +154106,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/27084",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 244,
+        "ancestor_count": 246,
         "max_generation": 13,
         "oldest_year": 1914,
-        "missing_links": 28,
+        "missing_links": 26,
         "unresolved": [
           {
             "id": "uy-studbook:14494",
@@ -154320,14 +154200,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:20298",
             "role": "sire_id"
           },
@@ -154344,7 +154216,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 101,
+        "terminals_1935": 103,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -163799,10 +163671,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/88084",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 277,
+        "ancestor_count": 278,
         "max_generation": 10,
         "oldest_year": 1911,
-        "missing_links": 27,
+        "missing_links": 25,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -163857,14 +163729,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35238",
             "role": "sire_id"
           },
@@ -163913,7 +163777,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 112,
+        "terminals_1935": 113,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -189379,10 +189243,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/87059",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 222,
+        "ancestor_count": 224,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 24,
+        "missing_links": 22,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -189414,14 +189278,6 @@
           },
           {
             "id": "ar-studbook:370829",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -189481,7 +189337,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 94,
+        "terminals_1935": 96,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -189518,10 +189374,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/98470",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 181,
+        "ancestor_count": 183,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 17,
+        "missing_links": 15,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -189529,14 +189385,6 @@
           },
           {
             "id": "uy-studbook:9402",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -189592,7 +189440,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 77,
+        "terminals_1935": 79,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -189629,10 +189477,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/87059",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 130,
+        "ancestor_count": 132,
         "max_generation": 8,
         "oldest_year": 1911,
-        "missing_links": 17,
+        "missing_links": 15,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -189640,14 +189488,6 @@
           },
           {
             "id": "uy-studbook:9402",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -189703,7 +189543,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 56,
+        "terminals_1935": 58,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -189740,19 +189580,11 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/98470",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 57,
+        "ancestor_count": 59,
         "max_generation": 6,
         "oldest_year": 1924,
-        "missing_links": 8,
+        "missing_links": 6,
         "unresolved": [
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "dam_id"
-          },
           {
             "id": "uy-studbook:9132",
             "role": "sire_id"
@@ -189778,7 +189610,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 25,
+        "terminals_1935": 27,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -194866,10 +194698,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/98470",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 130,
+        "ancestor_count": 132,
         "max_generation": 8,
         "oldest_year": 1911,
-        "missing_links": 17,
+        "missing_links": 15,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -194877,14 +194709,6 @@
           },
           {
             "id": "uy-studbook:9402",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:37326",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:37326",
             "role": "dam_id"
           },
           {
@@ -194940,7 +194764,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 56,
+        "terminals_1935": 58,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -197640,10 +197464,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/88084",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 170,
+        "ancestor_count": 171,
         "max_generation": 8,
         "oldest_year": 1911,
-        "missing_links": 25,
+        "missing_links": 23,
         "unresolved": [
           {
             "id": "uy-studbook:9402",
@@ -197698,14 +197522,6 @@
             "role": "dam_id"
           },
           {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "dam_id"
-          },
-          {
             "id": "uy-studbook:35238",
             "role": "sire_id"
           },
@@ -197746,7 +197562,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 70,
+        "terminals_1935": 71,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -198203,10 +198019,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/88084",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 99,
+        "ancestor_count": 100,
         "max_generation": 7,
         "oldest_year": 1920,
-        "missing_links": 16,
+        "missing_links": 14,
         "unresolved": [
           {
             "id": "uy-studbook:8082",
@@ -198222,14 +198038,6 @@
           },
           {
             "id": "ar-studbook:369247",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -198273,7 +198081,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 41,
+        "terminals_1935": 42,
         "nearco": [
           {
             "id": "ar-studbook:43738",
@@ -201831,10 +201639,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/72438",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 132,
+        "ancestor_count": 133,
         "max_generation": 9,
         "oldest_year": 1911,
-        "missing_links": 22,
+        "missing_links": 20,
         "unresolved": [
           {
             "id": "uy-studbook:17866",
@@ -201866,14 +201674,6 @@
           },
           {
             "id": "uy-studbook:36689",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -201925,7 +201725,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 53,
+        "terminals_1935": 54,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -201958,10 +201758,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/80912",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 119,
+        "ancestor_count": 120,
         "max_generation": 8,
         "oldest_year": 1920,
-        "missing_links": 20,
+        "missing_links": 18,
         "unresolved": [
           {
             "id": "uy-studbook:46048",
@@ -201993,14 +201793,6 @@
           },
           {
             "id": "uy-studbook:39236",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -202044,7 +201836,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 48,
+        "terminals_1935": 49,
         "nearco": [
           {
             "id": "uy-studbook:8781",
@@ -202077,10 +201869,10 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/80912",
       "ancestry": {
         "complete": false,
-        "ancestor_count": 71,
+        "ancestor_count": 72,
         "max_generation": 7,
         "oldest_year": 1922,
-        "missing_links": 16,
+        "missing_links": 14,
         "unresolved": [
           {
             "id": "uy-studbook:8082",
@@ -202096,14 +201888,6 @@
           },
           {
             "id": "uy-studbook:39236",
-            "role": "dam_id"
-          },
-          {
-            "id": "uy-studbook:35237",
-            "role": "sire_id"
-          },
-          {
-            "id": "uy-studbook:35237",
             "role": "dam_id"
           },
           {
@@ -202147,7 +201931,7 @@
             "role": "dam_id"
           }
         ],
-        "terminals_1935": 27,
+        "terminals_1935": 28,
         "nearco": []
       },
       "verification": {
@@ -209619,22 +209403,6 @@
       "affected_targets": 15
     },
     {
-      "id": "uy-studbook:35237",
-      "name": "CALLUNA (GB)",
-      "birth_year": null,
-      "role": "dam_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/35237",
-      "affected_targets": 15
-    },
-    {
-      "id": "uy-studbook:35237",
-      "name": "CALLUNA (GB)",
-      "birth_year": null,
-      "role": "sire_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/35237",
-      "affected_targets": 15
-    },
-    {
       "id": "ar-studbook:369355",
       "name": "EGYPTIAN",
       "birth_year": 1953,
@@ -210176,22 +209944,6 @@
       "birth_year": 1945,
       "role": "sire_id",
       "source_url": "https://www.studbook.org.ar/ejemplares/perfil/369089/fairy-palace",
-      "affected_targets": 12
-    },
-    {
-      "id": "uy-studbook:37326",
-      "name": "FANTINE (ARG)",
-      "birth_year": 1939,
-      "role": "dam_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/37326",
-      "affected_targets": 12
-    },
-    {
-      "id": "uy-studbook:37326",
-      "name": "FANTINE (ARG)",
-      "birth_year": 1939,
-      "role": "sire_id",
-      "source_url": "https://www.studbook.com.uy/online-volume/horse/37326",
       "affected_targets": 12
     },
     {

@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-04T22:44:27+00:00",
+  "reviewed_at": "2026-12-09T21:52:35+00:00",
   "method": "Individual reviewed context; not a general fuzzy-name rule. No existing names, dates or parents overwritten.",
   "original_trees_complete_before": 258,
   "original_trees_complete_after": 270,
@@ -1284,6 +1284,197 @@
         }
       ],
       "reviewed_at": "2026-12-04T22:44:27+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:15744",
+      "name": "ROSE OF ENGLAND (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:45333",
+        "dam_id": "ar-studbook:50798"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/40748",
+          "observed_at": "2026-12-09T21:52:02+00:00",
+          "facts": "EMPRESS (ARG) por BRITISH EMPIRE (GB) y HAVOC (ARG); BRITISH EMPIRE (GB) por COLOMBO (GB) y ROSE OF ENGLAND (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44209/empress",
+          "observed_at": "2026-12-09T21:52:02+00:00",
+          "facts": "EMPRESS por BRITISH EMPIRE y HAVOC; BRITISH EMPIRE por COLOMBO y ROSE OF ENGLAND. ROSE OF ENGLAND (1927), por TEDDY y PERCE-NEIGE."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:02+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:35237",
+      "name": "CALLUNA (GB)",
+      "fields": {
+        "birth_year": 1943,
+        "sire_id": "ar-studbook:43872",
+        "dam_id": "ar-studbook:45381"
+      },
+      "before": {
+        "birth_year": null,
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7765",
+          "observed_at": "2026-12-09T21:52:05+00:00",
+          "facts": "ENTALLADA (ARG) por PRINCE CANARINA (GB) y SILUETA (ARG); PRINCE CANARINA (GB) por PRINCE CHEVALIER (FR) y CALLUNA (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/7761/entallada",
+          "observed_at": "2026-12-09T21:52:05+00:00",
+          "facts": "ENTALLADA por PRINCE CANARINA y SILUETA; PRINCE CANARINA por PRINCE CHEVALIER (FR) y CALLUNA. CALLUNA (1943), por HYPERION (GB) y CAMPANULA."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:05+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:37326",
+      "name": "FANTINE (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:47588",
+        "dam_id": "ar-studbook:47587"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/38459",
+          "observed_at": "2026-12-09T21:52:13+00:00",
+          "facts": "FILIPINA (ARG) por FOMENTO (ARG) y ROSA ROJA (ARG); FOMENTO (ARG) por GUATAN (ARG) y FANTINE (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/50242/filipina",
+          "observed_at": "2026-12-09T21:52:13+00:00",
+          "facts": "FILIPINA por FOMENTO y ROSA ROJA; FOMENTO por GUATAN y FANTINE. FANTINE (1939), por PICAPLEITOS y FANTASY."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:13+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:15696",
+      "name": "RICO (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:44770",
+        "dam_id": "ar-studbook:45295"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7795",
+          "observed_at": "2026-12-09T21:52:21+00:00",
+          "facts": "GUATAN (ARG) por FLORETISTA (ARG) y GUAYACA (ARG); FLORETISTA (ARG) por RICO (ARG) y FLORELLE (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/799/guatan",
+          "observed_at": "2026-12-09T21:52:21+00:00",
+          "facts": "GUATAN por FLORETISTA y GUAYACA; FLORETISTA por RICO y FLORELLE. RICO (1919), por PICACERO y REALEZA."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:21+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49509",
+      "name": "FLORELLE (ARG)",
+      "fields": {
+        "sire_id": "ar-studbook:376018",
+        "dam_id": "ar-studbook:377303"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/7795",
+          "observed_at": "2026-12-09T21:52:21+00:00",
+          "facts": "GUATAN (ARG) por FLORETISTA (ARG) y GUAYACA (ARG); FLORETISTA (ARG) por RICO (ARG) y FLORELLE (ARG)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/799/guatan",
+          "observed_at": "2026-12-09T21:52:21+00:00",
+          "facts": "GUATAN por FLORETISTA y GUAYACA; FLORETISTA por RICO y FLORELLE. FLORELLE (1923), por COROT y FANFARE."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:21+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:36620",
+      "name": "AJAX (FR)",
+      "fields": {
+        "sire_id": "ar-studbook:374039",
+        "dam_id": "ar-studbook:374040"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/37865",
+          "observed_at": "2026-12-09T21:52:35+00:00",
+          "facts": "LA TROIENNE (FR) por TEDDY (FR) y HELENE DE TROIE (FR); TEDDY (FR) por AJAX (FR) y RONDEAU (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44504/la-troienne-fr",
+          "observed_at": "2026-12-09T21:52:35+00:00",
+          "facts": "LA TROIENNE (FR) por TEDDY y HELENE DE TROIE; TEDDY por AJAX y RONDEAU. AJAX (1901), por FLYING FOX y AMIE."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:35+00:00",
+      "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
+      "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
+    },
+    {
+      "id": "uy-studbook:49599",
+      "name": "RONDEAU (GB)",
+      "fields": {
+        "sire_id": "ar-studbook:374036",
+        "dam_id": "ar-studbook:374041"
+      },
+      "before": {
+        "sire_id": null,
+        "dam_id": null
+      },
+      "references": [
+        {
+          "url": "https://www.studbook.com.uy/online-volume/horse/37865",
+          "observed_at": "2026-12-09T21:52:35+00:00",
+          "facts": "LA TROIENNE (FR) por TEDDY (FR) y HELENE DE TROIE (FR); TEDDY (FR) por AJAX (FR) y RONDEAU (GB)."
+        },
+        {
+          "url": "https://www.studbook.org.ar/ejemplares/perfil/44504/la-troienne-fr",
+          "observed_at": "2026-12-09T21:52:35+00:00",
+          "facts": "LA TROIENNE (FR) por TEDDY y HELENE DE TROIE; TEDDY por AJAX y RONDEAU. RONDEAU (1900), por BAY RONALD y DOREMI."
+        }
+      ],
+      "reviewed_at": "2026-12-09T21:52:35+00:00",
       "identity_basis": "Coinciden el nieto, sus dos progenitores y ambos abuelos paternos en los dos registros.",
       "limitations": "El año y los enlaces añadidos proceden de la ficha argentina."
     }
