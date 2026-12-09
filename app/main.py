@@ -372,7 +372,10 @@ def stats(demo:bool=False):
         with db.connection() as con:
             starts=[dict(r) for r in con.execute('SELECT horse_id FROM results WHERE is_demo=0')]
         campaign_summary={k:v for k,v in coverage(rows,starts,db.campaign_reviews()).items() if k!='horses'}
-    return {"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
+    import json
+    sync_path = Path(__file__).resolve().parents[1] / 'samples' / 'results_sync.json'
+    sync = json.loads(sync_path.read_text()) if sync_path.exists() else {}
+    return {"results_sync":sync,"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
 
 
 @app.post("/api/import")

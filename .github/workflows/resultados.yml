@@ -1,0 +1,42 @@
+name: Actualizar carreras de Linaje
+on:
+  schedule:
+    - cron: '0 6,15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: resultados-linaje
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.lock
+      - run: python scripts/seed.py
+      - run: python scripts/update_recent_results.py
+      - run: python scripts/build_static.py
+      - name: Guardar progreso y publicar
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add samples/campaign_results.json samples/results_sync.json
+          git diff --cached --quiet || git commit -m 'Actualizar resultados oficiales'
+          git push origin HEAD:main
+          git fetch origin linaje-preview
+          git worktree add --detach ../publicacion FETCH_HEAD
+          cp -a dist/. ../publicacion/
+          git -C ../publicacion add .
+          git -C ../publicacion diff --cached --quiet || git -C ../publicacion commit -m 'Publicar resultados oficiales'
+          python scripts/build_link_preview.py "$(git -C ../publicacion rev-parse HEAD)"
+          cp exports/preview-link.html ../publicacion/vista.html
+          git -C ../publicacion add vista.html
+          git -C ../publicacion diff --cached --quiet || git -C ../publicacion commit -m 'Actualizar preview'
+          git -C ../publicacion push origin HEAD:linaje-preview

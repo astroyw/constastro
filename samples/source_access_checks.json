@@ -4,10 +4,10 @@
     "name": "PedigreeQuery",
     "url": "https://www.pedigreequery.com/",
     "checked_url": "https://www.pedigreequery.com/robots.txt",
-    "checked_at": "2026-11-13T18:42:00+00:00",
+    "checked_at": "2026-12-02T20:48:40+00:00",
     "status": "blocked",
-    "http_status": 403,
+    "http_status": null,
     "imported_records": 0,
-    "message": "Cloudflare rechazó nuevamente robots.txt con HTTP 403 el 13/11/2026. No fue posible consultar sus pedigrees desde este entorno. No se importaron datos de esta referencia."
+    "message": "El entorno rechazó la conexión a PedigreeQuery antes de recibir una respuesta del sitio. La última consulta directa archivada, el 13 de noviembre, encontró una verificación de acceso."
   }
 ]

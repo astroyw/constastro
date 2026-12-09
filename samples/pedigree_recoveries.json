@@ -600,6 +600,326 @@
           "observed_at": "2026-11-12T18:08:35+00:00"
         }
       ]
+    },
+    {
+      "file": "ar-studbook-44634.json",
+      "recovered_at": "2026-12-02T21:15:47+00:00",
+      "original_reason": "Un progenitor debe haber nacido antes que su descendiente.",
+      "applied": [],
+      "quarantined": [
+        {
+          "id": "ar-studbook:44634",
+          "reasons": [
+            "Cronología incompatible: ar-studbook:44634 (1942) / ar-studbook:43939 (1942)."
+          ],
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/44634/royal-gem-ii",
+          "observed_at": "2026-12-02T20:54:50+00:00"
+        }
+      ]
+    },
+    {
+      "file": "ar-studbook-83375.json",
+      "recovered_at": "2026-12-02T21:15:47+00:00",
+      "original_reason": "Un progenitor debe haber nacido antes que su descendiente.",
+      "applied": [
+        {
+          "id": "ar-studbook:45992",
+          "new_record": true,
+          "fields": {
+            "name": "DEWAN",
+            "birth_year": 1965,
+            "sex": "M",
+            "sire_id": "ar-studbook:43929",
+            "dam_id": "ar-studbook:45993"
+          },
+          "source_id": "ar-studbook",
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "observed_at": "2026-12-02T21:00:10+00:00"
+        },
+        {
+          "id": "ar-studbook:45993",
+          "new_record": true,
+          "fields": {
+            "name": "SUNSHINE NELL",
+            "birth_year": 1948,
+            "sex": "H",
+            "sire_id": "ar-studbook:45962"
+          },
+          "source_id": "ar-studbook",
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "observed_at": "2026-12-02T21:00:10+00:00"
+        },
+        {
+          "id": "ar-studbook:83375",
+          "new_record": false,
+          "fields": {
+            "sire_id": "ar-studbook:45992",
+            "dam_id": "ar-studbook:45994",
+            "coat": "Zaino Doradillo"
+          },
+          "source_id": "ar-studbook",
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "observed_at": "2026-12-02T21:00:10+00:00"
+        }
+      ],
+      "quarantined": [
+        {
+          "id": "ar-studbook:372015",
+          "reasons": [
+            "Cronología incompatible: ar-studbook:45996 (1932) / ar-studbook:372015 (1932)."
+          ],
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "observed_at": "2026-12-02T21:00:10+00:00"
+        },
+        {
+          "id": "ar-studbook:45996",
+          "reasons": [
+            "Cronología incompatible: ar-studbook:45996 (1932) / ar-studbook:372015 (1932)."
+          ],
+          "source_url": "https://www.studbook.org.ar/ejemplares/perfil/83375/miss-brea-usa",
+          "observed_at": "2026-12-02T21:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "file": "uy-studbook-20960.json",
+      "recovered_at": "2026-12-02T21:15:48+00:00",
+      "original_reason": "Un progenitor debe haber nacido antes que su descendiente.",
+      "applied": [],
+      "quarantined": [
+        {
+          "id": "uy-studbook:20960",
+          "reasons": [
+            "Cronología incompatible: uy-studbook:20960 (1965) / uy-studbook:2938 (1966)."
+          ],
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/20960",
+          "observed_at": "2026-12-02T21:00:49+00:00"
+        }
+      ]
+    },
+    {
+      "file": "uy-studbook-34795.json",
+      "recovered_at": "2026-12-02T21:15:49+00:00",
+      "original_reason": "Un progenitor debe haber nacido antes que su descendiente.",
+      "applied": [
+        {
+          "id": "uy-studbook:33057",
+          "new_record": true,
+          "fields": {
+            "name": "TALTAL (ARG)",
+            "sex": "M",
+            "birth_country": "ARG"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:34795",
+          "new_record": false,
+          "fields": {
+            "sire_id": "uy-studbook:40390",
+            "dam_id": "uy-studbook:40391"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:38618",
+          "new_record": true,
+          "fields": {
+            "name": "PRINCE D'OR (GB)",
+            "birth_year": 1949,
+            "sex": "M",
+            "sire_id": "uy-studbook:8904",
+            "dam_id": "uy-studbook:38620",
+            "birth_country": "GBR",
+            "coat": "ZC."
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:38620",
+          "new_record": true,
+          "fields": {
+            "name": "ORUM BLAZE (GB)",
+            "birth_year": 1944,
+            "sex": "H",
+            "birth_country": "GBR",
+            "coat": "Z."
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40390",
+          "new_record": true,
+          "fields": {
+            "name": "SCHLESWIG (FR)",
+            "sex": "M",
+            "sire_id": "uy-studbook:6663",
+            "dam_id": "uy-studbook:37347",
+            "birth_country": "FRA"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40391",
+          "new_record": true,
+          "fields": {
+            "name": "RECALADA (CHI)",
+            "sex": "H",
+            "sire_id": "uy-studbook:40392",
+            "dam_id": "uy-studbook:40393",
+            "birth_country": "CHL"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40392",
+          "new_record": true,
+          "fields": {
+            "name": "PRINCE MEDICIS (CHI)",
+            "sex": "M",
+            "sire_id": "uy-studbook:38618",
+            "dam_id": "uy-studbook:40394",
+            "birth_country": "CHL"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40393",
+          "new_record": true,
+          "fields": {
+            "name": "RECIDIVA (CHI)",
+            "sex": "H",
+            "sire_id": "uy-studbook:40395",
+            "dam_id": "uy-studbook:40396",
+            "birth_country": "CHL"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40394",
+          "new_record": true,
+          "fields": {
+            "name": "LA PORTEÑA (ARG)",
+            "birth_year": 1998,
+            "sex": "H",
+            "sire_id": "uy-studbook:6633",
+            "dam_id": "uy-studbook:77119",
+            "birth_country": "ARG",
+            "coat": "Z."
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40395",
+          "new_record": true,
+          "fields": {
+            "name": "BOKARA (USA)",
+            "sex": "M",
+            "sire_id": "uy-studbook:7785",
+            "dam_id": "uy-studbook:40914",
+            "birth_country": "USA"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40396",
+          "new_record": true,
+          "fields": {
+            "name": "RONQUERA (CHI)",
+            "sex": "H",
+            "sire_id": "uy-studbook:33057",
+            "dam_id": "uy-studbook:40915",
+            "birth_country": "CHL"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40914",
+          "new_record": true,
+          "fields": {
+            "name": "HYPNOTIC (USA)",
+            "sex": "H",
+            "birth_country": "USA"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:40915",
+          "new_record": true,
+          "fields": {
+            "name": "RACHA (CHI)",
+            "sex": "H",
+            "birth_country": "CHL"
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        },
+        {
+          "id": "uy-studbook:77119",
+          "new_record": true,
+          "fields": {
+            "name": "LA LUNFARDA (ARG)",
+            "birth_year": 1991,
+            "sex": "H",
+            "birth_country": "ARG",
+            "coat": "Z."
+          },
+          "source_id": "uy-studbook",
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        }
+      ],
+      "quarantined": [
+        {
+          "id": "uy-studbook:38079",
+          "reasons": [
+            "Cronología incompatible: uy-studbook:15863 (1916) / uy-studbook:38079 (1952)."
+          ],
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/34795",
+          "observed_at": "2026-12-02T21:02:17+00:00"
+        }
+      ]
+    },
+    {
+      "file": "uy-studbook-47595.json",
+      "recovered_at": "2026-12-02T21:15:49+00:00",
+      "original_reason": "Un progenitor debe haber nacido antes que su descendiente.",
+      "applied": [],
+      "quarantined": [
+        {
+          "id": "uy-studbook:47595",
+          "reasons": [
+            "Cronología incompatible: uy-studbook:47595 (1964) / uy-studbook:7838 (1968)."
+          ],
+          "source_url": "https://www.studbook.com.uy/online-volume/horse/47595",
+          "observed_at": "2026-12-02T21:00:33+00:00"
+        }
+      ]
     }
   ]
 }
