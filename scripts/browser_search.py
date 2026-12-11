@@ -27,8 +27,11 @@ async def main():
   await page.locator('#dam').select_option('ar-studbook:422102')
   await page.get_by_role('button',name='Evaluar cruce').click()
   await page.locator('.affinity-grid').wait_for()
-  expected=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import fs from 'node:fs'; import {performance} from './static/performance.js'; const d=JSON.parse(fs.readFileSync('dist/data/site.json','utf8')); console.log(JSON.stringify(performance('ar-studbook:428095','ar-studbook:422102',d.horses.real,d.results).map(p=>p.basis==='neutral'?'Sin evidencia':p.score+' / 100')));"],text=True))
+  expected=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import fs from 'node:fs'; import {performance} from './static/performance.js'; const d=JSON.parse(fs.readFileSync('dist/data/site.json','utf8')); console.log(JSON.stringify(performance('ar-studbook:428095','ar-studbook:422102',d.horses.real,d.results).sort((a,b)=>a.distance-b.distance).map(p=>p.basis==='neutral'?'Sin evidencia':p.score+' / 100')));"],text=True))
   assert await page.locator('.affinity-grid strong').all_inner_texts()==expected
+  await page.locator('[data-cross-order]').select_option('starts')
+  starts=await page.locator('.comparison-list article').evaluate_all('els=>els.map(e=>Number(e.dataset.starts))')
+  assert starts==sorted(starts,reverse=True)
   assert any(s not in ('50 / 100','Sin evidencia') for s in expected),expected
   await page.locator('.affinity-grid article').first.locator('details > summary').click()
   assert 'Rama paterna' in await page.locator('.affinity-grid article').first.inner_text()
