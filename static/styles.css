@@ -218,3 +218,14 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
 .dialog-header .horse-meta,.pedigree-legend span,.pedigree-node small { color: var(--secondary-ink); }
 .pedigree-node strong { font-size: 13px; }
 .pedigree-node small { font-size: 11px; }
+.cross-sort { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:16px; font-weight:600; }
+.affinity-grid.comparison-list { display:block; }
+.comparison-list article { display:grid; grid-template-columns:1.15fr .95fr 1.25fr; align-items:start; gap:8px 16px; padding:14px; border:1px solid var(--line); margin:8px 0; }
+.comparison-list article div { min-width:0; }
+.comparison-list article small { display:block; }
+.comparison-list article details { grid-column:1/-1; }
+.comparison-list article meter:not([hidden]) { display:block; }
+@media(max-width:750px){
+  .comparison-list article { grid-template-columns:1fr 1fr; }
+  .comparison-list article div:nth-child(3) { grid-column:1/-1; }
+}
