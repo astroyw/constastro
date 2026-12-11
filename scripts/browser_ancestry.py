@@ -29,6 +29,10 @@ async def main():
   assert await page.locator('.verification-panel a').count()>=1
   await page.locator('.historic-details > summary').click()
   assert 'Todas las ramas' in await page.locator('.historic-details').inner_text()
+  await page.locator('[data-profile-back]').click()
+  await page.locator('#horse-title').filter(has_text='INVASOR').wait_for()
+  assert await page.locator('.history-search').input_value()=='nearco'
+  assert await page.locator('[data-history-id="uy-studbook:8781"]').evaluate('el=>el===document.activeElement')
   await page.set_viewport_size({'width':390,'height':844})
   assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   await page.screenshot(path='exports/pedigree-historico-mobile.png',full_page=True)

@@ -1,5 +1,5 @@
-import {campaignSection,bindCampaign} from './campaign.js';
-import {verificationPanel} from './verification.js';
+import {bindCampaign} from './campaign.js';
+import {horseProfile} from './horse-profile.js';
 import {bindHistory} from './ancestry.js';
 import {suggest} from './autocomplete.js';
 import {performance as affinity,performancePanel as affinityPanel} from './performance.js';
@@ -127,26 +127,81 @@ async function loadResults(){
       const g=group.sort((a,b)=>(a.position??101)-(b.position??101)),r=g[0];
       const full=g.every(x=>x.scope==='full')&&r.field_size&&g.length===r.field_size;
       return `<section class="panel result-panel"><div class="result-race-header"><div><h3>${esc(r.race_name)}</h3><small>${esc(r.track)} · ${dateFormat(r.date)}${r.distance?' · '+r.distance+' m':''}${r.surface?' · '+esc(r.surface):''}</small></div><a class="button text" href="${safeURL(r.source_url)}" target="_blank" rel="noopener noreferrer">Ver origen ${icon('external')}</a></div><div class="panel-foot"><span class="tag ${full?'':'neutral'}">${full?'Clasificación completa':'Posiciones parciales'}</span> ${g.length}${r.field_size?' / '+r.field_size:''} llegadas guardadas${full?'':'. Puede faltar parte de la clasificación.'}</div><div class="table-scroll"><table class="horse-table"><thead><tr><th>Puesto</th><th>Caballo</th><th>Jinete</th><th>Tiempo</th></tr></thead><tbody>${g.map(x=>`<tr><td><span class="tag">${Number.isInteger(x.position)?x.position+'º':esc(x.finish_status||'Sin puesto')}</span></td><td>${x.horse_id?`<button class="horse-name-button" data-real-horse="${esc(x.horse_id)}">${esc(x.horse_name)}</button>`:`<button class="horse-name-button" data-search-horse="${esc(x.horse_name)}" title="Buscar este nombre en tu biblioteca">${esc(x.horse_name)}</button>`}</td><td>${esc(x.jockey||'Sin registrar')}</td><td>${timeCell(x)}</td></tr>`).join('')}</tbody></table></div></section>`;
-    }).join(''):`<section class="panel">${empty('trophy','Las próximas llegadas, en un solo lugar.',track||on_date?'No hay resultados guardados para estos filtros.':'Todavía no se importaron resultados para este país. No mostramos carreras inventadas ni datos sin procedencia.',`<a class="button primary" href="#datos">${state.readOnly?'Descargar datos':'Importar desde una fuente'} ${icon('arrow')}</a><a class="button light" href="#fuentes">Consultar fuentes</a>`)}</section>`;
+    }).join(''):`<section class="panel">${empty('trophy','Sin resultados registrados',track||on_date?'No hay resultados guardados para estos filtros.':'Todavía no hay actuaciones guardadas para este país.',`<a class="button primary" href="#datos">${state.readOnly?'Descargar datos':'Importar desde una fuente'} ${icon('arrow')}</a><a class="button light" href="#fuentes">Consultar fuentes</a>`)}</section>`;
   }catch(e){if(current())target.innerHTML=`<div class="error-message">${esc(e.message)}</div>`}
 }
 async function render(){const id=++state.request;const route=location.hash.replace('#','').split('?')[0]||'inicio';state.route=navigation.some(x=>x[0]===route)?route:'inicio';document.querySelectorAll('[data-route]').forEach(el=>el.classList.toggle('active',el.dataset.route===state.route));$('#breadcrumb-current').textContent=navigation.find(x=>x[0]===state.route)?.[2]||'Panorama';$('#sidebar').classList.remove('open');$('#mobile-menu').setAttribute('aria-expanded','false');const pages={inicio:home,caballos:horseLibrary,compatibilidad:compatible,datos:dataPage,fuentes:sourcesPage,resultados:resultsPage,rankings:()=>rankingsPage({intro,icon})};const html=await pages[state.route]();if(id!==state.request)return;main.innerHTML=html;bindPage();if(state.route==='fuentes' && location.hash==='#fuentes?metodologia')$('#metodologia').focus();if(state.route==='resultados')loadResults();if(state.route==='rankings')bindRankings({api,esc,safeURL,icon});document.title=`${navigation.find(x=>x[0]===state.route)?.[2]} · Linaje`}
-async function openHorse(id,real=false,section=null){const request=++state.horseRequest;const route=state.route;const demo=state.demo;try{const data=await api(`/api/horses/${encodeURIComponent(id)}?demo=${real?false:state.demo}`);if(request!==state.horseRequest||route!==state.route||demo!==state.demo)return;const h=data.horse,tree=data.pedigree,columns=[[],[],[]];function collect(node){if(!node)return;if(node.depth)columns[node.depth-1].push(node);collect(node.sire);collect(node.dam)}collect(tree);const dialog=$('#horse-dialog');dialog.innerHTML=`<div class="dialog-header"><div><span class="eyebrow">${h.is_demo?'PERFIL FICTICIO · DEMOSTRACIÓN':'FICHA DEL CABALLO'}</span><h2 id="horse-title">${esc(h.name)}</h2><div class="horse-meta"><span>Registro ${esc(h.country)}${h.birth_country?' · Nacido en '+esc(h.birth_country):''} · ${esc(h.birth_year||'Año sin registrar')}</span><span>${({M:'Macho',H:'Hembra',C:'Castrado',U:'Sexo sin registrar'})[h.sex]}</span><span>${esc(h.coat||'Pelaje sin registrar')}</span></div></div><button class="icon-button" id="close-horse" aria-label="Cerrar ficha">${icon('close')}</button></div><nav class="horse-sections" aria-label="Secciones de la ficha"><button data-jump="pedigree">Pedigree</button><button data-jump="campaign">Campaña (${data.campaign?.length || 0})</button><button data-jump="history">Ascendencia histórica</button>${['M','H'].includes(h.sex) ? '<button class="horse-cross" id="horse-cross">Evaluar cruce ↗</button>' : ''}</nav><div class="dialog-content"><div class="pedigree-legend" data-pedigree><strong>Pedigree</strong><span><i></i>Rama paterna</span><span><i class="maternal"></i>Rama materna</span></div><div class="pedigree-scroll"><div class="pedigree-grid">${['Padres','Abuelos','Bisabuelos'].map((t,i)=>`<span class="generation-label" style="grid-column:${i+1};grid-row:1">${t}</span>`).join('')}${columns.map((nodes,c)=>nodes.map((n,i)=>{const span=4/2**c;return `<${n.id?'button':'div'} ${n.id?`data-pedigree-horse="${esc(n.id)}"`:''} data-col="${c+1}" class="pedigree-node ${n.path.startsWith('d')?'maternal':''} ${!n.id?'unknown':''}" style="grid-column:${c+1};grid-row:${2+i*span}/span ${span}"><strong>${esc(n.name)}</strong><small>${n.id?`${esc(n.country)} · ${esc(n.birth_year||'s/f')} · ${n.sex==='M'?'♂':n.sex==='H'?'♀':'—'}`:'Dato no disponible'}</small></${n.id?'button':'div'}>`}).join('')).join('')}</div></div>${h.is_demo?'<div class="notice">Todos los nombres, fechas y relaciones de este pedigree son ficticios. Sirven para explorar las funciones y no corresponden a un registro oficial.</div>':''}${campaignSection(data.campaign||[],data.campaign_reviews||[],esc,safeURL,Boolean(h.is_demo))}${(data.reviewed_enrichments||[]).map(r=>`<details class="campaign-coverage"><summary>Ampliación documentada de este pedigree</summary><p>${esc(r.identity_basis)}</p><p><strong>${esc(r.limitations)}</strong></p><ul>${r.references.map(x=>`<li><a href="${safeURL(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.facts)} ↗</a></li>`).join('')}</ul></details>`).join('')}${verificationPanel(data.verification,esc,safeURL)}${data.original_target===true?'<p class="subtle-note">Forma parte de los 2.452 registros originales cuyo árbol se está completando hasta 1935.</p>':data.original_target===false?'<p class="subtle-note">Registro incorporado durante la ampliación; su árbol no es un objetivo adicional.</p>':''}<section data-history class="history-section">Consultando ascendencia histórica…</section><div class="dialog-note"><span>ID: ${esc(h.id)}<br>${h.notes?esc(h.notes)+'<br>':''}Incorporado: ${esc(dateFormat(h.fetched_at))}</span><span>${h.source_url?`<a href="${safeURL(h.source_url)}" target="_blank" rel="noopener noreferrer">Consultar registro de origen ${icon('external')}</a>`:(h.is_demo?'Sin fuente oficial · ejemplo de demostración':'Procedencia no informada · registro manual')}</span></div></div>`;bindCampaign(dialog.querySelector('[data-campaign]'),data.campaign||[],esc,safeURL,dateFormat);bindHistory(dialog.querySelector('[data-history]'),h.id,state.demo===Boolean(h.is_demo)?state.horseMap:null,api,Boolean(h.is_demo),id=>openHorse(id,real),esc);if(!dialog.open)dialog.showModal();
-dialog.scrollTop=0;
-const jump=key=>{
-  const target=dialog.querySelector('[data-'+key+']');
-  if(target){if(key==='history'){const details=target.querySelector('details');if(details)details.open=true}target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
-};
-dialog.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>jump(b.dataset.jump));
-if(section)jump(section);
-const cross=dialog.querySelector('#horse-cross');
-if(cross)cross.onclick=()=>{
-  dialog.close();
-  const parent=h.sex==='M'?'sire':'dam';
-  if(state.route==='compatibilidad'){selectCrossParent(parent,h.id);return}
-  state.crossParent={parent,id:h.id};location.hash='compatibilidad';
-};
-$('#close-horse').onclick=()=>dialog.close();dialog.querySelectorAll('[data-pedigree-horse]').forEach(b=>b.onclick=()=>openHorse(b.dataset.pedigreeHorse,real));}catch(e){toast(e.message)}}
+async function openHorse(id, real=false, section=null, trail=[], restore=null) {
+  const request = ++state.horseRequest;
+  const {route, demo} = state;
+  try {
+    const data = await api(`/api/horses/${encodeURIComponent(id)}?demo=${real ? false : demo}`);
+    if (request !== state.horseRequest || route !== state.route || demo !== state.demo) return;
+    const h = data.horse, dialog = $('#horse-dialog');
+    dialog.innerHTML = horseProfile(data, trail.at(-1), {esc, safeURL, dateFormat, icon});
+    const content = dialog.querySelector('.dialog-content');
+    const visit = (next, from, history) => {
+      if (next === id) return;
+      const entry = {id, name:h.name, section:from, child:next, history, generation:content.querySelector('[data-pedigree]').dataset.generation};
+      openHorse(next, real, null, [...trail, entry]);
+    };
+    bindCampaign(dialog.querySelector('[data-campaign]'), data.campaign || [], esc, safeURL, dateFormat);
+    const pedigree = dialog.querySelector('[data-pedigree]');
+    const choices = pedigree.querySelectorAll('[data-generation-choice]');
+    function selectGeneration(value) {
+      pedigree.dataset.generation = value;
+      choices.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.generationChoice === value)));
+    }
+    choices.forEach(b => b.onclick = () => selectGeneration(b.dataset.generationChoice));
+    if (restore?.generation) selectGeneration(restore.generation);
+    const historyReady = bindHistory(dialog.querySelector('[data-history]'), h.id,
+      demo === Boolean(h.is_demo) ? state.horseMap : null, api, Boolean(h.is_demo),
+      (next, history) => visit(next, 'history', history), esc, restore?.history);
+    async function jump(key) {
+      const target = dialog.querySelector('[data-'+key+']');
+      if (key === 'history') {
+        await historyReady;
+        if (!target.isConnected || !dialog.open) return;
+        const details = target.querySelector('details');
+        if (details) details.open = true;
+      }
+      target.tabIndex = -1;
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
+      return target;
+    }
+    dialog.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => jump(b.dataset.jump));
+    dialog.querySelectorAll('[data-pedigree-horse]').forEach(b => {
+      b.onclick = () => visit(b.dataset.pedigreeHorse, b.closest('[data-overview]') ? 'overview' : 'pedigree');
+    });
+    const back = dialog.querySelector('[data-profile-back]');
+    if (back) back.onclick = () => {
+      const previous = trail.at(-1);
+      openHorse(previous.id, real, previous.section, trail.slice(0,-1), previous);
+    };
+    const cross = dialog.querySelector('#horse-cross');
+    if (cross) cross.onclick = () => {
+      dialog.close();
+      const parent = h.sex === 'M' ? 'sire' : 'dam';
+      if (state.route === 'compatibilidad') { selectCrossParent(parent, h.id); return; }
+      state.crossParent = {parent, id:h.id};
+      location.hash = 'compatibilidad';
+    };
+    $('#close-horse').onclick = () => dialog.close();
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = content.scrollTop = 0;
+    if (section) {
+      const area = await jump(section);
+      if (restore && area?.isConnected) {
+        const link = [...area.querySelectorAll('[data-pedigree-horse],[data-history-id]')]
+          .find(b => (b.dataset.pedigreeHorse || b.dataset.historyId) === restore.child && b.getClientRects().length);
+        if (link) link.focus();
+      }
+    } else {
+      $('#close-horse').focus({preventScroll:true});
+    }
+  } catch (error) { if (request === state.horseRequest) toast(error.message); }
+}
 function bindPage(){if(state.route==='inicio'){
   const input=$('#lookup-name');
   suggest(input,()=>state.horses,h=>openHorse(h.id));

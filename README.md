@@ -20,7 +20,8 @@ El servidor usa el puerto 8000, configurable mediante `PORT`. `GET /api/health` 
 
 - Consulta por nombre desde el inicio, últimas actuaciones registradas, cobertura de la base y selector de tema claro u oscuro.
 - Biblioteca de caballos, búsqueda por nombre, país de registro y sexo, con páginas de 50 registros.
-- Fichas con padres, cuatro abuelos y ocho bisabuelos; navegación a cada ancestro y campaña de resultados vinculados por ID, filtros por año e hipódromo y detalles de cada actuación.
+- Fichas con progenitores, actuaciones registradas, victorias, segundos y terceros puestos. La campaña permite filtrar por año, hipódromo, distancia, superficie y llegada.
+- Pedigree de tres generaciones con acceso a cada ancestro y regreso a la ficha anterior. En móvil se puede elegir entre padres, abuelos y bisabuelos.
 - Análisis de parentesco de un padrillo y una yegua: F esperado de la cría (Wright), cobertura y ancestros compartidos. Usa el árbol disponible completo; cobertura y ancestros compartidos resumen tres generaciones.
 - Resultados persistidos, filtros por país, pista y fecha, enlace a la fuente. Cada carrera distingue clasificación completa de posiciones parciales; cada tiempo indica si es individual o del ganador.
 - Directorio de fuentes para Uruguay, Estados Unidos, Francia, Gran Bretaña, Japón, Hong Kong, Brasil, Argentina y Chile.
