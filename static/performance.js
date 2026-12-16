@@ -1,8 +1,8 @@
+import {esc} from './ui.js';
 import {PROFILES} from './affinity.js';
 export const METHOD_VERSION='campana-regularizada-v2';
 export const PRIOR_WEIGHT=4;
 const fold=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const surface=s=>({arena:'dirt',dirt:'dirt',cesped:'turf',turf:'turf',grass:'turf',pasto:'turf'})[fold(s)];
 function sourceURL(s){try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
 function depths(root,nodes){
@@ -18,7 +18,8 @@ export function performance(sire,dam,horses,results){
   if(!nodes.has(sire)||!nodes.has(dam)||sire===dam)throw new Error('Seleccioná dos caballos registrados y diferentes.');
   const aDepth=depths(sire,nodes),bDepth=depths(dam,nodes),races=new Map();
   for(const r of results){
-    if(!nodes.has(r.horse_id)||!sourceURL(r.source_url)||!Number.isFinite(r.distance)||r.distance<=0||!surface(r.surface))continue;
+    if(!aDepth.has(r.horse_id)&&!bDepth.has(r.horse_id))continue;
+    if(!sourceURL(r.source_url)||!Number.isFinite(r.distance)||r.distance<=0||!surface(r.surface))continue;
     if(!Number.isInteger(r.position)||r.position<1||r.position>100)continue;
     const hasField=r.field_size!==null&&r.field_size!==undefined;
     if(hasField&&(!Number.isInteger(r.field_size)||r.field_size<2||r.position>r.field_size))continue;
@@ -52,7 +53,7 @@ export function performance(sire,dam,horses,results){
       keys:new Set(starts.map(r=>r.key)),details};
   }
   return PROFILES.map(p=>{
-    const rows=[...races.values()].filter(r=>r&&surface(r.surface)===p.surface&&Math.abs(r.distance-p.distance)<=200&&(aDepth.has(r.horse_id)||bDepth.has(r.horse_id)));
+    const rows=[...races.values()].filter(r=>r&&surface(r.surface)===p.surface&&Math.abs(r.distance-p.distance)<=200);
     const a=branch(rows,aDepth),b=branch(rows,bDepth),unique=new Set([...a.keys,...b.keys]).size;
     const shared=[...a.keys].filter(k=>b.keys.has(k)).length,relative=rows.filter(r=>r.hasField).length;
     const score=Math.max(0,Math.min(100,Math.round(50*(a.value+b.value)+1e-10)));
@@ -66,14 +67,93 @@ export function performance(sire,dam,horses,results){
       sources:[...new Set(rows.flatMap(r=>[...r.sources]))].sort(),method:METHOD_VERSION};
   });
 }
-export function performancePanel(scores){
-  const basis={neutral:'Base neutral de 50: sin actuaciones utilizables en este perfil.',one_branch:'Una rama aporta antecedentes; la otra conserva la base neutral de 50.',regularized:'Calculado con antecedentes de ambas ramas y una base neutral que modera las muestras pequeñas.'};
-  const details=(label,rows)=>`<h4>${label}</h4>${rows.length?`<ul>${rows.map(h=>`<li><button type="button" class="horse-name-button" data-horse="${esc(h.id)}">${esc(h.name)}</button> · generación ${h.depth} · ${h.starts} actuaciones · valor ajustado ${(h.value*100).toFixed(1)}/100</li>`).join('')}</ul>`:'<p>50/100 por la base neutral; no se observó una actuación utilizable.</p>'}`;
-  return `<section class="panel form-panel affinity-panel"><h2>Índice orientativo del cruce por distancia</h2><p>Escala de 0 a 100 basada en actuaciones familiares. Cada perfil incluye carreras a ±200 m de la distancia indicada.</p>
-    <label class="cross-sort">Ordenar perfiles <select data-cross-order><option value="distance">Por distancia</option><option value="starts">Por actuaciones documentadas</option><option value="index">Por índice orientativo</option></select></label>
-    <div class="affinity-grid comparison-list">${[...scores].sort((a,b)=>a.distance-b.distance).map(p=>`<article data-distance="${p.distance}" data-starts="${p.uniqueStarts}" data-index="${p.uniqueStarts?p.score:-1}">
-    <div><h3>${p.distance} m · ${esc(p.label)}</h3><small>${esc(p.name)}</small></div>
-    <div><strong>${p.basis==='neutral' ? 'Sin evidencia' : p.score+' / 100'}</strong><meter ${p.basis==='neutral' ? 'hidden' : ''} min="0" max="100" value="${p.score}" aria-label="Índice ${esc(p.name)}"></meter></div>
-    <div><small>${p.uniqueStarts} actuaciones únicas · ${p.horseCount} caballos</small><small>Confianza: ${esc(p.confidence)}</small></div>
-    <details><summary>Datos y cálculo de ${esc(p.name)}</summary><small class="score-basis">${p.score} / 100 · ${basis[p.basis]}</small><small>Peso de antecedentes en el cálculo: ${p.evidenceWeight.toFixed(1)} %</small><small>${p.sireStarts} actuaciones paternas (${p.sireHorses} caballos) · ${p.damStarts} maternas (${p.damHorses} caballos)</small><small>${p.uniqueStarts} actuaciones únicas · ${p.sharedStarts} compartidas entre ramas</small><small>${p.relativeStarts} con participantes oficiales · ${p.rankOnlyStarts} con puesto solamente</small><p>Rama paterna: ${p.sireValue.toFixed(1)}/100 · rama materna: ${p.damValue.toFixed(1)}/100. Índice = promedio de ambas, redondeado.</p>${details('Rama paterna',p.sireDetails)}${details('Rama materna',p.damDetails)}${p.sources.length?`<p>Fuentes utilizadas:</p><ul>${p.sources.map((s,i)=>`<li><a href="${esc(s)}" target="_blank" rel="noopener noreferrer">Registro ${i+1}</a></li>`).join('')}</ul>`:''}</details></article>`).join('')}</div><details><summary>Fórmula y alcance del índice</summary><p>Se usan actuaciones documentadas en la superficie indicada y a ±200 m. Con participantes oficiales conocidos, cada resultado vale (participantes − puesto) / (participantes − 1), con peso q = 1. Cuando sólo consta el puesto, se usa el indicador auxiliar 1 / puesto con peso q = ½; no se inventa la cantidad de participantes. Las filas inválidas, sin fuente o con contradicciones se excluyen y las carreras repetidas se cuentan una sola vez por caballo.</p><p>Para cada caballo: valor ajustado = (2 + Σ(q × resultado)) / (4 + Σq). Los números 2 y 4 expresan una base neutral de 50 y cuatro unidades de regularización elegidas para moderar muestras pequeñas; no son carreras observadas ni parámetros calibrados. Después se pondera la cercanía: progenitor 1, padres ½, abuelos ¼, bisabuelos ⅛. Cada ID aparece una vez, a su generación más cercana.</p><p>Para cada rama: B = 0,5 + Σ(peso × (valor ajustado − 0,5)) / máximo(1, Σpeso). Así, un ancestro lejano aislado no ocupa toda la rama. Índice final = redondear(50 × (B paterna + B materna)). Si ninguna rama aporta actuaciones, el resultado matemático es 50/100 en todas las categorías: es el punto de partida, no una aptitud comprobada. Con una sola rama documentada, la otra mantiene 50.</p><p>La confianza describe la evidencia disponible, no una confianza estadística. Es «Sin evidencia» cuando todo procede de la base neutral; «Baja» con observaciones; y «Moderada» a partir de 30 actuaciones únicas, tres caballos por rama, tres actuaciones de cada progenitor y al menos 80 % con participantes oficiales conocidos. Un ancestro compartido no multiplica la cantidad de evidencia única.</p><p>El índice no ajusta clase de carrera, edad, entrenamiento o estado físico. Los indicadores de posición relativa y puesto recíproco no son equivalentes; el segundo recibe la mitad de peso. Las categorías son referencias y no determinan elegibilidad por edad o sexo, incluidas las restricciones de Distaff. Tampoco prueba la capacidad de una cría ni sustituye pruebas de ADN.</p></details></section>`;
+export function familyIds(parents, nodes) {
+  const ids = new Set();
+  for (const parent of new Set(parents)) {
+    for (const id of depths(parent, nodes).keys()) ids.add(id);
+  }
+  return ids;
+}
+
+function branchBreakdown(label, rows) {
+  if (!rows.length) return `<h4>${label}</h4><p>Sin actuaciones utilizables. Valor neutral de 50.</p>`;
+  return `<h4>${label}</h4><ul>${rows.map(h => `<li>
+    <button type="button" class="horse-name-button" data-horse="${esc(h.id)}">${esc(h.name)}</button>
+    · ${h.depth ? 'generación '+h.depth : 'progenitor'} · ${h.starts} ${h.starts===1?'actuación':'actuaciones'}
+    · valor ajustado ${(h.value*100).toFixed(1)}/100
+  </li>`).join('')}</ul>`;
+}
+
+function profileBreakdown(p, title) {
+  const basis = {
+    neutral:'Base neutral de 50 por falta de actuaciones utilizables.',
+    one_branch:'La rama sin actuaciones mantiene el valor neutral de 50.',
+    regularized:'Ambas ramas aportan antecedentes.'
+  };
+  return `<div class="profile-breakdown">
+    ${title ? `<h3>${title}</h3>` : ''}
+    <p>${p.score} / 100 · ${basis[p.basis]}</p>
+    <p>${p.sireStarts} actuaciones paternas (${p.sireHorses} caballos) · ${p.damStarts} maternas (${p.damHorses} caballos)</p>
+    <p>${p.uniqueStarts} actuaciones únicas · ${p.sharedStarts} compartidas entre ramas · ${p.relativeStarts} con total de participantes · ${p.rankOnlyStarts} con puesto solamente.</p>
+    <p>Peso de los antecedentes en el cálculo · ${p.evidenceWeight.toFixed(1)} %</p>
+    <p>Promedio redondeado de la rama paterna (${p.sireValue.toFixed(1)}/100) y la materna (${p.damValue.toFixed(1)}/100).</p>
+    ${branchBreakdown('Rama paterna',p.sireDetails)}${branchBreakdown('Rama materna',p.damDetails)}
+    ${p.sources.length ? `<h4>Fuentes</h4><ul>${p.sources.map((source,i)=>`<li><a href="${esc(source)}" target="_blank" rel="noopener noreferrer">Registro ${i+1}</a></li>`).join('')}</ul>` : ''}
+  </div>`;
+}
+
+function scoreCell(p, title) {
+  const evidence = p.uniqueStarts
+    ? `${p.uniqueStarts} ${p.uniqueStarts===1?'actuación única':'actuaciones únicas'} · ${p.horseCount} ${p.horseCount===1?'caballo':'caballos'}`
+    : '';
+  const oneBranch = p.sireStarts ? 'Solo rama paterna' : 'Solo rama materna';
+  return `<div class="profile-score" data-starts="${p.uniqueStarts}" data-index="${p.uniqueStarts?p.score:-1}">
+    ${title ? `<span class="profile-candidate">${title}</span>` : ''}
+    <div class="profile-rating">
+      <strong>${p.uniqueStarts ? p.score+' / 100' : 'Sin evidencia'}</strong>
+      <meter ${p.uniqueStarts?'':'hidden'} min="0" max="100" value="${p.score}" aria-label="Índice ${esc(p.name)} ${title}"></meter>
+    </div>
+    <div class="profile-support">
+      ${evidence ? `<small>${evidence}</small>` : ''}
+      <small ${p.uniqueStarts?'':'hidden'}>Confianza: ${esc(p.confidence)}</small>
+      ${p.basis === 'one_branch' ? `<small class="one-branch">${oneBranch}</small>` : ''}
+    </div>
+  </div>`;
+}
+
+export function sortProfiles(result, key) {
+  const list = result.querySelector('.comparison-list');
+  const rows = [...list.children].sort((a,b) => {
+    const delta = key === 'distance' ? 0 : Number(b.dataset[key]) - Number(a.dataset[key]);
+    return delta || Number(a.dataset.distance) - Number(b.dataset.distance);
+  });
+  list.append(...rows);
+}
+
+export function performancePanel(scores, otherScores, names = []) {
+  const titles = names.map((name,i)=>`${i===0?'A':'B'} · ${esc(name)}`);
+  const paired = Boolean(otherScores);
+  const other = new Map(otherScores?.map(p=>[p.name,p]));
+  const options = paired
+    ? `<option value="starts">Más actuaciones · A</option><option value="startsB">Más actuaciones · B</option>
+       <option value="index">Mayor índice · A</option><option value="indexB">Mayor índice · B</option>`
+    : '<option value="starts">Por actuaciones documentadas</option><option value="index">Por índice orientativo</option>';
+  const profiles = [...scores].sort((a,b)=>a.distance-b.distance).map(p => {
+    const second = other.get(p.name);
+    const both = paired ? [p, second] : [p];
+    return `<article data-distance="${p.distance}" data-starts="${p.uniqueStarts}" data-index="${p.uniqueStarts?p.score:-1}"
+      ${paired ? `data-starts-b="${second.uniqueStarts}" data-index-b="${second.uniqueStarts?second.score:-1}"` : ''}>
+      <div class="profile-distance"><h3>${p.distance} m · ${esc(p.label)}</h3><small>${esc(p.name)}</small></div>
+      ${both.map((score,i)=>scoreCell(score,titles[i] || '')).join('')}
+      <details><summary>Datos y cálculo de ${esc(p.name)}</summary>
+        <div class="profile-sources">${both.map((score,i)=>profileBreakdown(score,titles[i])).join('')}</div>
+      </details>
+    </article>`;
+  });
+  return `<section class="panel form-panel affinity-panel">
+    <h2>Índice orientativo por distancia</h2>
+    <p>Escala de 0 a 100 según las actuaciones familiares en cada superficie, con un margen de ±200 m.</p>
+    <label class="cross-sort">Ordenar perfiles <select data-cross-order><option value="distance">Por distancia</option>${options}</select></label>
+    <div class="affinity-grid comparison-list ${paired ? 'paired-list' : ''}">${profiles.join('')}</div>
+    <details><summary>Fórmula y alcance del índice</summary><p>Se usan actuaciones documentadas en la superficie indicada y a ±200 m. Con participantes oficiales conocidos, cada resultado vale (participantes − puesto) / (participantes − 1), con peso q = 1. Cuando sólo consta el puesto, se usa el indicador auxiliar 1 / puesto con peso q = ½; no se inventa la cantidad de participantes. Las filas inválidas, sin fuente o con contradicciones se excluyen y las carreras repetidas se cuentan una sola vez por caballo.</p><p>Para cada caballo: valor ajustado = (2 + Σ(q × resultado)) / (4 + Σq). Los números 2 y 4 expresan una base neutral de 50 y cuatro unidades de regularización elegidas para moderar muestras pequeñas; no son carreras observadas ni parámetros calibrados. Después se pondera la cercanía: progenitor 1, padres ½, abuelos ¼, bisabuelos ⅛. Cada ID aparece una vez, a su generación más cercana.</p><p>Para cada rama: B = 0,5 + Σ(peso × (valor ajustado − 0,5)) / máximo(1, Σpeso). Así, un ancestro lejano aislado no ocupa toda la rama. Índice final = redondear(50 × (B paterna + B materna)). Si ninguna rama aporta actuaciones, el resultado matemático es 50/100 en todas las categorías: es el punto de partida, no una aptitud comprobada. Con una sola rama documentada, la otra mantiene 50.</p><p>La confianza describe la evidencia disponible, no una confianza estadística. Es «Sin evidencia» cuando todo procede de la base neutral; «Baja» con observaciones; y «Moderada» a partir de 30 actuaciones únicas, tres caballos por rama, tres actuaciones de cada progenitor y al menos 80 % con participantes oficiales conocidos. Un ancestro compartido no multiplica la cantidad de evidencia única.</p><p>El índice no ajusta clase de carrera, edad, entrenamiento o estado físico. Los indicadores de posición relativa y puesto recíproco no son equivalentes; el segundo recibe la mitad de peso. Las categorías son referencias y no determinan elegibilidad por edad o sexo, incluidas las restricciones de Distaff. Tampoco prueba la capacidad de una cría ni sustituye pruebas de ADN.</p></details></section>`;
 }

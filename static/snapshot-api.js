@@ -30,6 +30,10 @@ export function createSnapshotAPI(data) {
       if(!ranking)throw new Error('No se encontró ese ranking.');
       return ranking;
     }
+    if(p==='/api/results/by-horse') {
+      const ids = new Set(url.searchParams.getAll('horse_id'));
+      return data.results.filter(r => ids.has(r.horse_id));
+    }
     if(p==='/api/results') {
       const country=url.searchParams.get('country')||'URU',track=url.searchParams.get('track'),date=url.searchParams.get('on_date');
       return data.results.filter(r=>r.country===country&&(!track||r.track===track)&&(!date||r.date===date));
