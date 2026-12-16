@@ -106,6 +106,29 @@ class CampaignPersistenceTests(unittest.TestCase):
         else:os.environ['CONSTASTRO_DB']=self.previous
         self.tmp.cleanup()
 
+    def test_catalog_campaigns_and_family_results_use_horse_ids(self):
+        horses = [{'id': i, 'name': 'HOMÓNIMO', 'country': 'ARG'} for i in ['test-a', 'test-b', 'test-c']]
+        starts = [('test-a', 1), ('test-a', 3), ('test-b', 4), ('test-a', None), (None, 1)]
+        save_batch(horses, [
+            {'id': f'test-result-{i}', 'horse_id': horse_id, 'horse_name': 'HOMÓNIMO',
+             'date': f'2026-01-0{i}', 'position': position, 'finish_status': '' if position else 'DESC.',
+             'country': 'ARG', 'track': 'Palermo', 'race_name': 'Premio de prueba', 'source_url': ARG_URL}
+            for i, (horse_id, position) in enumerate(starts, start=1)
+        ])
+        index = {r['horse_id']: r for r in self.client.get('/api/stats').json()['campaign_index']}
+        self.assertEqual(index['test-a'], {'horse_id':'test-a', 'starts':3, 'wins':1, 'podiums':2, 'latest':'2026-01-04'})
+        self.assertEqual(index['test-b']['starts'], 1)
+        self.assertEqual(index['test-b']['wins'], 0)
+        self.assertEqual(index['test-b']['podiums'], 0)
+        self.assertNotIn('test-c', index)
+        self.assertNotIn(None, index)
+        url = '/api/results/by-horse'
+        result = self.client.get(url, params={'horse_id':['test-a', 'test-c', 'test-a']})
+        self.assertEqual(result.status_code, 200)
+        self.assertEqual([r['position'] for r in result.json()], [None, 3, 1])
+        self.assertEqual(self.client.get(url, params={'horse_id':['test-a']*46}).status_code, 422)
+        self.assertEqual(self.client.get(url).status_code, 422)
+
     def test_details_null_finish_reviews_export_and_import(self):
         r=parse_campaign((FIXTURES/'argentina-campaign.html').read_text(),ARG_URL)[0]
         h={'id':r['horse_id'],'name':r['horse_name'],'country':'ARG'}

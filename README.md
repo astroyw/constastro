@@ -19,10 +19,10 @@ El servidor usa el puerto 8000, configurable mediante `PORT`. `GET /api/health` 
 ## Funciones disponibles
 
 - Consulta por nombre desde el inicio, últimas actuaciones registradas, cobertura de la base y selector de tema claro u oscuro.
-- Biblioteca de caballos, búsqueda por nombre, país de registro y sexo, con páginas de 50 registros.
+- Catálogo de caballos con búsqueda por nombre, país de registro, sexo, actuaciones, victorias, podios y pedigree completo a tres generaciones. Cada página muestra hasta 50 registros, con acceso directo a la campaña y al pedigree.
 - Fichas con progenitores, actuaciones registradas, victorias, segundos y terceros puestos. La campaña permite filtrar por año, hipódromo, distancia, superficie y llegada.
 - Pedigree de tres generaciones con acceso a cada ancestro y regreso a la ficha anterior. En móvil se puede elegir entre padres, abuelos y bisabuelos.
-- Análisis de parentesco de un padrillo y una yegua: F esperado de la cría (Wright), cobertura y ancestros compartidos. Usa el árbol disponible completo; cobertura y ancestros compartidos resumen tres generaciones.
+- Evaluación de un cruce o comparación de dos padrillos con la misma yegua o de dos yeguas con el mismo padrillo. El coeficiente de Wright usa todo el pedigree disponible. La cobertura y los ancestros compartidos resumen tres generaciones. El índice orientativo por distancia y superficie detalla las actuaciones de cada rama y sus fuentes.
 - Resultados persistidos, filtros por país, pista y fecha, enlace a la fuente. Cada carrera distingue clasificación completa de posiciones parciales; cada tiempo indica si es individual o del ganador.
 - Directorio de fuentes para Uruguay, Estados Unidos, Francia, Gran Bretaña, Japón, Hong Kong, Brasil, Argentina y Chile.
 - Búsqueda e importación de pedigrees del Stud Book Uruguayo; resultados de Maroñas por pista, fecha y número de carrera. Consultas anónimas a los servicios públicos que usan ambos sitios.

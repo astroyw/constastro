@@ -290,6 +290,20 @@ def compatibility(body:Cross):
     except ValueError as e: raise HTTPException(422,str(e)) from e
 
 
+@app.get("/api/results/by-horse")
+def results_by_horse(horse_id: list[str] = Query(min_length=1, max_length=45)):
+    """Up to three parents and their 14 ancestors each, across all circuits."""
+    placeholders = ','.join('?' for _ in horse_id)
+    with db.connection() as con:
+        rows = con.execute(f"""
+            SELECT horse_id, race_id, country, track, date, race_name, distance,
+                   surface, position, field_size, source_url
+            FROM results WHERE is_demo=0 AND horse_id IN ({placeholders})
+            ORDER BY date DESC, track, race_name, position, id
+        """, horse_id)
+        return [dict(row) for row in rows]
+
+
 @app.get("/api/results")
 def results(country:str="URU",track:str="",on_date:str=""):
     if country not in COUNTRY_CODES: raise HTTPException(422,"País no admitido.")
@@ -353,6 +367,13 @@ def stats(demo:bool=False):
     rows=db.horse_rows(demo)
     with db.connection() as con:
         n=con.execute("SELECT COUNT(*) FROM results WHERE is_demo=0").fetchone()[0]
+        campaign_index = [dict(row) for row in con.execute("""
+            SELECT horse_id, COUNT(*) AS starts, MAX(date) AS latest,
+                   COUNT(*) FILTER (WHERE position = 1) AS wins,
+                   COUNT(*) FILTER (WHERE position BETWEEN 1 AND 3) AS podiums
+            FROM results WHERE is_demo=? AND horse_id IS NOT NULL
+            GROUP BY horse_id
+        """, (int(demo),))]
         recent_starts = [dict(row) for row in con.execute("""
             SELECT horse_id, horse_name, race_name, track, date, position, finish_status
             FROM results WHERE is_demo=?
@@ -380,7 +401,7 @@ def stats(demo:bool=False):
     import json
     sync_path = Path(__file__).resolve().parents[1] / 'samples' / 'results_sync.json'
     sync = json.loads(sync_path.read_text()) if sync_path.exists() else {}
-    return {"recent_starts":recent_starts,"results_sync":sync,"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
+    return {"campaign_index":campaign_index,"recent_starts":recent_starts,"results_sync":sync,"historical_review":historical_review,"campaign_summary":campaign_summary,"horses":len(rows),"featured":sum(bool(h['featured']) for h in rows),"ranked_horses":ranked,"complete_pedigrees":complete,"results":n,"countries":len(COUNTRIES),"demo":demo}
 
 
 @app.post("/api/import")

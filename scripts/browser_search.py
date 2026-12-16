@@ -2,6 +2,80 @@
 import asyncio,os,json,subprocess
 from playwright.async_api import async_playwright
 
+async def check_catalog(page):
+    await page.goto(os.environ.get('STATIC_SITE_URL','http://127.0.0.1:8083')+'/#inicio')
+    shortcut = page.locator('a.stat[data-catalog="campaign"]')
+    total = await shortcut.locator('.number').inner_text()
+    await shortcut.click()
+    assert await page.locator('#horse-campaign').input_value() == 'starts'
+    assert await page.locator('#horse-order').input_value() == 'latest'
+    assert await page.locator('#catalog-count').inner_text() == total + ' caballos'
+    await page.locator('#horse-country').select_option('ARG')
+    await page.locator('#horse-sex').select_option('H')
+    await page.locator('#horse-campaign').select_option('podiums')
+    await page.locator('#horse-complete').check()
+    await page.locator('#horse-order').select_option('wins')
+    rows = page.locator('.catalog-list tbody tr')
+    assert await rows.count() > 0
+    assert all('ARG · Hembra' in text and 'podio' in text and '14 / 14' in text
+               for text in await rows.all_inner_texts())
+    await rows.first.locator('.catalog-link').click()
+    await page.locator('#horse-dialog[open]').wait_for()
+    assert await page.locator('[data-campaign]').evaluate('e=>e===document.activeElement')
+    await page.keyboard.press('Escape')
+    await rows.first.locator('.catalog-pedigree button').click()
+    await page.locator('#horse-dialog[open]').wait_for()
+    assert await page.locator('[data-pedigree]').evaluate('e=>e===document.activeElement')
+    await page.keyboard.press('Escape')
+    await page.locator('#catalog-reset').click()
+    assert not await page.locator('#horse-complete').is_checked()
+    assert not await page.locator('#horse-campaign').input_value()
+    assert await rows.count() == 50
+    assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+
+
+async def check_comparisons(page):
+    async def scores(column):
+        coefficient = await page.locator('.coefficient').nth(column).inner_text()
+        profiles = await page.locator('.comparison-list article').evaluate_all("""(rows,column) =>
+            rows.map(row => {
+              const cell=row.querySelectorAll('.profile-score')[column];
+              return [row.dataset.distance,cell.dataset.starts,cell.querySelector('strong').textContent,
+                cell.querySelector('.profile-support').textContent];
+            })""",column)
+        assert len(profiles) == 5
+        return coefficient, profiles
+
+    submit = page.locator('#cross-form [type=submit]')
+    modes = page.locator('[name=compare]')
+    first = await scores(0)
+    for role, other in [('sire','ar-studbook:397843'), ('dam','ar-studbook:201765')]:
+        primary = page.locator('#'+role)
+        original = await primary.input_value()
+        await primary.select_option(other)
+        await submit.click()
+        await page.locator('.affinity-grid').wait_for()
+        second = await scores(0)
+        await primary.select_option(original)
+        await page.locator(f'[name=compare][value={role}]').check()
+        await page.locator('#alternative').select_option(original)
+        await submit.click()
+        assert 'distint' in await page.locator('#cross-error').inner_text()
+        await page.locator('#alternative').select_option(other)
+        await submit.click()
+        await page.locator('.paired-list').wait_for()
+        assert await scores(0) == first
+        assert await scores(1) == second
+        assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        for key in ['startsB','indexB']:
+            await page.locator('[data-cross-order]').select_option(key)
+            values = await page.locator('.paired-list article').evaluate_all(
+                '(rows,key)=>rows.map(row=>Number(row.dataset[key]))',key)
+            assert values == sorted(values,reverse=True)
+        await modes.first.check()
+        assert await page.locator('#alternative, .result-analysis').count() == 0
+
+
 async def main():
  async with async_playwright() as p:
   browser=await p.chromium.launch(headless=True,executable_path='/usr/bin/chromium')
@@ -61,7 +135,9 @@ async def main():
   await page.locator('.affinity-grid').wait_for()
   assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   await page.screenshot(path='exports/compatibilidad-indices.png',full_page=True)
+  await check_comparisons(page)
+  await check_catalog(page)
   assert not errors,errors
-  await browser.close();print('PASS: searches and invalidation, five numeric indices, real campaigns and citations, desktop/mobile layout.')
+  await browser.close();print('PASS: catalog filters, pedigree and campaign links, single and paired crosses, sources and mobile layout.')
 
 if __name__=='__main__':asyncio.run(main())
