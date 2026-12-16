@@ -133,7 +133,7 @@ def export_workbook(horses,results,imports,demo=False,*,sheet_row_limit=1_048_57
     sheet("Diccionario",["Campo","Definición"],[
         ['id','Identificador estable por registro, no derivado exclusivamente del nombre.'],
         ['sire_id / dam_id','Referencias al ID del padre y de la madre.'],
-        ['country','País de registro: URU USA FRA GBR JPN HKG BRA ARG CHI.'],
+        ['country','País de registro: URU USA FRA GBR JPN HKG BRA ARG CHI AUS UAE KSA QAT.'],
         ['birth_country','País de nacimiento verificado. No se deduce del país de registro. Una celda vacía indica que falta confirmar.'],
         ['sex','M: macho; H: hembra; C: castrado; U: no registrado.'],
         ['source_url','Página de procedencia. Vacía para los ejemplos ficticios.'],

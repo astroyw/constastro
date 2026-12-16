@@ -45,9 +45,9 @@ with sync_playwright() as p:
 
     page.locator('nav a[href="#resultados"]').click()
     page.wait_for_function("document.querySelector('#results-content .empty-state, #results-content .result-panel') !== null")
-    assert page.locator('.country-chip').count()==9
-    page.locator('[data-country="JPN"]').click()
-    page.locator('.results-heading h2').filter(has_text='Japón').wait_for()
+    assert page.locator('.country-chip').count()==13
+    page.locator('[data-country="CHI"]').click()
+    page.locator('.results-heading h2').filter(has_text='Chile').wait_for()
     page.locator('#results-content .empty-state').wait_for()
 
     page.locator('nav a[href="#fuentes"]').click()

@@ -20,7 +20,8 @@ export function createSnapshotAPI(data) {
       return data.horses[mode].filter(h=>(!country||h.country===country)&&(!q||h.name.toLocaleLowerCase().includes(q))&&(url.searchParams.get('featured')!=='true'||h.featured));
     }
     if(p.startsWith('/api/horses/')) {
-      const id=decodeURIComponent(p.slice('/api/horses/'.length)),horse=maps[mode].get(id);
+      const requested=decodeURIComponent(p.slice('/api/horses/'.length));
+      const id=demo ? requested : data.aliases?.[requested] || requested, horse=maps[mode].get(id);
       if(!horse)throw new Error('No se encontró el caballo en esta base.');
       return {horse,reviewed_enrichments:demo?[]:(data.manual_reviews||[]).filter(r=>r.id===id),original_target:demo?null:(data.original_targets||[]).includes(id),verification:demo?null:data.verification?.[id],pedigree:pedigree(id,maps[mode]),campaign:demo?[]:data.results.filter(r=>r.horse_id===id),campaign_reviews:demo?[]:(data.campaign_reviews||[]).filter(r=>r.horse_id===id)};
     }

@@ -10,6 +10,10 @@ COUNTRIES = [
     {"code": "BRA", "name": "Brasil", "flag": "🇧🇷", "tracks": ["Gávea", "Cidade Jardim", "Cristal"]},
     {"code": "ARG", "name": "Argentina", "flag": "🇦🇷", "tracks": ["Palermo", "San Isidro", "La Plata"]},
     {"code": "CHI", "name": "Chile", "flag": "🇨🇱", "tracks": ["Club Hípico de Santiago", "Hipódromo Chile", "Valparaíso Sporting"]},
+    {"code": "AUS", "name": "Australia", "flag": "🇦🇺", "tracks": ["Flemington", "Moonee Valley", "Randwick"]},
+    {"code": "UAE", "name": "Emiratos Árabes Unidos", "flag": "🇦🇪", "tracks": ["Meydan"]},
+    {"code": "KSA", "name": "Arabia Saudita", "flag": "🇸🇦", "tracks": ["King Abdulaziz"]},
+    {"code": "QAT", "name": "Catar", "flag": "🇶🇦", "tracks": ["Al Rayyan"]},
 ]
 
 SOURCES = [

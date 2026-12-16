@@ -78,6 +78,8 @@ export function horseProfile(data, previous, {esc, safeURL, dateFormat, icon}) {
     <section data-history class="history-section">Consultando ascendencia histórica…</section>
     ${notes}${verificationPanel(data.verification,esc,safeURL)}
     ${data.original_target===true ? '<p class="subtle-note">Registro del conjunto original de pedigrees en revisión hasta 1935.</p>' : ''}
+    ${h.other_records?.length ? `<details class="history-section"><summary>Otros registros del mismo caballo</summary>
+      ${h.other_records.map(o=>`<p><a class="text-link" href="${safeURL(o.source_url)}" target="_blank" rel="noopener noreferrer">${esc(o.id)} ${icon('external')}</a></p>`).join('')}</details>` : ''}
     <div class="dialog-note"><span>ID: ${esc(h.id)}<br>${h.notes ? esc(h.notes)+'<br>' : ''}Incorporado: ${esc(dateFormat(h.fetched_at))}</span>
     <span>${h.source_url ? `<a href="${safeURL(h.source_url)}" target="_blank" rel="noopener noreferrer">Consultar registro de origen ${icon('external')}</a>` : 'Sin fuente oficial registrada'}</span></div></div>`;
 }

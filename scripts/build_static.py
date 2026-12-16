@@ -37,9 +37,10 @@ def build():
             subprocess.run([sys.executable,str(ROOT/'scripts'/'seed.py')],check=True,cwd=ROOT)
             with db.connection() as con:
                 results=[db.result_record(r) for r in con.execute('SELECT * FROM results WHERE is_demo=0 ORDER BY date DESC,track,race_name,position')]
-            horses={'real':db.horse_rows(False),'demo':db.horse_rows(True)}
+            real,aliases=main.public_catalog()
+            horses={'real':real,'demo':db.horse_rows(True)}
             for rows in horses.values():validate_graph(rows)
-            payload={'manual_reviews':main.manual_reviews(),'reference_checks':main.reference_checks(),'original_targets':sorted(original_targets()),'verification':compare_all(horses['real'],load_evidence()),'horses':horses,'countries':main.COUNTRIES,'sources':main.sources(),
+            payload={'aliases':aliases,'manual_reviews':main.manual_reviews(),'reference_checks':main.reference_checks(),'original_targets':sorted(original_targets()),'verification':compare_all(db.horse_rows(False),load_evidence()),'horses':horses,'countries':main.COUNTRIES,'sources':main.sources(),
                      'stats':{'real':main.stats(False),'demo':main.stats(True)},
                      'results':results,'campaign_reviews':db.campaign_reviews(),'ranking_sets':list_rankings(),'rankings':export_rankings()}
             (out/'data'/'site.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')))

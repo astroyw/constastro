@@ -1,0 +1,302 @@
+{
+  "equibase:T:624999": {
+    "target": "uy-studbook:12829",
+    "year": 1975,
+    "name": "AFFIRMED"
+  },
+  "equibase:T:637430": {
+    "target": "uy-studbook:9235",
+    "year": 1975,
+    "name": "ALYDAR"
+  },
+  "equibase:T:4003359": {
+    "target": "ar-studbook:396550",
+    "year": 1995,
+    "name": "ARCH"
+  },
+  "equibase:T:6801271": {
+    "target": "ar-studbook:394157",
+    "year": 2003,
+    "name": "BERNARDINI"
+  },
+  "equibase:T:4304973": {
+    "target": "ar-studbook:239880",
+    "year": 1997,
+    "name": "BERNSTEIN"
+  },
+  "equibase:T:5902892": {
+    "target": "ar-studbook:224586",
+    "year": 1999,
+    "name": "CANDY RIDE"
+  },
+  "equibase:T:901764": {
+    "target": "uy-studbook:9769",
+    "year": 1982,
+    "name": "CANDY STRIPES"
+  },
+  "equibase:T:1117816": {
+    "target": "uy-studbook:68002",
+    "year": 1987,
+    "name": "CEE'S TIZZY"
+  },
+  "equibase:T:1068518": {
+    "target": "ar-studbook:380673",
+    "year": 1986,
+    "name": "DANEHILL"
+  },
+  "equibase:T:2509174": {
+    "target": "ar-studbook:393065",
+    "year": 1996,
+    "name": "DANSILI"
+  },
+  "equibase:T:779025": {
+    "target": "ar-studbook:371311",
+    "year": 1979,
+    "name": "DEPUTY MINISTER"
+  },
+  "equibase:T:835369": {
+    "target": "ar-studbook:54381",
+    "year": 1981,
+    "name": "DEVIL'S BAG"
+  },
+  "equibase:T:1396750": {
+    "target": "ar-studbook:387225",
+    "year": 1993,
+    "name": "DISTORTED HUMOR"
+  },
+  "equibase:T:6596464": {
+    "target": "ar-studbook:393926",
+    "year": 2002,
+    "name": "DUBAWI"
+  },
+  "equibase:T:1049059": {
+    "target": "ar-studbook:396457",
+    "year": 1985,
+    "name": "DYNAFORMER"
+  },
+  "equibase:T:2441280": {
+    "target": "ar-studbook:377180",
+    "year": 1989,
+    "name": "EL PRADO"
+  },
+  "equibase:T:1396994": {
+    "target": "ar-studbook:386240",
+    "year": 1993,
+    "name": "ELUSIVE QUALITY"
+  },
+  "equibase:T:5378341": {
+    "target": "ar-studbook:391293",
+    "year": 2000,
+    "name": "EMPIRE MAKER"
+  },
+  "equibase:T:883160": {
+    "target": "ar-studbook:377921",
+    "year": 1982,
+    "name": "FAIRY KING"
+  },
+  "equibase:T:702640": {
+    "target": "ar-studbook:54479",
+    "year": 1977,
+    "name": "FAPPIANO"
+  },
+  "equibase:T:1178367": {
+    "target": "ar-studbook:377555",
+    "year": 1988,
+    "name": "FLY SO FREE"
+  },
+  "equibase:T:1051187": {
+    "target": "ar-studbook:369940",
+    "year": 1985,
+    "name": "FORTY NINER"
+  },
+  "equibase:T:8333732": {
+    "target": "ar-studbook:366122",
+    "year": 2008,
+    "name": "FRANKEL"
+  },
+  "equibase:T:4559460": {
+    "target": "ar-studbook:387231",
+    "year": 1998,
+    "name": "GALILEO"
+  },
+  "equibase:T:5342927": {
+    "target": "ar-studbook:375261",
+    "year": 2000,
+    "name": "GHOSTZAPPER"
+  },
+  "equibase:T:4297000": {
+    "target": "ar-studbook:287922",
+    "year": 1997,
+    "name": "GIANT'S CAUSEWAY"
+  },
+  "equibase:T:980222": {
+    "target": "ar-studbook:370339",
+    "year": 1984,
+    "name": "GULCH"
+  },
+  "equibase:T:203236": {
+    "target": "ar-studbook:39748",
+    "year": 1969,
+    "name": "HALO"
+  },
+  "equibase:T:1226849": {
+    "target": "ar-studbook:392016",
+    "year": 1989,
+    "name": "HARLAN"
+  },
+  "equibase:T:3070780": {
+    "target": "uy-studbook:65925",
+    "year": 1990,
+    "name": "HERNANDO"
+  },
+  "equibase:T:980230": {
+    "target": "ar-studbook:368310",
+    "year": 1984,
+    "name": "JADE HUNTER"
+  },
+  "equibase:T:3032401": {
+    "target": "uy-studbook:73031",
+    "year": 1987,
+    "name": "LINAMIX"
+  },
+  "equibase:T:8081070": {
+    "target": "ar-studbook:390823",
+    "year": 2007,
+    "name": "LOOKIN AT LUCKY"
+  },
+  "equibase:T:1110412": {
+    "target": "ar-studbook:387066",
+    "year": 1987,
+    "name": "MACHIAVELLIAN"
+  },
+  "equibase:T:4480431": {
+    "target": "ar-studbook:396684",
+    "year": 1998,
+    "name": "MACHO UNO"
+  },
+  "equibase:T:7849108": {
+    "target": "ar-studbook:393714",
+    "year": 2006,
+    "name": "MASTERCRAFTSMAN"
+  },
+  "equibase:T:4966077": {
+    "target": "uy-studbook:67594",
+    "year": 1999,
+    "name": "MINESHAFT"
+  },
+  "equibase:T:1601031": {
+    "target": "uy-studbook:73600",
+    "year": 1990,
+    "name": "MONSUN"
+  },
+  "equibase:T:1062297": {
+    "target": "ar-studbook:383881",
+    "year": 1986,
+    "name": "NASHWAN"
+  },
+  "equibase:T:348586": {
+    "target": "uy-studbook:4176",
+    "year": 1967,
+    "name": "NIJINSKY II"
+  },
+  "equibase:T:731082": {
+    "target": "uy-studbook:15481",
+    "year": 1978,
+    "name": "PLEASANT COLONY"
+  },
+  "equibase:T:1137309": {
+    "target": "ar-studbook:384533",
+    "year": 1987,
+    "name": "PLEASANT TAP"
+  },
+  "equibase:T:5331310": {
+    "target": "uy-studbook:81677",
+    "year": 2000,
+    "name": "POSSE"
+  },
+  "equibase:T:1055837": {
+    "target": "ar-studbook:396404",
+    "year": 1985,
+    "name": "RAHY"
+  },
+  "equibase:T:1116341": {
+    "target": "ar-studbook:396354",
+    "year": 1987,
+    "name": "RED RANSOM"
+  },
+  "equibase:T:841734": {
+    "target": "ar-studbook:371557",
+    "year": 1981,
+    "name": "SADLER'S WELLS"
+  },
+  "equibase:T:1251574": {
+    "target": "ar-studbook:383861",
+    "year": 1989,
+    "name": "SAINT BALLADO"
+  },
+  "equibase:T:600207": {
+    "target": "ar-studbook:53240",
+    "year": 1974,
+    "name": "SEATTLE SLEW"
+  },
+  "equibase:T:1043178": {
+    "target": "ar-studbook:375200",
+    "year": 1985,
+    "name": "SEEKING THE GOLD"
+  },
+  "equibase:T:1189628": {
+    "target": "ar-studbook:62625",
+    "year": 1988,
+    "name": "SELKIRK"
+  },
+  "equibase:T:723792": {
+    "target": "ar-studbook:396375",
+    "year": 1978,
+    "name": "SILVER BUCK"
+  },
+  "equibase:T:895467": {
+    "target": "uy-studbook:56045",
+    "year": 1982,
+    "name": "SKIP TRIAL"
+  },
+  "equibase:T:1365869": {
+    "target": "ar-studbook:377910",
+    "year": 1992,
+    "name": "SMART STRIKE"
+  },
+  "equibase:T:4434181": {
+    "target": "ar-studbook:388770",
+    "year": 1998,
+    "name": "SPEIGHTSTOWN"
+  },
+  "equibase:T:935962": {
+    "target": "ar-studbook:396422",
+    "year": 1983,
+    "name": "STORM CAT"
+  },
+  "equibase:T:1439212": {
+    "target": "ar-studbook:385895",
+    "year": 1994,
+    "name": "TALE OF THE CAT"
+  },
+  "equibase:T:6106474": {
+    "target": "ar-studbook:396622",
+    "year": 2001,
+    "name": "TAPIT"
+  },
+  "equibase:T:1369240": {
+    "target": "ar-studbook:377469",
+    "year": 1992,
+    "name": "THUNDER GULCH"
+  },
+  "equibase:T:1392779": {
+    "target": "uy-studbook:56058",
+    "year": 1993,
+    "name": "UNBRIDLED'S SONG"
+  },
+  "equibase:T:8292193": {
+    "target": "ar-studbook:366102",
+    "year": 2008,
+    "name": "UNCLE MO"
+  }
+}

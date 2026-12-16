@@ -270,15 +270,27 @@ def ranking(ranking_id:str):
     return data
 
 
+def public_catalog(demo=False):
+    from .identities import catalog
+    rows = db.horse_rows(demo)
+    if demo:
+        return rows, {}
+    with db.connection() as con:
+        runners = {r[0] for r in con.execute("SELECT DISTINCT horse_id FROM results WHERE is_demo=0")}
+    return catalog(rows, runners)
+
+
 @app.get("/api/horses")
 def horses(demo:bool=False,country:str="",q:str=Query(default="",max_length=200),featured:bool=False):
-    rows=db.horse_rows(demo)
+    rows,aliases=public_catalog(demo)
     return [h for h in rows if (not country or h['country']==country) and (not q or q.casefold() in h['name'].casefold()) and (not featured or h['featured'])]
 
 
 @app.get("/api/horses/{horse_id}")
 def horse(horse_id:str,demo:bool=False):
-    nodes={h['id']:h for h in db.horse_rows(demo)}
+    rows,aliases=public_catalog(demo)
+    horse_id=aliases.get(horse_id,horse_id)
+    nodes={h['id']:h for h in rows}
     if horse_id not in nodes: raise HTTPException(404,"No se encontró el caballo en esta base.")
     with db.connection() as con:
         campaign=[db.result_record(r) for r in con.execute('SELECT * FROM results WHERE horse_id=? AND is_demo=? ORDER BY date DESC,position',(horse_id,int(demo)))]
@@ -287,7 +299,9 @@ def horse(horse_id:str,demo:bool=False):
 
 @app.post("/api/compatibility")
 def compatibility(body:Cross):
-    try: return analyze(body.sire_id,body.dam_id,db.horse_rows(body.demo))
+    try:
+        rows,aliases=public_catalog(body.demo)
+        return analyze(aliases.get(body.sire_id,body.sire_id),aliases.get(body.dam_id,body.dam_id),rows)
     except ValueError as e: raise HTTPException(422,str(e)) from e
 
 
@@ -365,7 +379,7 @@ def uruguay_results(body:UruguayRaceImport):
 
 @app.get("/api/stats")
 def stats(demo:bool=False):
-    rows=db.horse_rows(demo)
+    rows,aliases=public_catalog(demo)
     with db.connection() as con:
         n=con.execute("SELECT COUNT(*) FROM results WHERE is_demo=0").fetchone()[0]
         campaign_index = [dict(row) for row in con.execute("""
@@ -389,6 +403,8 @@ def stats(demo:bool=False):
     for h in rows:
         if known(h,3): complete+=1
     targets=original_targets()
+    if not demo:
+        nodes={h["id"]:h for h in db.horse_rows(False)}
     historical_review=None
     if not demo and targets and targets.issubset(nodes):
         finished=sum(audit(i,nodes)['complete'] for i in targets)
@@ -445,7 +461,12 @@ def excel(demo:bool=False):
         rs=[] if demo else [db.result_record(r) for r in con.execute("SELECT * FROM results WHERE is_demo=0")]
         logs=[dict(r) for r in con.execute("SELECT * FROM imports ORDER BY id DESC")]
     from .rankings import export_rankings
-    content=export_workbook(db.horse_rows(demo),rs,logs,demo,rankings=None if demo else export_rankings(),campaign_reviews=[] if demo else db.campaign_reviews())
+    rows,aliases=public_catalog(demo)
+    rankings=None if demo else export_rankings()
+    for group in rankings or []:
+        for entry in group['entries']:
+            entry['horse_id']=aliases.get(entry['horse_id'],entry['horse_id'])
+    content=export_workbook(rows,rs,logs,demo,rankings=rankings,campaign_reviews=[] if demo else db.campaign_reviews())
     name="Linaje_DEMOSTRACION.xlsx" if demo else "Linaje_pedigrees.xlsx"
     return Response(content,media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",headers={"Content-Disposition":f'attachment; filename="{name}"'})
 
