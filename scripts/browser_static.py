@@ -66,6 +66,16 @@ async def main():
         await page.locator('#result-date').fill('2026-10-18')
         expected_count=sum(r['country']=='URU' and r['date']=='2026-10-18' for r in data['results'])
         await page.wait_for_function("n=>document.querySelectorAll('.result-panel tbody tr').length===n",arg=expected_count)
+        handicap=page.locator('.result-panel').filter(has_text='ROGELIO RODRIGUEZ')
+        assert 'Clasificación completa' in await handicap.inner_text()
+        assert await handicap.locator('[data-real-horse]').count()==6
+        assert 'RaceResult?RaceTrackId=1' in await handicap.locator('.result-race-header a').get_attribute('href')
+        await handicap.get_by_role('button',name='SETTE BRAVO',exact=True).click()
+        await page.locator('#horse-dialog[open] [data-campaign]').wait_for()
+        assert await page.locator('.pedigree-node.unknown').count()==0
+        starts=sum(r['horse_id']=='uy-studbook:97560' for r in data['results'])
+        assert int(await page.locator('.profile-figures dd').first.inner_text())==starts
+        await page.keyboard.press('Escape')
         await page.locator('#result-date').fill('1900-01-01')
         await page.locator('#results-content .empty-state').wait_for()
         await page.goto(BASE+'/#datos')

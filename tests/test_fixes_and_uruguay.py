@@ -11,7 +11,7 @@ from app import db
 from app.excel import export_workbook
 from app.genetics import validate_graph
 from app.scraper import ScrapeError,parse_results,source_by_id,fetch_public_json
-from app.uruguay import parse_pedigree,parse_race,format_time
+from app.uruguay import parse_pedigree,parse_race,format_time,merge_result
 import test_workflow as workflow
 from test_workflow import horse
 
@@ -60,6 +60,22 @@ class UruguayParserTests(unittest.TestCase):
         data['race']['StatusId']=1
         with self.assertRaisesRegex(ScrapeError,'definitivos'):
             parse_race(data['race'],data['participants'],1,'2026-10-18',1)
+
+    def test_maronas_campaign_and_complete_race_keep_each_others_facts(self):
+        data=fixture('maronas-race.json')
+        race=parse_race(data['race'],data['participants'],1,'2026-10-18',1)[1]
+        race['details']={}
+        card={**race,'horse_id':'uy-studbook:100431','horse_name':'PROGRESO (BRZ)',
+              'scope':'partial','details':{'race_number':'1'}}
+        for old, new in ((race, card), (card, race)):
+            row=merge_result(old, new)
+            self.assertEqual(row['scope'],'full')
+            self.assertEqual(row['horse_id'],card['horse_id'])
+            self.assertEqual(row['details'],card['details'])
+        for mismatch in ({'position':4}, {'horse_name':'Otro'}, {'id':'uy-result:47352:1'},
+                         {'race_id':'uy-maronas:888'}, {'date':'2026-10-19'}, {'field_size':7}):
+            with self.subTest(mismatch=mismatch):
+                self.assertIsNone(merge_result(card,{**race,**mismatch})['horse_id'])
 
     def test_missing_date_becomes_useful_validation_error(self):
         html=Path('tests/fixtures/results.html').read_text()

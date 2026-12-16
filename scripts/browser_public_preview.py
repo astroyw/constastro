@@ -46,6 +46,14 @@ async def main():
         await frame.locator('#dam').select_option('ar-studbook:422102')
         await frame.get_by_role('button',name='Evaluar cruce').click()
         await frame.locator('.affinity-grid').wait_for();assert await frame.locator('.affinity-grid article').count()==5
+        first=await frame.locator('.coefficient').inner_text()
+        await frame.locator('[name=compare][value=sire]').check()
+        await frame.locator('#alternative').select_option('uy-studbook:97560')
+        await frame.get_by_role('button',name='Comparar cruces').click()
+        await frame.locator('.paired-list').wait_for()
+        assert await frame.locator('.coefficient').first.inner_text()==first
+        assert await frame.locator('.paired-list .profile-score').count()==10
+        assert 'SETTE BRAVO' in await frame.locator('.pair-summaries').inner_text()
         await frame.locator('a[data-route="datos"]').click()
         async with page.expect_download(timeout=60000) as pending:
             await frame.get_by_role('link',name='Descargar Excel completo',exact=True).click()

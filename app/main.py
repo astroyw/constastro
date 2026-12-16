@@ -227,6 +227,7 @@ def save_batch(horses,results):
             previous_row=con.execute('SELECT * FROM results WHERE id=? AND is_demo=0',(model.id,)).fetchone()
             previous=db.result_record(previous_row) if previous_row else {}
             parsed={**previous,**model.model_dump(mode='json',exclude_unset=bool(previous))}
+            parsed=uruguay.merge_result(previous,parsed)
             if parsed['horse_id'] and parsed['horse_id'] not in existing:
                 raise ValueError("El resultado referencia un caballo que no está en la base real.")
             if parsed['id'] in demo_ids:

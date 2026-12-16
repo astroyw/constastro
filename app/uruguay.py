@@ -5,6 +5,7 @@ from urllib.parse import urlencode
 from .db import now
 from .scraper import ScrapeError, fetch_public_json, source_by_id
 from .rankings import suffix_country
+from .verification import normalized_name
 
 STUDBOOK_API='https://backend.studbook.com.uy/api/v1/public/'
 MARONAS_API='https://mobile-rest-services-v3.azurewebsites.net/XTurfRestService.svc/'
@@ -140,6 +141,28 @@ def parse_race(race,participants,track_id,racing_date,race_number):
     if size and len(records)==size:
         for record in records:record['scope']='full'
     return sorted(records,key=lambda r:r['position'])
+
+
+def merge_result(previous, current):
+    """Keep the official classification and the linked card when either is refreshed."""
+    if not previous or not current['id'].startswith('uy-result:'):
+        return current
+    if not current.get('race_id', '').startswith('uy-maronas:'):
+        return current
+    if any(previous.get(k) != current.get(k) for k in ('id','race_id','date','position','field_size')):
+        return current
+    if normalized_name(previous['horse_name']) != normalized_name(current['horse_name']):
+        return current
+    if previous['horse_id'] and current['horse_id'] not in (None, previous['horse_id']):
+        return current
+    merged = dict(current)
+    if previous['scope'] == 'full':
+        merged['scope'] = 'full'
+    if previous['horse_id'] and not current['horse_id']:
+        merged['horse_id'] = previous['horse_id']
+        merged['horse_name'] = previous['horse_name']
+        merged['details'] = {**previous['details'], **current['details']}
+    return merged
 
 
 def import_race(track_id,racing_date,race_number):

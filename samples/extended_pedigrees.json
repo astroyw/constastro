@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T22:08:59+00:00",
+    "generated_at": "2026-12-16T22:34:52+00:00",
     "target_birth_year": 1935,
     "original_targets": 2452,
-    "records_after_expansion": 11855,
-    "added_records": 9403,
+    "records_after_expansion": 11895,
+    "added_records": 9443,
     "trees_complete": 270,
     "trees_pending": 2182,
     "verification_status": {
@@ -2262,6 +2262,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:95276",
+      "name": "EL TUBER STORM",
+      "country": "URU",
+      "birth_year": 2020,
+      "sex": "M",
+      "coat": "ZAINO",
+      "sire_id": "uy-studbook:69636",
+      "dam_id": "uy-studbook:75813",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 1,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "URU"
+    },
+    {
       "id": "ar-studbook:429310",
       "name": "ELECTRIC MUD",
       "country": "ARG",
@@ -2528,6 +2545,23 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/64946",
       "source_id": "uy-studbook",
       "fetched_at": "2026-10-20T21:25:45+00:00",
+      "is_demo": 0,
+      "featured": 1,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "URU"
+    },
+    {
+      "id": "uy-studbook:99165",
+      "name": "ESTORBO",
+      "country": "URU",
+      "birth_year": 2022,
+      "sex": "M",
+      "coat": "ALAZAN",
+      "sire_id": "uy-studbook:96465",
+      "dam_id": "uy-studbook:81292",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
       "is_demo": 0,
       "featured": 1,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
@@ -5849,6 +5883,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:100431",
+      "name": "PROGRESO (BRZ)",
+      "country": "URU",
+      "birth_year": 2020,
+      "sex": "M",
+      "coat": "ALAZAN",
+      "sire_id": "uy-studbook:76360",
+      "dam_id": "uy-studbook:100430",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 1,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "BRA"
+    },
+    {
       "id": "equibase:T:4963519",
       "name": "Perfect Drift",
       "country": "USA",
@@ -6442,6 +6493,23 @@
       "featured": 1,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos. Premios oficiales argentinos publicados en la ficha: ARS 53253700; equivalente en USD publicado por la fuente: 52346. No son ganancias mundiales.",
       "birth_country": "ARG"
+    },
+    {
+      "id": "uy-studbook:97560",
+      "name": "SETTE BRAVO",
+      "country": "URU",
+      "birth_year": 2021,
+      "sex": "M",
+      "coat": "ZAINO",
+      "sire_id": "uy-studbook:86542",
+      "dam_id": "uy-studbook:77155",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 1,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "URU"
     },
     {
       "id": "uy-studbook:96530",
@@ -7509,6 +7577,23 @@
       "source_url": "https://www.studbook.com.uy/online-volume/horse/87285",
       "source_id": "uy-studbook",
       "fetched_at": "2026-10-20T21:32:04+00:00",
+      "is_demo": 0,
+      "featured": 1,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "URU"
+    },
+    {
+      "id": "uy-studbook:100087",
+      "name": "TRUE LOVER",
+      "country": "URU",
+      "birth_year": 2022,
+      "sex": "M",
+      "coat": "ZAINO",
+      "sire_id": "uy-studbook:87016",
+      "dam_id": "uy-studbook:51685",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
       "is_demo": 0,
       "featured": 1,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
@@ -9468,6 +9553,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "USA"
+    },
+    {
+      "id": "uy-studbook:97",
+      "name": "ADMIRAL'S LAUNCH (GB)",
+      "country": "URU",
+      "birth_year": 1975,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "GBR"
     },
     {
       "id": "ar-studbook:48856",
@@ -13276,6 +13378,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "BRA"
+    },
+    {
+      "id": "uy-studbook:51685",
+      "name": "AMOR AOS PEDAÇOS (ARG)",
+      "country": "URU",
+      "birth_year": 2003,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:31875",
+      "dam_id": "uy-studbook:51686",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
     },
     {
       "id": "ar-studbook:372972",
@@ -18803,6 +18922,23 @@
       "birth_country": null
     },
     {
+      "id": "uy-studbook:80562",
+      "name": "AZATIN (ARG)",
+      "country": "URU",
+      "birth_year": 1991,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
+    },
+    {
       "id": "ar-studbook:51263",
       "name": "AZIYADE",
       "country": "ARG",
@@ -22456,6 +22592,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:88143",
+      "name": "BAYTOWN (ARG)",
+      "country": "URU",
+      "birth_year": 1993,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": "uy-studbook:6633",
+      "dam_id": "uy-studbook:33399",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
     },
     {
       "id": "uy-studbook:13136",
@@ -29445,6 +29598,23 @@
       "birth_country": "USA"
     },
     {
+      "id": "uy-studbook:51607",
+      "name": "BOLD RUCKUS (USA)",
+      "country": "URU",
+      "birth_year": 1976,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
       "id": "ar-studbook:43929",
       "name": "BOLD RULER (USA)",
       "country": "ARG",
@@ -31602,6 +31772,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": "ARG"
+    },
+    {
+      "id": "uy-studbook:80561",
+      "name": "BREATHLESS STORM (USA)",
+      "country": "URU",
+      "birth_year": 2008,
+      "sex": "M",
+      "coat": "A.",
+      "sire_id": "uy-studbook:29333",
+      "dam_id": "uy-studbook:80560",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:391175",
@@ -37010,6 +37197,23 @@
       "birth_country": "USA"
     },
     {
+      "id": "uy-studbook:2916",
+      "name": "CARISMATICA",
+      "country": "URU",
+      "birth_year": 1990,
+      "sex": "H",
+      "coat": "T.",
+      "sire_id": "ar-studbook:396375",
+      "dam_id": "uy-studbook:8463",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales. Enlace al padre SILVER BUCK (USA) (uy-studbook:2917) en la ficha existente ar-studbook:396375. Coinciden nombre, año, sexo y ambos padres. Fuentes: https://www.studbook.com.uy/online-volume/horse/2917 y https://www.studbook.org.ar/ejemplares/perfil/215057/fontaine-usa.",
+      "birth_country": null
+    },
+    {
       "id": "uy-studbook:46898",
       "name": "CARISMATICA (ARG)",
       "country": "URU",
@@ -41073,6 +41277,23 @@
       "birth_country": "FRA"
     },
     {
+      "id": "uy-studbook:67598",
+      "name": "CHRISTINE'S OUTLAW (USA)",
+      "country": "URU",
+      "birth_year": 2000,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:16588",
+      "dam_id": "uy-studbook:43113",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
       "id": "ar-studbook:45472",
       "name": "CHRISTMAS BELLE II",
       "country": "ARG",
@@ -44845,6 +45066,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:5983",
+      "name": "CONSULTANT'S BID (USA)",
+      "country": "URU",
+      "birth_year": 1977,
+      "sex": "M",
+      "coat": "ZC.",
+      "sire_id": "uy-studbook:8744",
+      "dam_id": "uy-studbook:30943",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:48338",
@@ -62612,6 +62850,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:81292",
+      "name": "ESTRELLA",
+      "country": "URU",
+      "birth_year": 2014,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:80561",
+      "dam_id": "uy-studbook:80564",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": null
+    },
+    {
       "id": "ar-studbook:46301",
       "name": "ESTRELLA ERRANTE",
       "country": "ARG",
@@ -69461,6 +69716,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": "ARG"
+    },
+    {
+      "id": "uy-studbook:30943",
+      "name": "FLEET JUDY (USA)",
+      "country": "URU",
+      "birth_year": 1963,
+      "sex": "H",
+      "coat": "ZC.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:366162",
@@ -85409,6 +85681,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:86540",
+      "name": "HILLSBURGH RUMORS (CAN)",
+      "country": "URU",
+      "birth_year": 1992,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:51607",
+      "dam_id": "uy-studbook:86539",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "CAN"
+    },
+    {
       "id": "ar-studbook:371519",
       "name": "HILLSDALE",
       "country": "ARG",
@@ -100879,6 +101168,23 @@
       "birth_country": null
     },
     {
+      "id": "uy-studbook:75813",
+      "name": "LA MARTINA",
+      "country": "URU",
+      "birth_year": 2012,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:57890",
+      "dam_id": "uy-studbook:12203",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": null
+    },
+    {
       "id": "ar-studbook:53746",
       "name": "LA MATILDE",
       "country": "ARG",
@@ -103121,6 +103427,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:96464",
+      "name": "LADY LIBERTY (USA)",
+      "country": "URU",
+      "birth_year": 1999,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:16451",
+      "dam_id": "uy-studbook:78441",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:382048",
@@ -113255,6 +113578,40 @@
       "birth_country": "USA"
     },
     {
+      "id": "uy-studbook:43114",
+      "name": "MARIANNA TRENCH (USA)",
+      "country": "URU",
+      "birth_year": 1967,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
+      "id": "uy-studbook:43113",
+      "name": "MARIANNA'S GIRL (USA)",
+      "country": "URU",
+      "birth_year": 1983,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": "uy-studbook:4631",
+      "dam_id": "uy-studbook:43114",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
       "id": "ar-studbook:53328",
       "name": "MARIBEAU",
       "country": "ARG",
@@ -115021,6 +115378,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:86542",
+      "name": "MATTERHORN (USA)",
+      "country": "URU",
+      "birth_year": 2011,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": "ar-studbook:396622",
+      "dam_id": "uy-studbook:86541",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales. Enlace al padre TAPIT (USA) (uy-studbook:81584) en la ficha existente ar-studbook:396622. Coinciden nombre, año, sexo y ambos padres. Fuentes: https://www.studbook.com.uy/online-volume/horse/97560 y https://www.studbook.org.ar/ejemplares/perfil/426586/vieja-amiga-mask.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:396525",
@@ -120718,6 +121092,23 @@
       "birth_country": "USA"
     },
     {
+      "id": "uy-studbook:12203",
+      "name": "MONARQUICA",
+      "country": "URU",
+      "birth_year": 1997,
+      "sex": "H",
+      "coat": "T.",
+      "sire_id": "uy-studbook:8353",
+      "dam_id": "uy-studbook:2916",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": null
+    },
+    {
       "id": "uy-studbook:73598",
       "name": "MONASIA (GER)",
       "country": "URU",
@@ -121940,6 +122331,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "USA"
+    },
+    {
+      "id": "uy-studbook:8353",
+      "name": "MOUNT ROYAL",
+      "country": "URU",
+      "birth_year": 1989,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:97",
+      "dam_id": "uy-studbook:8512",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": null
     },
     {
       "id": "ar-studbook:382634",
@@ -126736,6 +127144,23 @@
       "birth_country": "IRL"
     },
     {
+      "id": "uy-studbook:51686",
+      "name": "NEW COMER (BRZ)",
+      "country": "URU",
+      "birth_year": 1991,
+      "sex": "H",
+      "coat": "ZC.",
+      "sire_id": "uy-studbook:5983",
+      "dam_id": "uy-studbook:51687",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "BRA"
+    },
+    {
       "id": "uy-studbook:40360",
       "name": "NEW HAT (USA)",
       "country": "URU",
@@ -129199,6 +129624,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "CAN"
+    },
+    {
+      "id": "uy-studbook:8512",
+      "name": "NORTHERN MAID(IRE)",
+      "country": "URU",
+      "birth_year": 1974,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "IRL"
     },
     {
       "id": "ar-studbook:382979",
@@ -132395,6 +132837,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales. Complemento documentado de ar-studbook:48964 (https://www.studbook.org.ar/ejemplares/perfil/45858/respite); identidad como progenitor de un hijo corroborado en dos Stud Books. Ver auditoría de conciliación; el dato complementado puede tener una sola fuente.",
       "birth_country": "GBR"
+    },
+    {
+      "id": "uy-studbook:96465",
+      "name": "ORB (USA)",
+      "country": "URU",
+      "birth_year": 2010,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": "ar-studbook:396551",
+      "dam_id": "uy-studbook:96464",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales. Enlace al padre MALIBU MOON (USA) (uy-studbook:86862) en la ficha existente ar-studbook:396551. Coinciden nombre, año, sexo y ambos padres. Fuentes: https://www.studbook.com.uy/online-volume/horse/99165 y https://www.studbook.org.ar/ejemplares/perfil/434437/don-logrado.",
+      "birth_country": "USA"
     },
     {
       "id": "uy-studbook:37447",
@@ -139348,6 +139807,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:86539",
+      "name": "PHOENIX FACTOR (CAN)",
+      "country": "URU",
+      "birth_year": 1985,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "CAN"
     },
     {
       "id": "ar-studbook:396262",
@@ -155789,6 +156265,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:33399",
+      "name": "ROYAL BAY (ARG)",
+      "country": "URU",
+      "birth_year": 1983,
+      "sex": "H",
+      "coat": "ZD.",
+      "sire_id": "uy-studbook:821",
+      "dam_id": "uy-studbook:33400",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
+    },
+    {
       "id": "ar-studbook:381474",
       "name": "ROYAL CANOPY",
       "country": "ARG",
@@ -155990,6 +156483,23 @@
       "is_demo": 0,
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
+      "birth_country": "ARG"
+    },
+    {
+      "id": "uy-studbook:33400",
+      "name": "ROYAL LADY (ARG)",
+      "country": "URU",
+      "birth_year": 1966,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "ARG"
     },
     {
@@ -160156,6 +160666,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": null
+    },
+    {
+      "id": "uy-studbook:69636",
+      "name": "SARATOGA STORM (USA)",
+      "country": "URU",
+      "birth_year": 2006,
+      "sex": "M",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:29333",
+      "dam_id": "uy-studbook:69635",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "ar-studbook:88533",
@@ -164799,6 +165326,23 @@
       "birth_country": null
     },
     {
+      "id": "uy-studbook:80564",
+      "name": "SHINY STAR (CHI)",
+      "country": "URU",
+      "birth_year": 2004,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:65286",
+      "dam_id": "uy-studbook:80563",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "CHL"
+    },
+    {
       "id": "ar-studbook:370288",
       "name": "SHIP YARD",
       "country": "ARG",
@@ -165205,6 +165749,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "USA"
+    },
+    {
+      "id": "uy-studbook:80563",
+      "name": "SHYTIN (ARG)",
+      "country": "URU",
+      "birth_year": 1997,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:6479",
+      "dam_id": "uy-studbook:80562",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
     },
     {
       "id": "ar-studbook:50308",
@@ -180269,6 +180830,23 @@
       "birth_country": null
     },
     {
+      "id": "uy-studbook:80560",
+      "name": "TAKESMYBREATHAWAY (USA)",
+      "country": "URU",
+      "birth_year": 1998,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": "uy-studbook:46662",
+      "dam_id": "uy-studbook:8808",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/99165",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:53+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
       "id": "ar-studbook:44877",
       "name": "TALARIA",
       "country": "ARG",
@@ -181831,6 +182409,40 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "USA"
+    },
+    {
+      "id": "uy-studbook:51687",
+      "name": "TELL SUIT (ARG)",
+      "country": "URU",
+      "birth_year": 1982,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:21189",
+      "dam_id": "uy-studbook:51688",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "ARG"
+    },
+    {
+      "id": "uy-studbook:51688",
+      "name": "TELL TALE (GB)",
+      "country": "URU",
+      "birth_year": 1972,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100087",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:33:00+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "GBR"
     },
     {
       "id": "ar-studbook:44862",
@@ -184961,6 +185573,23 @@
       "birth_country": "ARG"
     },
     {
+      "id": "uy-studbook:100430",
+      "name": "TINA LOHAN (BRZ)",
+      "country": "URU",
+      "birth_year": 2010,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": "uy-studbook:67598",
+      "dam_id": "uy-studbook:88143",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/100431",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:40+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "BRA"
+    },
+    {
       "id": "ar-studbook:369201",
       "name": "TINAMOU",
       "country": "ARG",
@@ -186965,6 +187594,23 @@
       "featured": 0,
       "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
       "birth_country": "ITA"
+    },
+    {
+      "id": "uy-studbook:77155",
+      "name": "TRAGI FARSA",
+      "country": "URU",
+      "birth_year": 2013,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": "uy-studbook:58820",
+      "dam_id": "uy-studbook:54925",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": null
     },
     {
       "id": "ar-studbook:46766",
@@ -197337,6 +197983,23 @@
       "birth_country": "USA"
     },
     {
+      "id": "uy-studbook:8463",
+      "name": "WHAT CHARISMA (USA)",
+      "country": "URU",
+      "birth_year": 1974,
+      "sex": "H",
+      "coat": "A.",
+      "sire_id": null,
+      "dam_id": null,
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/95276",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:32+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
+    },
+    {
       "id": "uy-studbook:52682",
       "name": "WHAT LUCK (USA)",
       "country": "URU",
@@ -198916,6 +199579,23 @@
       "featured": 0,
       "notes": "Extraído del pedigree público del Stud Book Argentino. País indica el registro de origen, no el país de nacimiento. Revisar fechas convencionales 01/01 en ancestros históricos.",
       "birth_country": "PER"
+    },
+    {
+      "id": "uy-studbook:86541",
+      "name": "WINTER GARDEN (USA)",
+      "country": "URU",
+      "birth_year": 2000,
+      "sex": "H",
+      "coat": "Z.",
+      "sire_id": "uy-studbook:8679",
+      "dam_id": "uy-studbook:86540",
+      "source_url": "https://www.studbook.com.uy/online-volume/horse/97560",
+      "source_id": "uy-studbook",
+      "fetched_at": "2026-12-16T22:32:46+00:00",
+      "is_demo": 0,
+      "featured": 0,
+      "notes": "Consulta al servicio público del Stud Book Uruguayo. URU indica el registro de origen, no el país de nacimiento. Las fechas históricas 01/01 pueden ser convencionales.",
+      "birth_country": "USA"
     },
     {
       "id": "uy-studbook:56472",
