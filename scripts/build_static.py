@@ -40,9 +40,9 @@ def build():
             real,aliases=main.public_catalog()
             horses={'real':real,'demo':db.horse_rows(True)}
             for rows in horses.values():validate_graph(rows)
-            payload={'aliases':aliases,'manual_reviews':main.manual_reviews(),'reference_checks':main.reference_checks(),'original_targets':sorted(original_targets()),'verification':compare_all(db.horse_rows(False),load_evidence()),'horses':horses,'countries':main.COUNTRIES,'sources':main.sources(),
+            payload={'aliases':aliases,'manual_reviews':main.manual_reviews(),'reference_checks':main.reference_checks(),'original_targets':sorted({aliases.get(i,i) for i in original_targets()}),'verification':compare_all(db.horse_rows(False),load_evidence()),'horses':horses,'countries':main.COUNTRIES,'sources':main.sources(),
                      'stats':{'real':main.stats(False),'demo':main.stats(True)},
-                     'results':results,'campaign_reviews':db.campaign_reviews(),'ranking_sets':list_rankings(),'rankings':export_rankings()}
+                     'results':results,'campaign_reviews':db.campaign_reviews(),'ranking_sets':list_rankings(),'rankings':[main.resolve_ranking(group,real,aliases) for group in export_rankings()]}
             (out/'data'/'site.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')))
             for demo,name in ((False,'Linaje_pedigrees.xlsx'),(True,'Linaje_DEMOSTRACION.xlsx')):
                 (out/'downloads'/name).write_bytes(main.excel(demo).body)

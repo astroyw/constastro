@@ -267,6 +267,25 @@ def ranking(ranking_id:str):
     from .rankings import get_ranking
     data=get_ranking(ranking_id)
     if data is None:raise HTTPException(404,'No se encontró ese ranking.')
+    return resolve_ranking(data, *public_catalog())
+
+
+def resolve_ranking(data, rows, aliases):
+    nodes = {h['id']: h for h in rows}
+
+    def count(ident, depth):
+        if not ident or not depth:
+            return 0
+        h = nodes[ident]
+        return 1 + count(h['sire_id'],depth-1) + count(h['dam_id'],depth-1)
+
+    for entry in data['entries']:
+        ident = entry['horse_id']
+        h = nodes[aliases.get(ident,ident)]
+        entry['horse_id'] = h['id']
+        for key in ('sire_id','dam_id','birth_year','sex'):
+            entry[key] = h[key]
+        entry['pedigree_known'] = count(h['id'],4)-1
     return data
 
 
@@ -277,7 +296,16 @@ def public_catalog(demo=False):
         return rows, {}
     with db.connection() as con:
         runners = {r[0] for r in con.execute("SELECT DISTINCT horse_id FROM results WHERE is_demo=0")}
-    return catalog(rows, runners)
+        rankings = con.execute("""
+            SELECT e.horse_id, e.position, e.earnings, e.observed_at, e.source_url, s.title, s.currency
+            FROM ranking_entries e JOIN ranking_sets s ON s.id=e.ranking_id
+        """).fetchall()
+    horses, aliases = catalog(rows, runners)
+    nodes = {h['id']:h for h in horses}
+    for entry in rankings:
+        ident = entry['horse_id']
+        nodes[aliases.get(ident,ident)].setdefault('ranking_records',[]).append(dict(entry))
+    return horses, aliases
 
 
 @app.get("/api/horses")
@@ -294,7 +322,7 @@ def horse(horse_id:str,demo:bool=False):
     if horse_id not in nodes: raise HTTPException(404,"No se encontró el caballo en esta base.")
     with db.connection() as con:
         campaign=[db.result_record(r) for r in con.execute('SELECT * FROM results WHERE horse_id=? AND is_demo=? ORDER BY date DESC,position',(horse_id,int(demo)))]
-    return {"horse":nodes[horse_id],"pedigree":pedigree(horse_id,nodes),"campaign":campaign,"reviewed_enrichments":[] if demo else [r for r in manual_reviews() if r['id']==horse_id],"campaign_reviews":[] if demo else [r for r in db.campaign_reviews() if r['horse_id']==horse_id],"original_target":None if demo else horse_id in original_targets(),"verification":None if demo else compare_all(list(nodes.values()),load_evidence())[horse_id]}
+    return {"horse":nodes[horse_id],"pedigree":pedigree(horse_id,nodes),"campaign":campaign,"reviewed_enrichments":[] if demo else [r for r in manual_reviews() if r['id']==horse_id],"campaign_reviews":[] if demo else [r for r in db.campaign_reviews() if r['horse_id']==horse_id],"original_target":None if demo else horse_id in {aliases.get(i,i) for i in original_targets()},"verification":None if demo else compare_all(db.horse_rows(False),load_evidence())[horse_id]}
 
 
 @app.post("/api/compatibility")
@@ -402,9 +430,7 @@ def stats(demo:bool=False):
         return bool(h) and known(nodes.get(h.get('sire_id')),depth-1) and known(nodes.get(h.get('dam_id')),depth-1)
     for h in rows:
         if known(h,3): complete+=1
-    targets=original_targets()
-    if not demo:
-        nodes={h["id"]:h for h in db.horse_rows(False)}
+    targets={aliases.get(i,i) for i in original_targets()}
     historical_review=None
     if not demo and targets and targets.issubset(nodes):
         finished=sum(audit(i,nodes)['complete'] for i in targets)

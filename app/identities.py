@@ -2,6 +2,7 @@
 from collections import defaultdict
 from itertools import combinations
 import json
+import re
 from pathlib import Path
 
 _REVIEWED = json.loads((Path(__file__).resolve().parents[1]/"samples"/"equibase_identities.json").read_text())
@@ -12,9 +13,15 @@ from .verification import normalized_name
 
 def catalog(horses, runners):
     nodes = {h['id']: dict(h) for h in horses}
+    horses = list(nodes.values())
+
+    def name_key(name):
+        return re.sub(r"[^A-Z0-9]", "", normalized_name(name))
     by_name = defaultdict(list)
     for h in nodes.values():
-        by_name[normalized_name(h['name'])].append(h)
+        key = name_key(h['name'])
+        if key and h.get('source_id') in ('ar-studbook','uy-studbook','us-equibase','hk-jockeyclub'):
+            by_name[key].append(h)
     parents = ('sire_id', 'dam_id')
     aliases = {}
     earliest = {}
@@ -25,7 +32,19 @@ def catalog(horses, runners):
                 earliest[pid] = min(earliest.get(pid,9999),h['birth_year'])
 
     def parent(h, key):
-        return normalized_name(nodes.get(h.get(key), {}).get('name'))
+        return name_key(nodes.get(h.get(key), {}).get('name'))
+
+    # A matching child with both parents documented connects sparse ancestor records.
+    linked = set()
+    for group in by_name.values():
+        for a,b in combinations(group,2):
+            if not a.get('birth_year') or a['birth_year'] != b.get('birth_year'):
+                continue
+            if a.get('sex') != b.get('sex') or a.get('source_id') == b.get('source_id'):
+                continue
+            if all(parent(a,k) and parent(a,k)==parent(b,k) for k in parents):
+                for k in parents:
+                    linked.add(frozenset((a[k],b[k])))
 
     def quality(h):
         return (h['id'] in runners, sum(bool(h.get(k)) for k in parents),
@@ -53,10 +72,15 @@ def catalog(horses, runners):
                 shared += 1
         year = a.get('birth_year') and a['birth_year'] == b.get('birth_year')
         x, y = a.get('birth_country'), b.get('birth_country')
-        if x and y and x != y and shared != 2:
+        if frozenset((a['id'],b['id'])) in linked:
+            return True
+        if x and y and x != y:
             return False
         # Different registries often retain only the frontier of the tree.
-        if year and a.get('source_id') != b.get('source_id') and a.get('sex') == b.get('sex') != 'U':
+        if year and a.get('sex') == b.get('sex') != 'U' and (
+            a.get('source_id') != b.get('source_id') or shared or
+            (not any(a.get(k) for k in parents)) != (not any(b.get(k) for k in parents))
+        ):
             return True
         return shared == 2 or (shared == 1 and (year or (x and x == y) or
             'us-equibase' in (a.get('source_id'), b.get('source_id'))))
@@ -70,6 +94,9 @@ def catalog(horses, runners):
                 continue
             others = [b for b in group if b is not a and b['id'] not in aliases and match(a,b)]
             if not others or not all(match(b,c) for b,c in combinations(others,2)):
+                continue
+            if any(match(b,c) for b in others for c in group
+                   if c is not a and c not in others and c['id'] not in aliases):
                 continue
             for b in others:
                 aliases[b['id']] = a['id']

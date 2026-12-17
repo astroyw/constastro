@@ -42,9 +42,27 @@ async def main():
         await page.keyboard.press('Escape')
         await page.locator('[data-ranking="bra-100"]').click()
         await page.locator('#ranking-detail .empty-state').wait_for()
+        await page.locator('[data-ranking="equibase-200"]').click()
+        await page.locator('#ranking-search').fill('Invasor')
+        await page.locator('#ranking-rows .horse-name-button').filter(has_text='Invasor').click()
+        await page.locator('#horse-dialog[open]').wait_for()
+        assert 'CANDY STRIPES' in await page.locator('.profile-parents').inner_text()
+        assert '7.804.070' in await page.locator('#horse-dialog').inner_text()
+        await page.keyboard.press('Escape')
         await page.goto(BASE+'/#caballos')
         await page.locator('.pagination').wait_for()
         assert await page.locator('#main .horse-table tbody tr').count()==50
+        for name,starts,wins in [('ROMANTIC WARRIOR',31,24),('GOLDEN SIXTY',31,26),('KA YING RISING',27,24)]:
+            await page.locator('#horse-search').fill(name)
+            await page.locator('#horse-search').press('Escape')
+            await page.locator('.catalog-list .horse-name-button').click()
+            await page.locator('#horse-dialog[open]').wait_for()
+            assert (await page.locator('.profile-figures dd').all_inner_texts())[:2]==[str(starts),str(wins)]
+            assert 'Completa en esta fuente' in await page.locator('[data-campaign]').inner_text()
+            if name=='ROMANTIC WARRIOR':
+                assert 'FOLK MELODY' in await page.locator('.profile-parents').inner_text()
+                assert 'ACCLAMATION' in await page.locator('.profile-parents').inner_text()
+            await page.keyboard.press('Escape')
         await page.locator('#horse-search').fill('Electric Mud')
         await page.locator('#horse-search').press('Escape')  # Close suggestions before choosing the table row.
         await page.get_by_role('button',name='ELECTRIC MUD',exact=True).click()

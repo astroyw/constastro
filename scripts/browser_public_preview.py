@@ -31,6 +31,15 @@ async def main():
         assert await frame.locator('[data-campaign]').evaluate('e=>e===document.activeElement')
         await frame.locator('[data-jump="pedigree"]').click()
         await frame.locator('#close-horse').click()
+        for query, fact in [('Invasor','7.804.070'),('Romantic Warrior','FOLK MELODY')]:
+            await frame.locator('#lookup-name').fill(query)
+            options=frame.locator('#lookup-name-options [role=option] strong')
+            await options.first.wait_for()
+            assert sum(n.upper().startswith(query.upper()) for n in await options.all_inner_texts())==1
+            await options.first.click()
+            await frame.locator('#horse-dialog[open]').wait_for()
+            assert fact in await frame.locator('#horse-dialog').inner_text()
+            await frame.locator('#close-horse').click()
         await frame.locator('#lookup-name').fill('ACENTO FINAL')
         await frame.locator('#lookup-name-options [role=option]').first.click()
         await frame.locator('#horse-cross').click()

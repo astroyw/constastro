@@ -13,7 +13,12 @@ async def main():
   await page.locator('#sire-search').wait_for()
   await page.locator('#global-search').fill('INVASOR')
   options=page.locator('#global-search-options [role=option]')
-  await options.filter(has_text='uy-studbook:49882').first.click()
+  names=await options.locator('strong').all_inner_texts()
+  assert [n for n in names if n.upper().startswith('INVASOR')]==['INVASOR (ARG)']
+  assert await page.locator('#sire option[value="equibase:T:6939800"]').count()==0
+  assert await page.locator('#sire option[value="uy-studbook:49882"]').count()==1
+  await options.filter(has_text='uy-studbook:49882').click()
+  assert '7.804.070' in await page.locator('#horse-dialog').inner_text()
   await page.locator('#horse-dialog[open]').wait_for()
   await page.locator('.historic-details > summary').click()
   assert 'Ampliación pendiente' in await page.locator('.historic-details').inner_text()

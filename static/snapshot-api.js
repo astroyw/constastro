@@ -7,7 +7,8 @@ export function createSnapshotAPI(data) {
     const demo=url.searchParams.get('demo')==='true',mode=demo?'demo':'real';
     if(method==='POST'&&p==='/api/compatibility') {
       const body=JSON.parse(options.body);
-      return analyze(body.sire_id,body.dam_id,data.horses[body.demo?'demo':'real']);
+      const resolve = id => body.demo ? id : data.aliases?.[id] || id;
+      return analyze(resolve(body.sire_id),resolve(body.dam_id),data.horses[body.demo?'demo':'real']);
     }
     if(method!=='GET')throw new Error('Las incorporaciones se realizan durante el mantenimiento de la base.');
     if(p==='/api/config')return {read_only:true,reference_checks:data.reference_checks||[]};

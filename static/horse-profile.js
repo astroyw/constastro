@@ -73,6 +73,12 @@ export function horseProfile(data, previous, {esc, safeURL, dateFormat, icon}) {
     <button data-jump="campaign">Campaña</button><button data-jump="pedigree">Pedigree</button><button data-jump="history">Ascendencia histórica</button>
     ${['M','H'].includes(h.sex) ? `<button class="horse-cross" id="horse-cross">Evaluar cruce ${icon('arrow')}</button>` : ''}</nav>
     <div class="dialog-content">${profileSummary(data,esc,dateFormat)}
+    ${(h.ranking_records || []).map(r => {
+      const money = new Intl.NumberFormat('es-UY',{maximumFractionDigits:2}).format(r.earnings);
+      return `<section class="campaign-coverage"><strong>Premios · ${esc(r.currency)} ${money}</strong>
+        <span>Puesto ${esc(r.position)} · ${esc(r.title)}</span>
+        <a class="text-link" target="_blank" rel="noopener noreferrer" href="${safeURL(r.source_url)}">Fuente del ${esc(dateFormat(r.observed_at))} ↗</a></section>`;
+    }).join('')}
     ${pedigreeSection(data.pedigree,esc)}
     ${campaignSection(data.campaign || [],data.campaign_reviews || [],esc,safeURL,Boolean(h.is_demo))}
     <section data-history class="history-section">Consultando ascendencia histórica…</section>

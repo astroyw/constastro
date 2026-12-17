@@ -30,6 +30,7 @@ if not already:
     if extension.exists():
         saved=save_batch(json.loads(extension.read_text())['horses'],[])
         print('Ascendencia histórica archivada:',saved)
+    save_batch(json.loads((ROOT/'samples'/'hong_kong.json').read_text())['horses'],[])
     campaigns=ROOT/'samples'/'campaign_results.json'
     if campaigns.exists():
         saved=save_batch([],json.loads(campaigns.read_text())['results'])

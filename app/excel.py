@@ -60,7 +60,8 @@ def export_workbook(horses,results,imports,demo=False,*,sheet_row_limit=1_048_57
         ws.auto_filter.ref=f'A1:{get_column_letter(len(headers))}{row_count}'
 
     nodes={h["id"]:h for h in horses}
-    targets=original_targets()
+    aliases={r['id']:h['id'] for h in horses for r in h.get('other_records',[])}
+    targets={aliases.get(i,i) for i in original_targets()}
     info=[
         ["Proyecto","Linaje · constastro"],["Generado UTC",now()],
         ["Contenido","DEMOSTRACIÓN: todos los caballos son ficticios" if demo else "Registros importados por el usuario o desde páginas públicas; revisar su procedencia"],
