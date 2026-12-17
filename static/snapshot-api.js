@@ -7,7 +7,8 @@ export function createSnapshotAPI(data) {
     const demo=url.searchParams.get('demo')==='true',mode=demo?'demo':'real';
     if(method==='POST'&&p==='/api/compatibility') {
       const body=JSON.parse(options.body);
-      return analyze(body.sire_id,body.dam_id,data.horses[body.demo?'demo':'real']);
+      const resolve = id => body.demo ? id : data.aliases?.[id] || id;
+      return analyze(resolve(body.sire_id),resolve(body.dam_id),data.horses[body.demo?'demo':'real']);
     }
     if(method!=='GET')throw new Error('Las incorporaciones se realizan durante el mantenimiento de la base.');
     if(p==='/api/config')return {read_only:true,reference_checks:data.reference_checks||[]};
@@ -20,7 +21,8 @@ export function createSnapshotAPI(data) {
       return data.horses[mode].filter(h=>(!country||h.country===country)&&(!q||h.name.toLocaleLowerCase().includes(q))&&(url.searchParams.get('featured')!=='true'||h.featured));
     }
     if(p.startsWith('/api/horses/')) {
-      const id=decodeURIComponent(p.slice('/api/horses/'.length)),horse=maps[mode].get(id);
+      const requested=decodeURIComponent(p.slice('/api/horses/'.length));
+      const id=demo ? requested : data.aliases?.[requested] || requested, horse=maps[mode].get(id);
       if(!horse)throw new Error('No se encontró el caballo en esta base.');
       return {horse,reviewed_enrichments:demo?[]:(data.manual_reviews||[]).filter(r=>r.id===id),original_target:demo?null:(data.original_targets||[]).includes(id),verification:demo?null:data.verification?.[id],pedigree:pedigree(id,maps[mode]),campaign:demo?[]:data.results.filter(r=>r.horse_id===id),campaign_reviews:demo?[]:(data.campaign_reviews||[]).filter(r=>r.horse_id===id)};
     }
