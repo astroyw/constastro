@@ -35,3 +35,20 @@ class CatalogTests(unittest.TestCase):
         rows=[horse('s','Sire',1982),horse('a','Foal',2002,'s'),
               horse('eq','Foal',None,'s',source='us-equibase'),horse('child','Child',1999,'eq')]
         self.assertEqual(catalog(rows,set())[1],{})
+
+    def test_imported_number_requires_same_year_sex_and_other_parent(self):
+        sire = horse('s','Nijinsky (CAN)',1967)
+        second = horse('s2','Nijinsky II (CAN)',1967)
+        mare = {**horse('m','Special',1969), 'sex':'H'}
+        full = horse('a','Bound (USA)',1984,'s2','m')
+        other = horse('b','Bound',1984,'s','m',source='ar-studbook')
+        full.update(birth_country='USA')
+        other.update(birth_country='ARG')
+        records = [sire,second,mare,full,other]
+        self.assertEqual(catalog(records,set())[1],{'b':'a'})
+        self.assertFalse(catalog(records,{'a','b'})[1])
+        second['birth_year']=1970
+        self.assertFalse(catalog(records,set())[1])
+        second['birth_year']=1967
+        other['dam_id']=None
+        self.assertFalse(catalog(records,set())[1])

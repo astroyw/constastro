@@ -37,16 +37,17 @@ export function campaignLabel(record) {
   if (!record) return 'Sin registros';
   const races = record.starts === 1 ? '1 actuación' : `${record.starts} actuaciones`;
   const wins = record.wins === 1 ? '1 victoria' : `${record.wins} victorias`;
-  return `${races} · ${wins}`;
+  return `${races} · ${wins}${record.summary_only ? " en HRU" : ""}`;
 }
 
 function campaignCell(horse, record, showPodiums) {
   if (!record) return '<span class="catalog-unknown">Sin registros</span>';
   const podiums = record.podiums === 1 ? '1 podio' : `${record.podiums} podios`;
   const label = showPodiums ? `${campaignLabel(record)} · ${podiums}` : campaignLabel(record);
+  const latest = record.summary_only ? "Resumen de Maroñas" : `Última · ${esc(dateFormat(record.latest))}`;
   return `<button class="catalog-link" data-horse="${esc(horse.id)}" data-open-section="campaign"
-    aria-label="Ver campaña de ${esc(horse.name)}. ${label}. Última actuación el ${esc(dateFormat(record.latest))}">
-    ${label}<small>Última · ${esc(dateFormat(record.latest))}</small></button>`;
+    aria-label="Ver campaña de ${esc(horse.name)}. ${label}. ${latest}">
+    ${label}<small>${latest}</small></button>`;
 }
 
 export function horseTable(horses, state) {

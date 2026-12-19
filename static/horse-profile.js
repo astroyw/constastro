@@ -16,14 +16,15 @@ function profileSummary(data, esc, dateFormat) {
     if (Number.isInteger(r.position) && r.position >= 1 && r.position <= 3) places[r.position - 1]++;
     if (!latest || r.date > latest.date) latest = r;
   }
-  const metrics = ['Actuaciones registradas', 'Victorias', 'Segundos puestos', 'Terceros puestos'];
-  const counts = [rows.length, ...places];
+  const total = rows.length ? null : data.horse.campaign_total;
+  const metrics = [total ? 'Salidas en HRU' : 'Actuaciones registradas', 'Victorias', 'Segundos puestos', 'Terceros puestos'];
+  const counts = total ? [total.starts, total.wins, total.seconds, total.thirds] : [rows.length, ...places];
   return `<section class="profile-overview" data-overview aria-label="Resumen del caballo">
     <dl class="profile-parents">${parentLine('Padre', data.pedigree.sire, esc)}${parentLine('Madre', data.pedigree.dam, esc)}</dl>
-    ${latest ? `<dl class="profile-figures">${metrics.map((label, i) =>
+    ${latest || total ? `<dl class="profile-figures">${metrics.map((label, i) =>
       `<div><dt>${label}</dt><dd>${counts[i]}</dd></div>`).join('')}</dl>
-      <p class="profile-latest"><strong>Última fecha registrada</strong> <time datetime="${esc(latest.date)}">${esc(dateFormat(latest.date))}</time>
-      <button class="text-link" data-jump="campaign" type="button">Ver actuaciones →</button></p>`
+      <p class="profile-latest">${latest ? `<strong>Última fecha registrada</strong> <time datetime="${esc(latest.date)}">${esc(dateFormat(latest.date))}</time>` : "<strong>Resumen de Maroñas</strong>"}
+      <button class="text-link" data-jump="campaign" type="button">Ver ${latest ? "actuaciones" : "fuente"} →</button></p>`
       : '<p class="profile-no-starts">Sin actuaciones vinculadas a esta ficha.</p>'}
   </section>`;
 }

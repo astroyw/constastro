@@ -130,7 +130,26 @@ def parse_campaign(html,url,*,quarantine_conflicts=False):
                 conflicts.add(r['id'])
             unique[r['id']]=r
         records=[r for ident,r in unique.items() if ident not in conflicts]
-    return records
+    return distinct_starts(records)
+
+
+def distinct_starts(records):
+    # Some archived meetings have two URLs for the very same result.
+    # Require identical race number, title, position and all remaining facts.
+    unique = {}
+    for r in records:
+        facts = r.get('details', {})
+        if not facts.get('race_number') or not facts.get('race_url'):
+            unique[r['id']] = r
+            continue
+        details = tuple(sorted((k,v) for k,v in facts.items() if k not in ('race_url','alternate_race_url')))
+        key = tuple(sorted((k,v) for k,v in r.items() if k not in ('id','race_id','fetched_at','details'))), details
+        if key in unique:
+            first = unique[key]
+            unique[key] = {**first, 'details':{**first['details'],'alternate_race_url':facts['race_url']}}
+        else:
+            unique[key] = r
+    return list(unique.values())
 
 
 def campaign_report(html,url,records):
@@ -141,12 +160,15 @@ def campaign_report(html,url,records):
     expected=int(cells[2].get_text(strip=True)) if len(cells)>=3 and cells[2].get_text(strip=True).isdigit() else None
     observed=len({r['race_id'] for r in records})
     published_ids=set(re.findall(r'/reuniones/carrera/(\d+)(?:/|$)',str(soup.select_one('table.carreras') or '')))
-    unresolved=len(published_ids)-observed
+    duplicates=sum(bool(r.get('details',{}).get('alternate_race_url')) for r in records)
+    unresolved=len(published_ids)-observed-duplicates
     status='complete_in_source' if expected is not None and expected==observed and expected>0 and unresolved==0 else 'no_records_in_source' if expected==observed==0 and not published_ids else 'partial_in_source'
     report={'status':status,'expected_starts':expected,'observed_starts':observed,
             'source_url':url,'observed_at':now(),'scope':'Solo carreras oficiales de Argentina publicadas por el Stud Book Argentino.',
             'message':'Total y actuaciones coinciden en esta fuente; no acredita una campaña mundial completa.' if status=='complete_in_source' else
                       'La fuente declara cero carreras en su ámbito; no acredita que el caballo nunca haya corrido.' if status=='no_records_in_source' else
                       'El total publicado no está disponible o no coincide con las actuaciones accesibles.'}
+    if duplicates:
+        report['message'] += f' Filas idénticas con otro enlace contabilizadas una sola vez · {duplicates}.'
     if unresolved>0:report['message']+=f' {unresolved} carreras de la tabla permanecen sin incorporar por datos contradictorios o no interpretables; consultar la fuente.'
     return report

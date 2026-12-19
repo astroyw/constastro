@@ -103,6 +103,8 @@ def init():
             status TEXT NOT NULL, expected_starts INTEGER, observed_starts INTEGER NOT NULL DEFAULT 0,
             source_url TEXT NOT NULL, observed_at TEXT NOT NULL, scope TEXT NOT NULL,
             message TEXT NOT NULL DEFAULT '', PRIMARY KEY(horse_id,source_id))""")
+        if 'totals' not in {r[1] for r in con.execute('PRAGMA table_info(campaign_reviews)')}:
+            con.execute('ALTER TABLE campaign_reviews ADD COLUMN totals TEXT')
         # Earlier archived Argentine campaigns have stable race IDs in their result IDs.
         con.execute("""UPDATE results SET race_id='ar-race:' || substr(id,11,instr(substr(id,11),':')-1),
             time_kind=CASE WHEN time<>'' THEN 'winner' ELSE 'unknown' END
@@ -150,13 +152,19 @@ def result_record(row):
 
 def campaign_reviews():
     with connection() as con:
-        return [dict(r) for r in con.execute('SELECT * FROM campaign_reviews ORDER BY horse_id,source_id')]
+        rows = [dict(r) for r in con.execute('SELECT * FROM campaign_reviews ORDER BY horse_id,source_id')]
+    for row in rows:
+        totals = row.pop('totals')
+        if totals:
+            row['totals'] = json.loads(totals)
+    return rows
 
 
 def save_campaign_review(horse_id,source_id,report):
-    keys=('status','expected_starts','observed_starts','source_url','observed_at','scope','message')
+    keys=('status','expected_starts','observed_starts','source_url','observed_at','scope','message','totals')
+    report = {**report, 'totals':json.dumps(report['totals']) if report.get('totals') else None}
     with connection() as con:
-        con.execute('INSERT INTO campaign_reviews (horse_id,source_id,'+','.join(keys)+') VALUES ('+','.join('?' for _ in range(9))+') ON CONFLICT(horse_id,source_id) DO UPDATE SET '+','.join(k+'=excluded.'+k for k in keys),
+        con.execute('INSERT INTO campaign_reviews (horse_id,source_id,'+','.join(keys)+') VALUES ('+','.join('?' for _ in range(len(keys)+2))+') ON CONFLICT(horse_id,source_id) DO UPDATE SET '+','.join(k+'=excluded.'+k for k in keys),
                     [horse_id,source_id,*[report.get(k) for k in keys]])
 
 

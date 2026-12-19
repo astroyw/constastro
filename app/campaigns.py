@@ -129,4 +129,12 @@ def parse_maronas_campaign(card,horse,source_horse_id,nodes):
             'scope':'Historial publicado por HRU/Maroñas hasta la fecha de consulta; la fuente no certifica cobertura mundial.',
             'message':'Total y actuaciones coinciden en esta fuente.' if status=='complete_in_source' else
                       f'La fuente publica {expected if expected is not None else "un total desconocido"} carreras y permite recuperar {len(rows)} actuaciones; {skipped} filas no definitivas o sin datos interpretables.'}
+    places = [card.get(k) for k in ('RacesFirst','RacesSecond','RacesThird')]
+    if expected and len(rows)<expected and all(type(x) is int and x>=0 for x in places) and sum(places)<=expected:
+        report['totals'] = dict(zip(('wins','seconds','thirds'),places))
+        prize = card.get('AmountEarned') or {}
+        if (prize.get('Currency') or {}).get('Name')=='Peso Uruguayo' and type(prize.get('Value')) in (int,float) and prize['Value']>=0:
+            report['totals']['earnings_uyu'] = prize['Value']
+        if not rows:
+            report['message'] = 'La fuente informa el total sin detalle por carrera.'
     return rows,report

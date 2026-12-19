@@ -133,7 +133,16 @@ class RaceResult(BaseModel):
         return value
 
 
+class MaronasTotals(BaseModel):
+    model_config=ConfigDict(extra='forbid', strict=True)
+    wins:int=Field(ge=0)
+    seconds:int=Field(ge=0)
+    thirds:int=Field(ge=0)
+    earnings_uyu:float|None=Field(default=None,ge=0,allow_inf_nan=False)
+
+
 class CampaignReview(BaseModel):
+    totals:MaronasTotals|None=None
     model_config=ConfigDict(extra='forbid')
     horse_id:str=Field(min_length=1,max_length=180)
     source_id:str=Field(min_length=1,max_length=100)
@@ -151,6 +160,10 @@ class CampaignReview(BaseModel):
 
     @model_validator(mode='after')
     def consistent_total(self):
+        if self.totals:
+            places = self.totals.wins + self.totals.seconds + self.totals.thirds
+            if self.source_id != 'uy-maronas' or not self.expected_starts or max(places,self.observed_starts)>self.expected_starts:
+                raise ValueError('Los totales deben corresponder a la campaña declarada por Maroñas.')
         if self.status=='complete_in_source' and (not self.expected_starts or self.expected_starts!=self.observed_starts):
             raise ValueError('Una campaña completa en la fuente requiere total conocido y coincidente.')
         if self.status=='no_records_in_source' and (self.expected_starts!=0 or self.observed_starts!=0):
@@ -302,6 +315,10 @@ def public_catalog(demo=False):
         """).fetchall()
     horses, aliases = catalog(rows, runners)
     nodes = {h['id']:h for h in horses}
+    for review in db.campaign_reviews():
+        ident = review['horse_id']
+        if review.get('totals') and ident in nodes and review['source_id']=='uy-maronas':
+            nodes[ident]['campaign_total'] = {'starts':review['expected_starts'], **review['totals']}
     for entry in rankings:
         ident = entry['horse_id']
         nodes[aliases.get(ident,ident)].setdefault('ranking_records',[]).append(dict(entry))
@@ -364,6 +381,7 @@ def sources():
         logs=[dict(r) for r in con.execute("SELECT * FROM imports ORDER BY id DESC LIMIT 200")]
     adapters={'ar-studbook':'Pedigrees y campañas oficiales; reconstrucción histórica de premios nominales en ARS desde 1992',
               'us-equibase':'Top 200 histórico por ganancias en USD; fichas detalladas con acceso protegido',
+              'jp-netkeiba':'Campañas seleccionadas de Japón y filiaciones documentadas en archivos históricos',
               'uy-studbook':'Búsqueda y pedigree: servicio público oficial',
               'uy-maronas':'Resultados definitivos por pista, fecha y carrera: servicio público oficial'}
     return [{**s,"latest_attempt":next((r for r in logs if r['source_id']==s['id']),None),
@@ -430,6 +448,13 @@ def stats(demo:bool=False):
         return bool(h) and known(nodes.get(h.get('sire_id')),depth-1) and known(nodes.get(h.get('dam_id')),depth-1)
     for h in rows:
         if known(h,3): complete+=1
+    detailed = {r['horse_id'] for r in campaign_index}
+    for h in rows:
+        total = h.get('campaign_total')
+        if total and h['id'] not in detailed:
+            campaign_index.append({'horse_id':h['id'],'latest':None,'summary_only':True,
+                'starts':total['starts'],'wins':total['wins'],
+                'podiums':total['wins'] + total['seconds'] + total['thirds']})
     targets={aliases.get(i,i) for i in original_targets()}
     historical_review=None
     if not demo and targets and targets.issubset(nodes):
@@ -441,6 +466,7 @@ def stats(demo:bool=False):
         with db.connection() as con:
             starts=[dict(r) for r in con.execute('SELECT horse_id FROM results WHERE is_demo=0')]
         campaign_summary={k:v for k,v in coverage(rows,starts,db.campaign_reviews()).items() if k!='horses'}
+        campaign_summary['summary_only'] = len(campaign_index) - len(detailed)
     import json
     sync_path = Path(__file__).resolve().parents[1] / 'samples' / 'results_sync.json'
     sync = json.loads(sync_path.read_text()) if sync_path.exists() else {}

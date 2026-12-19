@@ -80,6 +80,30 @@ class CampaignParserTests(unittest.TestCase):
         rows,review=parse_maronas_campaign(card,h,71619,nodes)
         self.assertEqual(review['expected_starts'],7);self.assertEqual(review['status'],'partial_in_source')
 
+    def test_totals_without_rows_keep_only_valid_places_and_local_currency(self):
+        card,h,nodes=self.uruguay()
+        card.update(Performances=[],RacesFirst=4,RacesSecond=2,RacesThird=1,
+                    AmountEarned={'Value':177.5,'Currency':{'Name':'Peso Uruguayo'}})
+        rows,review=parse_maronas_campaign(card,h,71619,nodes)
+        self.assertEqual(rows,[])
+        self.assertEqual(review['totals'],{'wins':4,'seconds':2,'thirds':1,'earnings_uyu':177.5})
+        card['AmountEarned']['Currency']['Name']='Dólar'
+        self.assertNotIn('earnings_uyu',parse_maronas_campaign(card,h,71619,nodes)[1]['totals'])
+        card['RacesFirst']=6
+        self.assertNotIn('totals',parse_maronas_campaign(card,h,71619,nodes)[1])
+
+    def test_duplicate_race_links_preserve_distinct_meetings(self):
+        from app.argentina import distinct_starts
+        first=parse_campaign((FIXTURES/'argentina-campaign.html').read_text(),ARG_URL)[0]
+        second=copy.deepcopy(first)
+        second.update(id='extra',race_id='ar-race:12')
+        second['details']['race_url']='https://www.studbook.org.ar/reuniones/carrera/12/'
+        rows=distinct_starts([first,second])
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['details']['alternate_race_url'],second['details']['race_url'])
+        second['details']['race_number']='13'
+        self.assertEqual(len(distinct_starts([first,second])),2)
+
     def test_cross_publisher_identity_requires_both_parents_and_real_year(self):
         for mutation in ('dam','year','name'):
             card,h,nodes=self.uruguay()
@@ -128,6 +152,23 @@ class CampaignPersistenceTests(unittest.TestCase):
         self.assertEqual([r['position'] for r in result.json()], [None, 3, 1])
         self.assertEqual(self.client.get(url, params={'horse_id':['test-a']*46}).status_code, 422)
         self.assertEqual(self.client.get(url).status_code, 422)
+
+    def test_local_summary_survives_export_without_inventing_starts(self):
+        save_batch([{'id':'uy-test','name':'Ejemplo'}],[])
+        review=dict(horse_id='uy-test',source_id='uy-maronas',status='partial_in_source',expected_starts=5,
+                    observed_starts=0,source_url='https://hipica.maronas.com.uy/',observed_at=db.now(),
+                    scope='HRU',message='',totals={'wins':4,'seconds':1,'thirds':0,'earnings_uyu':320.0})
+        self.assertEqual(self.client.post('/api/import',json={'campaign_reviews':[review]}).status_code,200)
+        stats=self.client.get('/api/stats').json()
+        self.assertEqual(stats['results'],0)
+        self.assertEqual(stats['campaign_index'][0]['podiums'],5)
+        self.assertIsNone(stats['campaign_index'][0]['latest'])
+        self.assertEqual(self.client.get('/api/horses/uy-test').json()['campaign'],[])
+        self.assertEqual(self.client.get('/api/export.json').json()['campaign_reviews'][0],review)
+        workbook=load_workbook(io.BytesIO(self.client.get('/api/export.xlsx').content),read_only=True)
+        self.assertEqual(list(workbook['Totales HRU'].values)[1][2:7],(5,4,1,0,320))
+        review['totals']['wins']=5
+        self.assertEqual(self.client.post('/api/import',json={'campaign_reviews':[review]}).status_code,422)
 
     def test_details_null_finish_reviews_export_and_import(self):
         r=parse_campaign((FIXTURES/'argentina-campaign.html').read_text(),ARG_URL)[0]

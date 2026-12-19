@@ -49,7 +49,7 @@ function home() {
   const totals = [
     [s.horses, 'Caballos registrados', 'horse', 'caballos', 'all'],
     [s.results, 'Actuaciones registradas', 'trophy', 'resultados', ''],
-    [campaign?.with_starts ?? 0, 'Caballos con actuaciones', 'dashboard', 'caballos', 'campaign'],
+    [(campaign?.with_starts ?? 0) + (campaign?.summary_only ?? 0), 'Caballos con actuaciones', 'dashboard', 'caballos', 'campaign'],
     [s.complete_pedigrees, 'Pedigrees completos a 3 generaciones', 'tree', 'caballos', 'pedigree']
   ];
   return `<section class="lookup"><img class="lookup-art" src="static/horse-art.svg" alt="">

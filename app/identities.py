@@ -20,7 +20,7 @@ def catalog(horses, runners):
     by_name = defaultdict(list)
     for h in nodes.values():
         key = name_key(h['name'])
-        if key and h.get('source_id') in ('ar-studbook','uy-studbook','us-equibase','hk-jockeyclub'):
+        if key and h.get('source_id') in ('ar-studbook','uy-studbook','us-equibase','hk-jockeyclub','jp-netkeiba'):
             by_name[key].append(h)
     parents = ('sire_id', 'dam_id')
     aliases = {}
@@ -33,6 +33,33 @@ def catalog(horses, runners):
 
     def parent(h, key):
         return name_key(nodes.get(h.get(key), {}).get('name'))
+
+    def base_name(h):
+        name = normalized_name(h['name'])
+        return name_key(re.sub(r'\s+(?:II|III|IV|\(\d+\)|\([A-Z]{2,3})$', '', name))
+
+    def registry_equivalent(a,b):
+        # Some historical imports used the registry's country as birthplace.
+        # Only tolerate this or an appended numeral with independent family evidence.
+        if {a.get('source_id'),b.get('source_id')} != {'ar-studbook','uy-studbook'}:
+            return False
+        if not a.get('birth_year') or a['birth_year']!=b.get('birth_year'):
+            return False
+        if a.get('sex') not in ('M','H','C') or a['sex']!=b.get('sex'):
+            return False
+        exact = 0
+        for k in parents:
+            left, right = nodes.get(a.get(k)), nodes.get(b.get(k))
+            if not left or not right:
+                return False
+            if parent(a,k)==parent(b,k):
+                exact += 1
+                continue
+            if left.get('birth_year') and right.get('birth_year') and left['birth_year']!=right['birth_year']:
+                return False
+            if not base_name(left) or base_name(left)!=base_name(right):
+                return False
+        return exact >= 1
 
     # A matching child with both parents documented connects sparse ancestor records.
     linked = set()
@@ -63,6 +90,8 @@ def catalog(horses, runners):
                 return False
             if x.get('birth_year') and any((nodes.get(y.get(k),{}).get('birth_year') or 0)>=x['birth_year'] for k in parents):
                 return False
+        if registry_equivalent(a,b):
+            return True
         shared = 0
         for key in parents:
             x, y = parent(a,key), parent(b,key)

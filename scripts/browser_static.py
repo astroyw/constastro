@@ -48,17 +48,28 @@ async def main():
         await page.locator('#horse-dialog[open]').wait_for()
         assert 'CANDY STRIPES' in await page.locator('.profile-parents').inner_text()
         assert '7.804.070' in await page.locator('#horse-dialog').inner_text()
+        assert await page.locator('.profile-figures dd').all_inner_texts()==['5','5','0','0']
+        assert '2.722.545' in await page.locator('[data-maronas-summary]').inner_text()
+        assert not await page.locator('[data-campaign-rows]').count()
         await page.keyboard.press('Escape')
         await page.goto(BASE+'/#caballos')
         await page.locator('.pagination').wait_for()
         assert await page.locator('#main .horse-table tbody tr').count()==50
-        for name,starts,wins in [('ROMANTIC WARRIOR',31,24),('GOLDEN SIXTY',31,26),('KA YING RISING',27,24)]:
+        for name,starts,wins in [('ROMANTIC WARRIOR',31,24),('GOLDEN SIXTY',31,26),('KA YING RISING',27,24),('VICTOR THE WINNER',41,9),('EQUINOX',9,7),('VOYAGE BUBBLE',35,12)]:
             await page.locator('#horse-search').fill(name)
             await page.locator('#horse-search').press('Escape')
             await page.locator('.catalog-list .horse-name-button').click()
             await page.locator('#horse-dialog[open]').wait_for()
             assert (await page.locator('.profile-figures dd').all_inner_texts())[:2]==[str(starts),str(wins)]
-            assert 'Completa en esta fuente' in await page.locator('[data-campaign]').inner_text()
+            scope = await page.locator('[data-campaign]').inner_text()
+            if name=='EQUINOX':
+                assert 'Japan Cup' in scope and 'Netkeiba' in scope
+                assert 'KITASAN BLACK' in await page.locator('.profile-parents').inner_text()
+                assert 'CHATEAU BLANCHE' in await page.locator('.profile-parents').inner_text()
+            elif name=='VOYAGE BUBBLE':
+                assert '35 actuaciones recuperadas / 36' in scope
+            else:
+                assert 'Completa en esta fuente' in scope
             if name=='ROMANTIC WARRIOR':
                 assert 'FOLK MELODY' in await page.locator('.profile-parents').inner_text()
                 assert 'ACCLAMATION' in await page.locator('.profile-parents').inner_text()

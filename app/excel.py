@@ -106,13 +106,19 @@ def export_workbook(horses,results,imports,demo=False,*,sheet_row_limit=1_048_57
                 for c in v['comparisons'] or [None]:
                     yield [h['id'],h['name'],v['status'],h.get('source_id'),v['primary_url'],c['source_id'] if c else '',c['id'] if c else '',c['url'] if c else '',c['observed_at'] if c else '',bool(c and c['identity_supported']),', '.join(v['confirmed_fields']),', '.join(v['pending_fields']),'; '.join(f"{d['field']}: {d['value']} / {d['other']}" for d in c['differences']) if c else '',v['scope']]
         sheet('Contraste fuentes',['ID','Nombre','Estado','Fuente inicial','URL inicial','Segunda fuente','Segundo ID','Segunda URL','Consulta segunda fuente','Identidad respaldada','Campos corroborados','Campos pendientes','Diferencias','Alcance'],verification_rows())
-    detail_headers={'distance_raw':'Distancia original sin valor utilizable','time_raw':'Tiempo original sin valor utilizable','race_url':'URL carrera','race_number':'N.º carrera','published_order':'Orden publicado (O)','post_position':'Gatera','program_number':'Número de programa','category':'Categoría','conditions':'Condiciones','going':'Estado pista','going_code':'Estado pista (código)','weather':'Meteorología','horse_weight_kg':'Peso caballo kg','carried_weight_kg':'Peso primera pesada jinete kg','trainer':'Entrenador','stable':'Caballeriza','earnings_ars':'Premios ARS publicados','earnings_usd_source':'Premios USD según fuente','odds':'Pago / dividendo','margin':'Diferencia al ganador','winner_time':'Tiempo ganador','official_time':'Tiempo individual oficial','video_url':'URL video'}
+    detail_headers={'distance_raw':'Distancia original sin valor utilizable','time_raw':'Tiempo original sin valor utilizable','race_url':'URL carrera','race_number':'N.º carrera','published_order':'Orden publicado (O)','post_position':'Gatera','program_number':'Número de programa','category':'Categoría','conditions':'Condiciones','going':'Estado pista','going_code':'Estado pista (código)','weather':'Meteorología','horse_weight_kg':'Peso caballo kg','carried_weight_kg':'Peso primera pesada jinete kg','trainer':'Entrenador','stable':'Caballeriza','earnings_ars':'Premios ARS publicados','earnings_usd_source':'Premios USD según fuente','odds':'Pago / dividendo','margin':'Diferencia al ganador','winner_time':'Tiempo ganador','official_time':'Tiempo individual oficial','video_url':'URL video','original_name':'Nombre original','jockey_original':'Jinete publicado','archive_url':'Archivo de respaldo','other_source_url':'Ficha adicional','alternate_race_url':'Segundo enlace de la carrera','last_600m':'Últimos 600 m (s)'}
     def result_rows():
         import json
         for r in results:
             details=r.get('details') or {}
             if isinstance(details,str):details=json.loads(details)
             yield [r.get(k) for k in ['id','country','track','date','race_name','distance','surface','position','horse_name','horse_id','jockey','time','source_url','fetched_at','race_id','time_kind','scope','field_size','finish_status']]+[details.get(k) for k in detail_headers]
+    summaries = [h for h in horses if h.get('campaign_total')]
+    if summaries:
+        reviews = {r['horse_id']:r for r in campaign_reviews or [] if r.get('totals')}
+        sheet('Totales HRU',['ID','Caballo','Salidas HRU','Victorias','Segundos','Terceros','Premios UYU','Fuente','Consulta UTC'],
+              ([h['id'],h['name'],*[h['campaign_total'].get(k) for k in ('starts','wins','seconds','thirds','earnings_uyu')],
+                reviews[h['id']]['source_url'],reviews[h['id']]['observed_at']] for h in summaries))
     sheet("Resultados",["ID","País","Hipódromo","Fecha","Carrera","Distancia m","Pista","Puesto","Caballo","Caballo ID","Jinete","Tiempo","URL","Consultado UTC","Carrera ID","Tipo de tiempo","Cobertura clasificación","Participantes oficiales","Estado de llegada"]+list(detail_headers.values()),result_rows())
     if not demo:
         from .campaigns import coverage,STATUS_LABELS

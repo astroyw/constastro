@@ -34,3 +34,13 @@ python3 scripts/check_publication.py
 ```
 
 El ZIP contiene la edición estática y las descargas. El HTML independiente incluye datos, módulos y Excel. Las cifras de la edición publicada son una instantánea; no cambian hasta reconstruirla y publicarla.
+
+## Campañas japonesas y resúmenes de HRU
+
+El corte japonés cubre una selección del circuito central entre 2010 y el 23 de noviembre de 2026. Las fechas, posiciones y tiempos individuales proceden de [resultados archivados de Netkeiba](https://github.com/iinumac/keiba_core/tree/251e5d40430424339a52fcb44b876c43e77781d9/data/warehouse). Las [filiaciones japonesas](https://github.com/ichiro-takashima/wachan-keiba-ai/blob/a714730e1b6e1f5dc6cf664aab3e197b29f98468/data/processed/pedigree.csv) y las [fichas de Hong Kong](https://github.com/sleepingarhat/tianxi-racing/blob/ebc6f7bb3d211b59d1638c37f45abba69cb88645/horses/profiles/horse_profiles.csv) aportan padres, madres y abuelos maternos. Es una incorporación histórica. La actualización programada sigue consultando Argentina y Maroñas.
+
+El mapa `identities` de `samples/japan.json` asocia cada número japonés con la ficha existente o nueva. La publicación conserva también el nombre de la carrera y del jinete en japonés para cotejar las transcripciones. El recuento de participantes excluye los retiros previos a la largada. Una actuación iniciada y abandonada permanece en la campaña. Para los registros japoneses que ya tenían una fila de Hong Kong se conserva el ID previo y se amplía el detalle.
+
+Cuando HRU publica un total con puestos y faltan actuaciones, la revisión guarda las cifras por separado en `totals`. La hoja **Totales HRU** muestra los premios en pesos uruguayos y la fecha de consulta. El catálogo usa esos totales si la ficha carece de salidas individuales. Los filtros por fecha y los cálculos de cruces siempre trabajan con los resultados desglosados.
+
+Para controlar duplicados en Argentina se cotejan los datos de la salida, incluido el número de carrera. Si dos identificadores publican exactamente el mismo resultado, se cuenta una sola vez y se conserva el segundo enlace. Dos carreras distintas del mismo día mantienen sus registros separados.

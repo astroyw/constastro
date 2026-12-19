@@ -31,7 +31,7 @@ async def main():
         assert await frame.locator('[data-campaign]').evaluate('e=>e===document.activeElement')
         await frame.locator('[data-jump="pedigree"]').click()
         await frame.locator('#close-horse').click()
-        for query, fact in [('Invasor','7.804.070'),('Romantic Warrior','FOLK MELODY')]:
+        for query, fact in [('Invasor','7.804.070'),('Romantic Warrior','FOLK MELODY'),('Equinox','CHATEAU BLANCHE'),('Distorted Humor','FORTY NINER')]:
             await frame.locator('#lookup-name').fill(query)
             options=frame.locator('#lookup-name-options [role=option] strong')
             await options.first.wait_for()
@@ -39,6 +39,9 @@ async def main():
             await options.first.click()
             await frame.locator('#horse-dialog[open]').wait_for()
             assert fact in await frame.locator('#horse-dialog').inner_text()
+            if query=='Invasor':
+                assert await frame.locator('.profile-figures dd').all_inner_texts()==['5','5','0','0']
+                assert '2.722.545' in await frame.locator('[data-maronas-summary]').inner_text()
             await frame.locator('#close-horse').click()
         await frame.locator('#lookup-name').fill('ACENTO FINAL')
         await frame.locator('#lookup-name-options [role=option]').first.click()
