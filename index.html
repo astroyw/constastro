@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#203b31">
+  <meta name="description" content="Pedigrees de pura sangre, análisis de cruces y resultados hípicos.">
+  <title>Linaje · Caballos, carreras y cruces</title>
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      const theme = localStorage.getItem('linaje-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="static/styles.css">
+  <script src="static/deployment.js"></script>
+  <script type="module" src="static/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#inicio" aria-label="Linaje, inicio"><span class="brand-mark">L</span><span>linaje<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Navegación principal" id="nav"></nav>
+    <div class="sidebar-bottom">
+      <a class="help-link" href="#fuentes?metodologia"><span data-icon="shield"></span>Metodología del pedigree<span data-icon="arrow"></span></a>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="mobile-menu" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false"><span data-icon="menu"></span></button>
+      <div class="breadcrumb">Linaje <span>/</span> <strong id="breadcrumb-current">Inicio</strong></div>
+      <div class="topbar-actions"><form class="global-search" id="search-form"><span data-icon="search"></span><input id="global-search" aria-label="Buscar un caballo" placeholder="Buscar un caballo…"><kbd>↵</kbd></form><button id="theme-toggle" class="mode-button" type="button">Modo oscuro</button></div>
+    </header>
+    <main id="main" tabindex="-1"><div class="loading-state">Cargando registros…</div></main>
+  </div>
+  <dialog id="horse-dialog" class="horse-dialog" aria-labelledby="horse-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
